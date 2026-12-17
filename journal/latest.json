@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-16",
+  "today": {
+    "title": "16 déc. : traité UE-Inde, budget en 49.3, veille de BCE",
+    "summary": "Le 15 décembre, la Bourse de Paris a reculé pour la quatrième séance de suite, pénalisée par les doutes sur l'IA et les puces. Le 16, l'UE et l'Inde ont signé leur accord de libre-échange, et l'Assemblée a repoussé de nouvelles motions de censure contre le gouvernement Lecornu. Côté diplomatie, Zelensky est à Paris et un grand échange de prisonniers a commencé entre Kiev et Moscou. Les banques centrales (BCE, Banque d'Angleterre) se prononcent demain.",
+    "items": [
+      {
+        "category": "marchés",
+        "headline": "Le CAC 40 chute de 1,1 % et enchaîne une quatrième baisse avant la BCE",
+        "body": "Le 15 décembre, l'indice parisien a fini à environ 8 124 points, en repli de 1,12 %, soit près de 3 % perdus en quatre séances. Le luxe (LVMH) et les valeurs liées aux semi-conducteurs ont pesé, les investisseurs doutant de la rentabilité des dépenses en intelligence artificielle. La suspension de certaines livraisons de puces Nvidia vers la Chine a ajouté à la prudence.",
+        "why": "Quand les valeurs tech et luxe lâchent, le CAC suit : retiens que la Bourse de Paris dépend beaucoup de ces deux secteurs et des décisions de taux à venir.",
+        "source": "Option Finance (d'après Zonebourse) - https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-15-le-cac-40-aligne-quatre-baisses-la-bce-concentre-les-regards.html"
+      },
+      {
+        "category": "géopolitique",
+        "headline": "Russie et Ukraine échangent 500 prisonniers chacun, première étape d'un échange record",
+        "body": "Le 15 décembre, Kiev et Moscou ont libéré chacun 500 prisonniers de guerre, au Bélarus selon certains médias. C'est le début d'un échange plus large, d'environ 3 400 personnes au total, qui s'inscrit dans un accord conclu en novembre lors de discussions directes à Abou Dhabi. D'autres libérations sont attendues dans les jours qui viennent.",
+        "why": "C'est l'un des rares points de coopération concrète entre les deux belligérants ; il montre que des canaux de discussion existent malgré la guerre.",
+        "source": "La Presse (Canada) - https://www.lapresse.ca/international/europe/2026-12-15/l-ukraine-et-la-russie-echangent-500-prisonniers-de-guerre-de-chaque-camp.php"
+      },
+      {
+        "category": "france",
+        "headline": "Budget 2027 : l'Assemblée rejette de nouvelles motions de censure après le 49.3",
+        "body": "Le 16 décembre, les députés ont examiné et repoussé deux motions de censure déposées après le recours du Premier ministre Sébastien Lecornu à l'article 49.3 pour la nouvelle lecture du projet de loi de finances. Le RN a indiqué qu'il ne les voterait pas. Le gouvernement espère une adoption définitive vendredi 18 décembre, avant les vacances de Noël.",
+        "why": "Le 49.3 permet d'adopter un texte sans vote, sauf si une motion de censure passe à la majorité absolue (289 voix) : c'est le RN qui, en s'abstenant, sauve le gouvernement.",
+        "source": "Assemblée nationale - https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/depot-de-2-motions-de-censure-apres-engagement-de-la-responsabilite-du-gouvernement-49-al.3-sur-la-seconde-partie-et-l-ensemble-du-projet-de-loi"
+      },
+      {
+        "category": "économie",
+        "headline": "L'UE et l'Inde signent leur accord de libre-échange",
+        "body": "Le 16 décembre à Bruxelles, le commissaire européen Maroš Šefčovič et le ministre indien du Commerce Piyush Goyal ont signé l'accord, qui concerne un marché de près de 2 milliards de personnes. Les droits de douane ne baissent pas tout de suite : l'accord doit encore être conclu côté UE et le calendrier d'application provisoire n'est pas fixé. Les négociations politiques s'étaient achevées en janvier 2026.",
+        "why": "Face aux droits de douane américains et à la concurrence chinoise, l'UE diversifie ses partenaires commerciaux ; c'est un accord de portée majeure.",
+        "source": "Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/l-ue-et-l-inde-signent-un-accord-de-libre-echange-e593cd881f8ece90b448066053cb1dcf"
+      },
+      {
+        "category": "tech",
+        "headline": "Puces IA : Pékin dit que Trump est prêt à exporter plus de puces vers la Chine",
+        "body": "Selon le compte rendu chinois du dîner Trump-Xi tenu à Miami le 15 décembre, Washington serait ouvert à vendre davantage de puces à la Chine, sans préciser lesquelles. La Maison Blanche n'avait pas publié sa propre version. Parallèlement, Nvidia aurait suspendu la livraison de plusieurs produits à des clients chinois, et des sénateurs pressent le gouvernement de suspendre des licences d'exportation.",
+        "why": "Les puces avancées sont l'enjeu central de la rivalité tech États-Unis/Chine ; l'information vient de Pékin seul, donc à prendre avec prudence.",
+        "source": "Forbes - https://www.forbes.com/sites/siladityaray/2026/12/16/trump-told-xi-he-was-willing-to-export-more-chips-to-china-beijing-says/"
+      },
+      {
+        "category": "économie",
+        "headline": "Royaume-Uni : l'inflation reste à 3,6 % en novembre, un peu moins que prévu",
+        "body": "L'office statistique britannique (ONS) a publié le 16 décembre une inflation stable à 3,6 % sur un an, alors que les économistes attendaient 3,7 %. La baisse des prix de l'essence a compensé d'autres hausses ; l'inflation sous-jacente est à 2,8 %. Ce chiffre tombe la veille de la décision de la Banque d'Angleterre.",
+        "why": "Un chiffre un peu moins mauvais peut inciter la Banque d'Angleterre à la prudence demain, même si une hausse du taux de 4 % à 4,25 % reste le scénario le plus cité.",
+        "source": "Yahoo News UK - https://uk.news.yahoo.com/inflation-holds-3-6-november-082452866.html"
+      },
+      {
+        "category": "géopolitique",
+        "headline": "Zelensky reçu à Paris par Macron autour de la coalition antibalistique",
+        "body": "Le 16 décembre, Volodymyr Zelensky a participé à Paris à une réunion de la coalition antibalistique, puis a été reçu à l'Élysée par Emmanuel Macron. Il s'agit notamment de développer avec des partenaires européens le système d'interception ukrainien Freya. Les deux dirigeants devaient aussi évoquer les suites du G20 de Miami.",
+        "why": "La France se place en moteur du soutien européen à la défense antimissile de l'Ukraine, un sujet clé face aux frappes russes.",
+        "source": "Ouest-France - https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-visite-de-volodymyr-zelensky-a-paris-a-quoi-sert-la-coalition-antibalistique-au-cur-des-discussions-ce-mercredi-10b8a59a-f92d-11f1-bc35-f5b0b2963f67"
+      }
+    ],
+    "names": [
+      {"name": "Sébastien Lecornu", "role": "Premier ministre français", "why": "Il a enchaîné les 49.3 pour faire adopter le budget 2027 et le budget de la Sécu, et survit aux motions de censure grâce à l'abstention du RN."},
+      {"name": "Volodymyr Zelensky", "role": "Président de l'Ukraine", "why": "Il est à Paris le 16 décembre pour la coalition antibalistique et voit Emmanuel Macron."},
+      {"name": "Maroš Šefčovič", "role": "Commissaire européen au commerce", "why": "Il a signé l'accord de libre-échange UE-Inde à Bruxelles."},
+      {"name": "Christine Lagarde", "role": "Présidente de la Banque centrale européenne", "why": "Sa conférence de presse de demain suivra la décision de la BCE ; elle quitte la présidence après la réunion de février selon la presse."},
+      {"name": "Xi Jinping", "role": "Président de la Chine", "why": "Son dîner avec Donald Trump à Miami, après le G20, a porté sur les exportations de puces."}
+    ],
+    "terms": [
+      {"term": "Article 49.3", "definition": "Procédure qui permet au gouvernement de faire adopter un texte sans vote des députés. Il engage sa responsabilité : le texte passe sauf si une motion de censure est adoptée à la majorité absolue."},
+      {"term": "Accord de libre-échange", "definition": "Traité entre pays ou blocs qui supprime ou réduit les droits de douane sur beaucoup de produits, pour faciliter les échanges commerciaux."},
+      {"term": "Contrôles à l'exportation", "definition": "Règles d'un État qui limitent ou interdisent la vente de certains produits sensibles à l'étranger, comme les puces d'IA avancées vers la Chine."},
+      {"term": "Inflation sous-jacente", "definition": "Hausse des prix hors éléments très volatils comme l'énergie et l'alimentation. Elle montre mieux la tendance de fond que l'inflation globale."}
+    ]
+  },
+  "week": {
+    "title": "Semaine du 10 au 16 déc. : Fed, budget, G20, UE-Inde",
+    "summary": "La Réserve fédérale américaine a relevé ses taux le 9 décembre et laisse entrevoir deux hausses en 2027 ; BCE, Banque d'Angleterre et Banque du Japon décident les 17 et 18 décembre. En France, le gouvernement Lecornu a multiplié les 49.3 sur les budgets et échappé à la censure. Le G20 de Miami s'est conclu sans mention du climat ni de l'Ukraine, tandis que l'UE signait son accord avec l'Inde. Au Moyen-Orient, les attaques près d'Ormuz continuent de peser sur le pétrole.",
+    "items": [
+      {
+        "category": "marchés",
+        "headline": "La Fed relève ses taux à 4,00-4,25 % et anticipe deux hausses en 2027",
+        "body": "Le 9 décembre, la Réserve fédérale, présidée par Kevin Warsh, a relevé son taux directeur à 4,00-4,25 %, deuxième hausse de 2026 après septembre. Elle juge l'inflation trop élevée alors que la croissance et l'emploi tiennent. Le lendemain, l'inflation américaine de novembre est ressortie en baisse de 0,1 % sur le mois, tirée par l'essence, mais l'inflation sous-jacente reste élevée.",
+        "why": "Une banque centrale qui remonte ses taux alors que Trump réclame des baisses est un signal fort : retiens le nom de Warsh et le contexte de resserrement monétaire.",
+        "source": "CNBC - https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html ; CBS News (inflation) - https://www.cbsnews.com/news/cpi-report-inflation-november-2026/"
+      },
+      {
+        "category": "france",
+        "headline": "Budget 2027 : série de 49.3 et de motions de censure rejetées, adoption visée vendredi",
+        "body": "La commission mixte paritaire a échoué le 9 décembre, après le vote du Sénat sur sa version du budget. Sébastien Lecornu a ensuite engagé la responsabilité du gouvernement par 49.3 sur le budget de la Sécurité sociale et sur celui de l'État ; les motions de la gauche ont été rejetées, le RN refusant de censurer. Le gouvernement vise une adoption définitive vendredi 18 décembre.",
+        "why": "Le budget passe sans majorité claire grâce à l'abstention du RN : cela montre la fragilité du gouvernement et le poids du RN à l'Assemblée.",
+        "source": "France 24 - https://www.france24.com/fr/france/20261211-budget-lecornu-devrait-%C3%A9chapper-aux-premi%C3%A8res-motions-de-censure-mais-reste-sous-pression ; LCP - https://lcp.fr/actualites/budget-2027-les-quatre-motions-de-censure-de-gauche-repoussees-deux-nouveaux-493"
+      },
+      {
+        "category": "monde",
+        "headline": "G20 de Miami : la « Déclaration de Doral » sans climat ni mention de l'Ukraine",
+        "body": "Le sommet, organisé les 14 et 15 décembre au domaine Trump National Doral, s'est achevé sur un texte axé sur la dérégulation, l'énergie et la gouvernance du commerce et de la tech. Le climat n'y figure pas et la guerre en Ukraine n'est pas nommée ; le Brésil a refusé de l'approuver. Le Royaume-Uni accueillera le G20 en 2027.",
+        "why": "Un G20 qui abandonne le climat dans sa déclaration finale montre le poids des États-Unis de Trump sur l'agenda multilatéral. Le nombre exact de signataires varie selon les sources.",
+        "source": "Consilium (UE) - https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/ ; Ukrmedia - https://ukrmedia.news/en/world/g20-miami-doral-declaration-summary/"
+      },
+      {
+        "category": "géopolitique",
+        "headline": "Ukraine : gros échange de prisonniers et offre de négociations de Friedrich Merz",
+        "body": "Le 15 décembre, Kiev et Moscou ont chacun libéré 500 prisonniers, première étape d'un échange d'environ 3 400 personnes. En marge du G20, le chancelier allemand Friedrich Merz a proposé à la Russie des négociations de paix à Abou Dhabi ou en Suisse, avec l'Ukraine, les Européens et Washington. Aucune réaction officielle russe ni date de nouvelle rencontre n'ont été confirmées.",
+        "why": "L'Europe cherche à s'inviter à la table des discussions, jusqu'ici dominées par Washington ; c'est un fil à suivre pour les épreuves de culture générale.",
+        "source": "La Presse (Canada) - https://www.lapresse.ca/international/europe/2026-12-15/l-ukraine-et-la-russie-echangent-500-prisonniers-de-guerre-de-chaque-camp.php ; 1001rss - https://1001rss.com/article/4538723-merz-propose-a-la-russie-des-negociations-de-paix-avec-l-ukraine-l-europe-et-les-etats-unis"
+      },
+      {
+        "category": "géopolitique",
+        "headline": "Détroit d'Ormuz : nouvelle attaque sur un pétrolier, la reprise des exportations du Golfe fragilisée",
+        "body": "Le 14 décembre, un pétrolier quittant le détroit a été touché par un projectile non identifié près d'Oman, selon l'organisme britannique UKMTO. La marine iranienne affirme que cinq pétroliers ont heurté des mines, ce que les États-Unis démentent ; rien n'est confirmé de façon indépendante. Le trafic reste inférieur d'environ 60 % à son niveau d'avant la guerre.",
+        "why": "Ormuz est le passage de plus d'un cinquième du pétrole mondial : toute attaque pèse sur les prix de l'énergie et l'inflation. Les affirmations iraniennes ne sont pas vérifiées.",
+        "source": "L'Energeek - https://lenergeek.com/2026/12/14/petrole-ormuz-attaque-exportations-golfe-decembre-2026/ ; France 24 - https://www.france24.com/fr/moyen-orient/20261214-en-direct-iran-cible-koweit-centre-controle-drones-americains-gaza-israel"
+      },
+      {
+        "category": "économie",
+        "headline": "L'UE et l'Inde signent leur accord de libre-échange le 16 décembre",
+        "body": "Le Conseil de l'UE avait autorisé la signature le 9 décembre ; elle a eu lieu à Bruxelles le 16. L'accord, qui couvre un marché de près de 2 milliards d'habitants, doit encore franchir des étapes avant de s'appliquer, sans date fixée pour l'application provisoire. Il est présenté comme une réponse aux droits de douane américains.",
+        "why": "C'est l'un des plus gros accords commerciaux de l'UE, négocié en réaction au protectionnisme américain et à la concurrence chinoise.",
+        "source": "Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/l-ue-et-l-inde-signent-un-accord-de-libre-echange-e593cd881f8ece90b448066053cb1dcf ; franceinfo - https://www.franceinfo.fr/monde/europe/union-europeenne/l-union-europeenne-et-l-inde-signent-un-accord-commercial-historique-etablissant-une-zone-de-libre-echange-reliant-deux-milliards-d-habitants_8332182.html"
+      },
+      {
+        "category": "tech",
+        "headline": "OpenAI lance GPT-6.3 Astra, avec un mode « persistant » de plusieurs heures",
+        "body": "Le 11 décembre, OpenAI a commencé à déployer ce nouveau modèle phare dans ChatGPT, Codex et son API, à prix inchangé par rapport à la version précédente. Il ajoute la perception native de l'audio et de la vidéo et un mode capable de travailler jusqu'à 24 heures sur une tâche. Les performances annoncées viennent d'OpenAI elle-même.",
+        "why": "La course aux modèles s'accélère (nouvelle version en moins d'un mois) et se déplace vers des agents autonomes ; les benchmarks sont des chiffres de l'éditeur.",
+        "source": "Fortune - https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/ ; MacRumors - https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/"
+      },
+      {
+        "category": "marchés",
+        "headline": "Puces et IA : Nvidia suspend des livraisons vers la Chine, les Bourses vacillent",
+        "body": "Selon Reuters, Nvidia a prévenu ses clients chinois qu'elle suspendait la livraison de plusieurs produits ; les valeurs des puces ont reculé, et le CAC 40 a perdu 1,12 % le 15 décembre, sa quatrième baisse d'affilée. Plus tard, les puces ont rebondi à Wall Street. Le S&P 500 reste plus de 10 % sous son record du 6 octobre.",
+        "why": "Les marchés sont suspendus aux valeurs IA et aux relations Washington-Pékin. Attention : les sources datent différemment les séances américaines (baisse et rebond).",
+        "source": "Option Finance - https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-15-le-cac-40-aligne-quatre-baisses-la-bce-concentre-les-regards.html ; CNBC - https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html"
+      },
+      {
+        "category": "marchés",
+        "headline": "BCE, Banque d'Angleterre et Banque du Japon doivent toutes relever leurs taux cette semaine",
+        "body": "La BCE décide le 17 décembre, avec une hausse de 0,25 point attendue de son taux de dépôt à 2,75 %, selon les économistes interrogés par Reuters. La Banque d'Angleterre se prononce le même jour, avec un taux de 4 % et une hausse à 4,25 % jugée probable. La Banque du Japon, selon Kyodo, a prévenu le gouvernement qu'elle passerait de 1,25 % à 1,5 % le 18 décembre. Aucune de ces décisions n'était connue au 16.",
+        "why": "Ce sont des anticipations, pas des résultats : à vérifier demain. Une vague de hausses simultanées marque un net durcissement monétaire mondial.",
+        "source": "Admiral Markets - https://admiralmarkets.com/analytics/traders-blog/ecb-rate-decision-december-2026-preview ; IG - https://www.ig.com/uk/learn/trading/uk-interest-rates-bank-of-england-december-2026 ; Zonebourse - https://www.zonebourse.com/actualite-bourse/la-banque-du-japon-a-informe-le-gouvernement-qua-elle-prevoyait-de-relever-son-taux-directeur-de-1-ce7851d2d181f724"
+      }
+    ],
+    "names": [
+      {"name": "Kevin Warsh", "role": "Président de la Réserve fédérale américaine", "why": "Il a présidé la hausse de taux du 9 décembre malgré la pression de Donald Trump."},
+      {"name": "Christine Lagarde", "role": "Présidente de la BCE", "why": "Elle annonce la décision de la BCE le 17 décembre ; son mandat touche à sa fin."},
+      {"name": "Emmanuel Moulin", "role": "Gouverneur de la Banque de France", "why": "Il a jugé qu'une nouvelle hausse des taux de la BCE était probablement nécessaire."},
+      {"name": "Sébastien Lecornu", "role": "Premier ministre français", "why": "Il a recouru à plusieurs 49.3 pour les budgets 2027 de l'État et de la Sécurité sociale."},
+      {"name": "Friedrich Merz", "role": "Chancelier allemand", "why": "Il a proposé à la Russie des négociations de paix avec l'Ukraine, les Européens et les États-Unis."},
+      {"name": "Maroš Šefčovič", "role": "Commissaire européen au commerce", "why": "Il a signé l'accord UE-Inde le 16 décembre."},
+      {"name": "Andrew Bailey", "role": "Gouverneur de la Banque d'Angleterre", "why": "Il a dit que la hausse de novembre n'annonçait pas forcément une longue série ; décision de la BoE le 17."},
+      {"name": "Kazuo Ueda", "role": "Gouverneur de la Banque du Japon", "why": "Ses signaux ont convaincu les marchés d'une hausse de taux le 18 décembre."}
+    ],
+    "terms": [
+      {"term": "Taux directeur", "definition": "Taux d'intérêt fixé par la banque centrale, qui sert de référence aux taux des banques. Le monter freine le crédit et l'inflation ; le baisser stimule l'économie."},
+      {"term": "Taux de dépôt (BCE)", "definition": "Taux auquel les banques placent leur argent à la BCE. C'est le principal taux directeur de la zone euro, celui qui sert de repère à sa politique monétaire."},
+      {"term": "Correction boursière", "definition": "Baisse d'un indice d'au moins 10 % par rapport à son plus haut récent, sans forcément annoncer un krach. Le S&P 500 est dans cette zone."},
+      {"term": "Motion de censure", "definition": "Vote des députés pour renverser le gouvernement. Elle n'est adoptée que si au moins 289 députés (majorité absolue) la votent."},
+      {"term": "Détroit d'Ormuz", "definition": "Passage maritime étroit entre l'Iran et Oman, par où transite une grande part du pétrole mondial. Sa fermeture ou son insécurité fait monter les prix de l'énergie."}
+    ]
+  }
+}

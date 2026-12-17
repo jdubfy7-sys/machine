@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Logo de Machine : un M formé de deux chevrons montants, dégradé violet vers corail, sur fond nuit arrondi. -->
+  <defs>
+    <radialGradient id="glow" cx="256" cy="200" r="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1e2240"/>
+      <stop offset="1" stop-color="#0b0d17"/>
+    </radialGradient>
+    <linearGradient id="ink" x1="100" y1="380" x2="420" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7c5cff"/>
+      <stop offset="0.5" stop-color="#b866e0"/>
+      <stop offset="1" stop-color="#ff7a59"/>
+    </linearGradient>
+    <mask id="gap" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+      <rect width="512" height="512" fill="#fff"/>
+      <polygon points="194,146 298,366 236,366 194,277.2 152,366 90,366" fill="#000" stroke="#000" stroke-width="34" stroke-linejoin="round"/>
+      <polygon points="0,0 125,0 298,366 298,512 0,512" fill="#000" stroke="#000" stroke-width="34" stroke-linejoin="round"/>
+    </mask>
+  </defs>
+  <rect id="bg" width="512" height="512" rx="114" fill="url(#glow)"/>
+  <g id="mark" fill="url(#ink)" stroke="url(#ink)" stroke-width="12" stroke-linejoin="round">
+    <polygon points="318,146 422,366 360,366 318,277.2 276,366 214,366" mask="url(#gap)"/>
+    <polygon points="194,146 298,366 236,366 194,277.2 152,366 90,366"/>
+  </g>
+</svg>
