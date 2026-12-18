@@ -1,136 +1,141 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "today": {
-    "title": "17 déc. : jour de BCE, CAC 40 en baisse pour la 5e fois, chômage attendu à 8,5 %",
-    "summary": "Le 16 décembre, le CAC 40 a encore reculé et s'approche des 8 000 points, alors que Wall Street a nettement rebondi grâce aux fabricants de puces. L'Insee prévoit une économie française presque à l'arrêt début 2027 et un chômage en hausse. Les dirigeants européens ont choisi le successeur de Christine Lagarde à la BCE et réaffirmé leur soutien à l'Ukraine. La BCE et la Banque d'Angleterre annoncent leurs taux aujourd'hui : au moment où cette édition est écrite, leurs décisions ne sont pas encore connues.",
+    "title": "18 déc. : la BCE monte son taux à 2,75 %, Wall Street bondit de 3,2 %, vote final du budget ce soir",
+    "summary": "Le 17 décembre, la BCE a relevé ses taux pour la troisième fois de l'année, comme prévu, et revu à la hausse ses prévisions d'inflation. La Banque d'Angleterre a surpris en ne bougeant pas, et la Banque du Japon a monté son taux ce vendredi matin. En Bourse, Wall Street a fortement rebondi grâce à Nvidia et le CAC 40 a mis fin à cinq baisses de suite. Le pétrole a bondi après de nouvelles attaques de pétroliers dans le Golfe. En France, l'adoption définitive des budgets 2027 est attendue ce vendredi soir : le résultat n'est pas connu au moment où cette édition est écrite.",
     "items": [
       {
         "category": "marchés",
-        "headline": "Le CAC 40 perd 1,37 % et signe une cinquième baisse de suite, tout près des 8 000 points",
-        "body": "Le 16 décembre, l'indice parisien a fini à 8 012,95 points, à la veille de la décision de la BCE. Stellantis a chuté de 9 % et vaut désormais moins que Renault en Bourse ; l'équipementier Forvia a perdu 11,3 % après avoir abaissé son objectif de marge. À l'inverse, STMicroelectronics a gagné 6,2 % grâce à un partenariat élargi avec Amazon Web Services.",
-        "why": "Cinq baisses d'affilée, c'est rare : retiens que l'automobile européenne est en grande difficulté et que les investisseurs restent prudents avant chaque décision de taux.",
-        "source": "BFM Bourse - https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-febrile-avant-la-derniere-reunion-monetaire-de-la-bce-de-2026-le-cac-40-s-enfonce-en-direction-des-8000-points-1175784.html"
+        "headline": "Le CAC 40 gagne 0,77 % et met fin à cinq baisses de suite",
+        "body": "Le 17 décembre, l'indice parisien a fini à 8 074,45 points. Les valeurs des puces ont mené la hausse : STMicroelectronics a repris 7,9 % et Soitec 11,25 %, dans le sillage de Wall Street. À l'inverse, Euronext a perdu 3,6 % après un avis moins favorable de la banque UBS, et L'Oréal a cédé 1,6 % au lendemain de l'annonce de son entrée au capital d'Armani.",
+        "why": "Le rebond vient de la tech et non de l'automobile ou du luxe, qui restent fragiles. Une seule séance de hausse ne suffit pas à dire que la tendance a changé.",
+        "source": "BFM Bourse - https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-relance-par-l-euphorie-a-wall-street-le-cac-40-brise-sa-spirale-baissiere-1175894.html"
       },
       {
         "category": "marchés",
-        "headline": "Wall Street rebondit : le S&P 500 gagne 1,17 %, porté par les puces et un contrat Micron-Apple",
-        "body": "Le 16 décembre, le S&P 500 a fini à 6 974,08 points, le Nasdaq a pris 1,48 % et le Dow Jones 0,43 %. Les fabricants de semi-conducteurs ont mené la hausse après l'annonce par Micron d'un contrat de 8,5 milliards de dollars pour fournir des puces mémoire à Apple. L'espoir d'un assouplissement des ventes de puces à la Chine a aussi joué.",
-        "why": "Paris baisse pendant que New York monte : les deux places n'ont pas les mêmes moteurs. Wall Street dépend beaucoup de la tech, le CAC 40 du luxe, de l'industrie et de l'automobile.",
-        "source": "Yahoo Finance (AP) - https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html ; Seoul Economic Daily - https://en.sedaily.com/world/2026/12/17/chip-stocks-rebound-on-micron-apple-deal-china-hopes-nasdaq"
+        "headline": "Wall Street bondit : le S&P 500 prend 3,2 %, Nvidia près de 12 %",
+        "body": "Le 17 décembre, le S&P 500 a fini à 7 196,60 points, sa deuxième meilleure séance de l'année selon l'agence AP ; le Nasdaq a gagné 4,1 % et le Dow Jones 2,2 %. Nvidia a mené la hausse (+11,75 %) après une information de Bloomberg : Anthropic discuterait avec Apollo, Goldman Sachs et Blackstone pour réunir environ 17 milliards de dollars et acheter ses puces. Il s'agit de discussions rapportées par la presse, pas d'un contrat signé.",
+        "why": "Après des semaines de ventes, les valeurs de l'IA repartent sur une simple information de presse : cela montre à quel point la Bourse américaine dépend des dépenses d'IA, souvent financées par la dette.",
+        "source": "Yahoo Finance (AP) - https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html ; Yahoo Finance - https://finance.yahoo.com/markets/stocks/article/anthropic-in-talks-to-buy-17-billion-in-nvidia-chips-171327710.html ; The Motley Fool - https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/"
       },
       {
         "category": "économie",
-        "headline": "Insee : le chômage monterait à 8,5 % mi-2027, avec une croissance presque nulle",
-        "body": "Dans sa note de conjoncture publiée le 16 décembre, l'Insee prévoit que le taux de chômage passera de 8,2 % au troisième trimestre 2026 à 8,5 % à la mi-2027. L'institut évoque une « morosité persistante » et ne prévoit plus que 0,2 % de croissance sur l'ensemble de 2026. Il met notamment en cause la hausse du coût du travail sur les bas salaires et le recul de l'alternance.",
-        "why": "Croissance faible, inflation qui dure et chômage en hausse : c'est le décor économique dans lequel se votent le budget et les hausses de taux. Les jeunes sont les premiers touchés.",
-        "source": "Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/le-chomage-devrait-atteindre-8-5-a-la-mi-2027-selon-l-insee-75971e2765bd731803815709865fccdd ; franceinfo - https://www.franceinfo.fr/economie/croissance/l-insee-prevoit-une-morosite-persistante-pour-l-economie-francaise-debut-2027_8332569.html"
+        "headline": "La BCE relève son taux de dépôt à 2,75 %, troisième hausse de l'année",
+        "body": "Le 17 décembre, la Banque centrale européenne a monté ses trois taux directeurs de 0,25 point, après deux hausses identiques en juin et en septembre. Christine Lagarde a expliqué que le choc sur les prix de l'énergie, commencé en mars, dure plus longtemps que prévu. La BCE attend désormais 3,1 % d'inflation en 2027 (contre 2,5 % prévu en septembre) et 2,3 % en 2028. Elle ne promet rien pour la suite et décidera « réunion par réunion ».",
+        "why": "C'était la décision attendue dans l'édition d'hier : elle est confirmée. Des taux plus hauts renchérissent le crédit des ménages et des entreprises, et l'inflation resterait au-dessus de l'objectif de 2 % pendant encore deux ans.",
+        "source": "Boursorama (AFP) - https://www.boursorama.com/bourse/actualites/la-bce-releve-ses-taux-face-a-un-choc-energetique-plus-durable-qu-anticipe-3ed461fb947f8ca041eb6399650f9e1d"
       },
       {
         "category": "économie",
-        "headline": "BCE : Pablo Hernández de Cos choisi pour succéder à Christine Lagarde, décision de taux ce jeudi",
-        "body": "Le 16 décembre, les dirigeants européens ont nommé l'Espagnol Pablo Hernández de Cos à la présidence de la Banque centrale européenne ; il doit prendre ses fonctions le 8 février 2027. Ce jeudi à 14 h 15, la BCE annonce ses taux : les économistes attendent une hausse du taux de dépôt de 2,50 % à 2,75 %, la troisième de l'année. Le résultat n'était pas connu quand cette édition a été écrite.",
-        "why": "Retiens le nom du futur président de la BCE. Pour les taux, il s'agit d'une attente et non d'un résultat : à vérifier ce soir.",
-        "source": "Axios - https://www.axios.com/2026/12/16/ecb-president-hernandez-de-cos-lagarde ; France 24 (AFP) - https://www.france24.com/fr/info-en-continu/20261216-bce-probable-dernier-tour-de-vis-mon%C3%A9taire-sous-la-pr%C3%A9sidence-lagarde"
+        "headline": "La Banque d'Angleterre surprend en gardant son taux à 4 %, la Banque du Japon monte à 1,5 %",
+        "body": "Le 17 décembre, la Banque d'Angleterre a laissé son taux inchangé par 5 voix contre 4, alors que les économistes attendaient une hausse ; elle juge une hausse possible dès février. L'inflation britannique est restée à 3,6 % en novembre. Ce vendredi 18 décembre, la Banque du Japon a relevé le sien de 1,25 % à 1,5 %, par 7 voix contre 2 : c'est son niveau le plus élevé depuis environ 31 ans.",
+        "why": "Les banques centrales luttent toutes contre l'inflation venue de l'énergie, mais pas au même rythme. Un vote à 5 contre 4 montre aussi qu'une décision de taux n'est jamais mécanique.",
+        "source": "Boursorama (Reuters) - https://www.boursorama.com/bourse/actualites/gb-la-boe-cree-la-surprise-et-maintient-ses-taux-une-hausse-probable-en-fevrier-5e682e84924a88d42d4da47e4be8dee4 ; Stock Analysis - https://stockanalysis.com/news/boj-raises-rates-december-2026/ ; The Japan Times - https://www.japantimes.co.jp/business/2026/12/18/economy/boj-raises-rates/"
       },
       {
         "category": "france",
-        "headline": "Budget 2027 : quatre nouvelles motions de censure rejetées, adoption finale attendue vendredi",
-        "body": "Le 16 décembre, l'Assemblée a repoussé quatre motions de censure de la gauche sur les budgets de l'État et de la Sécurité sociale ; selon le média Upside, la mieux placée a obtenu 169 voix, loin de la majorité absolue. Le RN n'en a voté aucune. Sébastien Lecornu a de nouveau utilisé le 49.3 pour la lecture définitive, et les dernières motions sont attendues vendredi 18 décembre.",
-        "why": "Sauf surprise, la France aura un budget avant Noël, adopté sans vote. Retiens le mécanisme : 49.3, motion de censure, et un RN qui choisit de ne pas faire tomber le gouvernement.",
-        "source": "Upside - https://www.upside24.com/articles/budget-2027-lecornu-resiste-censures-charge-dette ; Toute l'Europe - https://www.touteleurope.eu/vie-politique-des-etats-membres/budget-2027-sebastien-lecornu-surmonte-quatre-nouvelles-motions-de-censure-et-declenche-deux-nouveaux-49-3/"
+        "headline": "Budget 2027 : adoption définitive attendue ce vendredi soir, après les dernières motions de censure",
+        "body": "Le 16 décembre, Sébastien Lecornu a déclenché les deux derniers 49.3 sur les budgets de l'État et de la Sécurité sociale. Les deux textes seront définitivement adoptés ce vendredi soir si les motions de censure de la gauche sont rejetées, ce qui est très probable puisque le RN et son allié UDR ne les voteront pas. Le gouvernement vise un déficit public de 5 % du PIB en 2027. Au Sénat, une majorité d'élus LR et centristes a quitté l'hémicycle pour protester, notamment contre l'effort de 5 milliards d'euros demandé aux collectivités locales.",
+        "why": "À l'heure où cette édition est écrite, le vote n'a pas eu lieu : le résultat est à vérifier ce soir. Retiens que ce sont les derniers budgets du quinquennat, adoptés sans vote des députés.",
+        "source": "franceinfo (AFP) - https://www.franceinfo.fr/economie/budget/sebastien-lecornu-active-deux-derniers-49-3-sur-le-budget-de-l-etat-et-le-budget-de-la-secu-pour-2027-leur-adoption-definitive-attendue-vendredi_8332641.html ; Petites Affiches - https://www.petitesaffiches.fr/politique,104/l-essentiel-de-l-actualite-de-ce,48338.html"
       },
       {
         "category": "france",
-        "headline": "Cybersécurité : le Parlement adopte définitivement la loi qui transpose la directive NIS 2",
-        "body": "Le Sénat a voté le texte le 15 décembre, au lendemain de l'Assemblée nationale. Cette loi, dite « Résilience », impose des règles de sécurité informatique renforcées à environ 15 000 organisations, entreprises et administrations, dans 18 secteurs. La France avait plus de deux ans de retard sur la date fixée par l'UE ; il reste à promulguer la loi et à publier ses décrets.",
-        "why": "Beaucoup d'entreprises vont devoir investir dans leur cybersécurité et déclarer leurs incidents : un sujet concret de gestion des risques, utile en cours comme en stage.",
-        "source": "Next - https://next.ink/brief-article/cybersecurite-le-projet-de-loi-resilience-passe-letape-de-la-commission-mixte-paritaire/ ; Le Monde Informatique - https://www.lemondeinformatique.fr/it-direction/nis-2-la-france-adopte-enfin-son-projet-de-loi-sur-la-cybersecurite"
+        "headline": "Réseaux sociaux : un nouveau projet de loi pour interdire certaines plateformes aux moins de 15 ans",
+        "body": "Le texte a été présenté en Conseil des ministres le 17 décembre. Il n'interdit pas tous les réseaux sociaux : il vise les plateformes qui utilisent des fonctions jugées addictives, comme le défilement infini, ce qui concerne notamment TikTok, Instagram et X. Une première loi, votée en juillet 2026, avait été censurée par le Conseil constitutionnel, qui la jugeait trop générale. Le gouvernement vise une application au 1er avril 2027, après un examen à l'Assemblée en début d'année.",
+        "why": "Bon exemple du parcours d'une loi : vote, censure par le Conseil constitutionnel, puis réécriture. C'est aussi un enjeu direct pour le modèle économique des plateformes, fondé sur le temps passé à l'écran.",
+        "source": "LCP - https://lcp.fr/actualites/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-ce-que-contient-le-texte-presente ; franceinfo - https://www.franceinfo.fr/internet/reseaux-sociaux/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-un-nouveau-texte-presente-en-conseil-des-ministres-pour-cibler-les-reseaux-sociaux-nocifs_8333133.html"
       },
       {
         "category": "géopolitique",
-        "headline": "Sommet européen : les Vingt-Sept réaffirment leur soutien à l'Ukraine après le G20",
-        "body": "Réunis à Bruxelles le 16 décembre, en présence de Volodymyr Zelensky, les dirigeants de l'UE veulent ouvrir tous les chapitres de négociation d'adhésion de l'Ukraine avant la fin de l'année, après la levée d'un veto hongrois et slovaque. Ils veulent aussi réduire nettement les visas de tourisme accordés aux Russes. António Costa a rejeté les propos de Donald Trump selon lesquels Vladimir Poutine voudrait la paix, contrairement à Zelensky.",
-        "why": "Après un G20 où l'Ukraine était absente, l'Europe affiche son unité et se démarque de Washington. L'adhésion à l'UE reste un processus long : ouvrir les chapitres n'est qu'une étape.",
-        "source": "franceinfo - https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-l-union-europeenne-affiche-son-soutien-a-volodymyr-zelensky-malmene-au-g20_8332899.html"
+        "headline": "Golfe : trois pétroliers attaqués en une journée, le Brent bondit de 4 % à 89,66 dollars",
+        "body": "Le 17 décembre, trois pétroliers ont été attaqués dans la région du Golfe et du détroit d'Ormuz, selon l'agence britannique de sécurité maritime UKMTO. Le baril de Brent a gagné 4,04 % et le baril américain WTI 4,05 %, à 81,51 dollars. Depuis le début de la guerre, fin février, l'Iran revendique le contrôle du détroit et vise des navires qui passent sans son autorisation. Les cours avaient pourtant chuté d'environ 6 % le vendredi précédent.",
+        "why": "Le prix du pétrole réagit en quelques heures aux nouvelles de guerre ou de paix. C'est ce choc énergétique qui alimente l'inflation et pousse les banques centrales à monter leurs taux.",
+        "source": "Allnews (AFP) - https://www.allnews.ch/content/march%C3%A9s/p%C3%A9trole-les-prix-grimpent-face-aux-attaques-de-navires-au-moyen-orient"
       },
       {
-        "category": "tech",
-        "headline": "Quatre États américains attaquent OpenAI, Anthropic, Google et Meta en justice sur les risques de l'IA",
-        "body": "Le 16 décembre, les procureurs généraux du Rhode Island, du Nouveau-Mexique, du Kentucky et du New Hampshire ont saisi un tribunal fédéral. Ils demandent de suspendre l'entraînement et la sortie des modèles jugés à haut risque tant que leur sûreté n'est pas démontrée, avec un contrôle indépendant. Ils ne réclament pas d'argent ; selon la presse, la plainte vise aussi SpaceX et des entreprises chinoises.",
-        "why": "Faute de loi fédérale, la régulation de l'IA aux États-Unis passe par les États et les tribunaux. Une plainte n'est pas une condamnation : la justice n'a rien tranché.",
-        "source": "MacRumors - https://www.macrumors.com/2026/12/16/ai-risk-lawsuit-states/ ; CyberScoop - https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards/"
+        "category": "monde",
+        "headline": "États-Unis : le Congrès annule le veto de Donald Trump sur les dossiers Epstein",
+        "body": "Donald Trump avait opposé son veto, tard le 16 décembre, à une loi qui oblige le ministère de la Justice à publier davantage de documents sur Jeffrey Epstein. Le 17, la Chambre des représentants (415 voix contre 5) puis le Sénat (98 contre 1) ont annulé ce veto, bien au-delà des deux tiers nécessaires : le texte devient donc une loi. Le ministre de la Justice, Todd Blanche, a prévenu que certaines parties seraient contestées devant les tribunaux.",
+        "why": "Il est rare qu'un Congrès tenu par le parti du président annule son veto : c'est un exemple concret de la séparation des pouvoirs aux États-Unis.",
+        "source": "NPR - https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency ; The Washington Post - https://www.washingtonpost.com/politics/2026/12/17/house-votes-override-trumps-veto-epstein-bill-stunning-rebuke/"
       }
     ],
     "names": [
       {
-        "name": "Pablo Hernández de Cos",
-        "role": "Futur président de la BCE, ancien gouverneur de la Banque d'Espagne",
-        "why": "Les dirigeants européens l'ont choisi le 16 décembre pour succéder à Christine Lagarde ; il doit entrer en fonction le 8 février 2027."
-      },
-      {
         "name": "Christine Lagarde",
         "role": "Présidente de la Banque centrale européenne",
-        "why": "Elle annonce ce jeudi la décision de taux de la BCE et quitte son poste début février, avant la fin prévue de son mandat."
+        "why": "Elle a annoncé le 17 décembre la troisième hausse de taux de l'année. Elle quitte son poste début février 2027 ; Pablo Hernández de Cos lui succédera."
+      },
+      {
+        "name": "Andrew Bailey",
+        "role": "Gouverneur de la Banque d'Angleterre",
+        "why": "Il a voté avec la courte majorité (5 contre 4) qui a laissé le taux britannique à 4 %, contre les attentes des économistes."
+      },
+      {
+        "name": "Kazuo Ueda",
+        "role": "Gouverneur de la Banque du Japon",
+        "why": "Sa banque centrale a porté son taux à 1,5 % le 18 décembre, un niveau inédit depuis une trentaine d'années, et annonce d'autres hausses."
       },
       {
         "name": "Sébastien Lecornu",
         "role": "Premier ministre français",
-        "why": "Il fait adopter les budgets 2027 par une série de 49.3 et a résisté à toutes les motions de censure depuis le 11 décembre."
+        "why": "Il a déclenché les deux derniers 49.3 de la séquence budgétaire ; l'adoption définitive des budgets 2027 dépend du rejet des motions de censure ce vendredi."
       },
       {
-        "name": "António Costa",
-        "role": "Président du Conseil européen",
-        "why": "Il a présidé le sommet du 16 décembre et contredit Donald Trump sur la volonté de paix de la Russie."
+        "name": "Laure Miller",
+        "role": "Députée de la Marne (groupe EPR)",
+        "why": "Elle porte le projet de loi qui veut interdire certains réseaux sociaux aux moins de 15 ans, comme le premier texte censuré en 2026."
       },
       {
-        "name": "Volodymyr Zelensky",
-        "role": "Président de l'Ukraine",
-        "why": "Présent à Bruxelles, il cherche des garanties de financement et l'avancée de l'adhésion de son pays à l'UE."
+        "name": "Todd Blanche",
+        "role": "Ministre de la Justice des États-Unis (Attorney General)",
+        "why": "Il a annoncé que son ministère contesterait en justice une partie de la loi sur les dossiers Epstein, adoptée malgré le veto présidentiel."
       }
     ],
     "terms": [
       {
-        "term": "Taux de dépôt (BCE)",
-        "definition": "Taux auquel les banques placent leur argent à la BCE. C'est le principal taux directeur de la zone euro : quand il monte, le crédit devient plus cher, ce qui freine l'inflation mais aussi l'activité."
+        "term": "Effets de second tour",
+        "definition": "Quand une hausse de prix au départ limitée (par exemple l'énergie) se diffuse au reste de l'économie : les entreprises montent leurs prix, les salariés obtiennent des hausses de salaire, et l'inflation s'installe. C'est ce que les banques centrales veulent éviter."
       },
       {
-        "term": "Note de conjoncture",
-        "definition": "Document publié plusieurs fois par an par l'Insee, qui fait le point sur l'économie française et donne des prévisions à court terme : croissance, emploi, chômage, prix."
+        "term": "Veto présidentiel (États-Unis)",
+        "definition": "Droit du président américain de refuser de signer une loi votée par le Congrès. Le Congrès peut passer outre si les deux tiers des élus de chaque chambre votent à nouveau le texte."
       },
       {
-        "term": "Transposition d'une directive",
-        "definition": "Une directive européenne fixe des objectifs communs ; chaque pays doit ensuite voter sa propre loi pour l'appliquer. Cette étape s'appelle la transposition, et elle a une date limite."
+        "term": "Prime de risque géopolitique",
+        "definition": "Supplément de prix que les acheteurs acceptent de payer, par exemple sur le pétrole, quand une guerre ou une tension menace l'approvisionnement. Elle monte et descend au gré des nouvelles."
       },
       {
-        "term": "Capitalisation boursière",
-        "definition": "Valeur d'une entreprise en Bourse : le cours de l'action multiplié par le nombre d'actions. Quand l'action chute, la capitalisation baisse d'autant."
+        "term": "Lecture définitive",
+        "definition": "Dernière étape du vote d'une loi quand députés et sénateurs ne se sont pas mis d'accord : l'Assemblée nationale a alors le dernier mot. Avec le 49.3, le texte est adopté sans vote, sauf si une motion de censure passe."
       }
     ]
   },
   "week": {
-    "title": "Semaine du 11 au 17 déc. : budget, G20, UE-Inde, banques centrales",
-    "summary": "En France, le gouvernement Lecornu a fait passer ses budgets à coups de 49.3 et résisté à dix motions de censure, pendant que l'Insee annonçait un chômage en hausse. Le G20 de Miami s'est conclu sans mention du climat ni de l'Ukraine, et l'UE a signé son accord commercial avec l'Inde. En Bourse, le CAC 40 a enchaîné cinq baisses alors que Wall Street rebondissait. La semaine se termine avec les décisions de la BCE, de la Banque d'Angleterre et de la Banque du Japon, attendues en hausse.",
+    "title": "Semaine du 12 au 18 déc. : hausses de taux, budget 2027, G20, rebond des Bourses",
+    "summary": "La semaine a été dominée par les banques centrales : la BCE et la Banque du Japon ont relevé leurs taux, tandis que la Banque d'Angleterre a surpris en ne bougeant pas. En France, le gouvernement Lecornu a fait passer ses budgets à coups de 49.3 et résisté à dix motions de censure ; l'adoption définitive est attendue le 18 au soir. Le G20 de Miami s'est conclu sans mention du climat ni de l'Ukraine, et l'UE a signé son accord commercial avec l'Inde. En Bourse, le CAC 40 a enchaîné cinq baisses avant un rebond mené par les valeurs de l'IA. Dans le Golfe, les attaques de pétroliers ont repris et fait remonter le pétrole.",
     "items": [
       {
         "category": "marchés",
-        "headline": "Bourses : cinq baisses d'affilée pour le CAC 40, Wall Street rebondit avec les puces",
-        "body": "Le CAC 40 a reculé cinq séances de suite jusqu'au 16 décembre, où il a fini à 8 012,95 points (-1,37 %), plombé par l'automobile : Stellantis a perdu 9 %. En début de semaine, la suspension de livraisons de Nvidia vers la Chine avait fait chuter les valeurs des puces. Le 16, Wall Street a rebondi (S&P 500 +1,17 %) après un contrat de 8,5 milliards de dollars entre Micron et Apple.",
-        "why": "Les marchés sont suspendus aux valeurs de l'IA, aux relations Washington-Pékin et aux taux. Paris et New York ne réagissent pas toujours dans le même sens.",
-        "source": "BFM Bourse - https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-febrile-avant-la-derniere-reunion-monetaire-de-la-bce-de-2026-le-cac-40-s-enfonce-en-direction-des-8000-points-1175784.html ; Yahoo Finance (AP) - https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html ; Seoul Economic Daily - https://en.sedaily.com/world/2026/12/17/chip-stocks-rebound-on-micron-apple-deal-china-hopes-nasdaq"
+        "headline": "Bourses : cinq baisses d'affilée pour le CAC 40, puis un fort rebond mené par les puces",
+        "body": "Le CAC 40 a reculé cinq séances de suite jusqu'au 16 décembre (8 012,95 points), plombé par l'automobile : Stellantis a perdu 9 % ce jour-là. Le 17, il a repris 0,77 % à 8 074,45 points. À Wall Street, le S&P 500 a gagné 1,17 % le 16 puis 3,2 % le 17, à 7 196,60 points, avec Nvidia en hausse de près de 12 %. Le déclencheur : des discussions rapportées par Bloomberg, dans lesquelles Anthropic chercherait environ 17 milliards de dollars pour acheter des puces Nvidia.",
+        "why": "Les marchés sont suspendus aux valeurs de l'IA, aux relations Washington-Pékin et aux taux. Paris suit Wall Street sur la tech, mais reste freiné par l'automobile et le luxe.",
+        "source": "BFM Bourse - https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-febrile-avant-la-derniere-reunion-monetaire-de-la-bce-de-2026-le-cac-40-s-enfonce-en-direction-des-8000-points-1175784.html ; BFM Bourse - https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-relance-par-l-euphorie-a-wall-street-le-cac-40-brise-sa-spirale-baissiere-1175894.html ; Yahoo Finance (AP) - https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html ; Yahoo Finance - https://finance.yahoo.com/markets/stocks/article/anthropic-in-talks-to-buy-17-billion-in-nvidia-chips-171327710.html"
       },
       {
         "category": "marchés",
-        "headline": "Banques centrales : BCE et Banque d'Angleterre décident le 17, le Japon le 18, un successeur pour Lagarde",
-        "body": "La BCE annonce ses taux le 17 décembre : tous les économistes interrogés par Reuters attendent une hausse du taux de dépôt à 2,75 %. La Banque d'Angleterre se prononce le même jour, avec une hausse de 4 % à 4,25 % jugée probable mais un vote annoncé serré. La Banque du Japon suit le 18. Le 16, les dirigeants européens ont désigné Pablo Hernández de Cos pour succéder à Christine Lagarde en février.",
-        "why": "Ce sont des attentes, pas des résultats : aucune de ces décisions n'était connue à l'écriture. Une vague de hausses simultanées marquerait un net durcissement monétaire mondial.",
-        "source": "Axios - https://www.axios.com/2026/12/16/ecb-president-hernandez-de-cos-lagarde ; France 24 (AFP) - https://www.france24.com/fr/info-en-continu/20261216-bce-probable-dernier-tour-de-vis-mon%C3%A9taire-sous-la-pr%C3%A9sidence-lagarde ; IG - https://www.ig.com/uk/learn/trading/uk-interest-rates-bank-of-england-december-2026 ; Zonebourse - https://www.zonebourse.com/actualite-bourse/la-banque-du-japon-a-informe-le-gouvernement-qua-elle-prevoyait-de-relever-son-taux-directeur-de-1-ce7851d2d181f724"
+        "headline": "Banques centrales : la BCE et le Japon montent leurs taux, Londres surprend en attendant",
+        "body": "Le 17 décembre, la BCE a relevé son taux de dépôt à 2,75 %, sa troisième hausse de l'année, et prévoit 3,1 % d'inflation en 2027. Le même jour, la Banque d'Angleterre a gardé son taux à 4 % par 5 voix contre 4, contre les attentes, en laissant ouverte une hausse en février. Le 18, la Banque du Japon est passée de 1,25 % à 1,5 %, un plus haut depuis environ 31 ans. Le 16, les dirigeants européens avaient désigné Pablo Hernández de Cos pour succéder à Christine Lagarde en février.",
+        "why": "Les attentes de l'édition précédente sont confirmées pour la BCE et le Japon, démenties pour Londres. Partout, c'est l'énergie chère qui oblige à garder des taux élevés.",
+        "source": "Boursorama (AFP) - https://www.boursorama.com/bourse/actualites/la-bce-releve-ses-taux-face-a-un-choc-energetique-plus-durable-qu-anticipe-3ed461fb947f8ca041eb6399650f9e1d ; Boursorama (Reuters) - https://www.boursorama.com/bourse/actualites/gb-la-boe-cree-la-surprise-et-maintient-ses-taux-une-hausse-probable-en-fevrier-5e682e84924a88d42d4da47e4be8dee4 ; Stock Analysis - https://stockanalysis.com/news/boj-raises-rates-december-2026/ ; The Japan Times - https://www.japantimes.co.jp/business/2026/12/18/economy/boj-raises-rates/ ; Axios - https://www.axios.com/2026/12/16/ecb-president-hernandez-de-cos-lagarde"
       },
       {
         "category": "france",
-        "headline": "Budget 2027 : dix motions de censure rejetées en six jours, adoption finale visée vendredi",
-        "body": "Après l'échec de la commission mixte paritaire, Sébastien Lecornu a enchaîné les 49.3 sur les budgets de l'État et de la Sécurité sociale. Du 11 au 16 décembre, dix motions de censure de la gauche ont été repoussées, le RN refusant de les voter ; aucune n'a dépassé 172 voix, selon le média Upside. Les dernières motions sont attendues vendredi 18 décembre, avant une possible saisine du Conseil constitutionnel.",
-        "why": "Le budget passe sans majorité claire grâce au RN, qui ne censure pas : cela montre la fragilité du gouvernement et le poids du RN à l'Assemblée.",
-        "source": "LCP - https://lcp.fr/actualites/budget-2027-les-quatre-motions-de-censure-de-gauche-repoussees-deux-nouveaux-493 ; Upside - https://www.upside24.com/articles/budget-2027-lecornu-resiste-censures-charge-dette ; Toute l'Europe - https://www.touteleurope.eu/vie-politique-des-etats-membres/budget-2027-sebastien-lecornu-surmonte-quatre-nouvelles-motions-de-censure-et-declenche-deux-nouveaux-49-3/"
+        "headline": "Budget 2027 : dix motions de censure rejetées, adoption définitive attendue le 18 au soir",
+        "body": "Après l'échec de la commission mixte paritaire, Sébastien Lecornu a enchaîné les 49.3 sur les budgets de l'État et de la Sécurité sociale. Du 11 au 16 décembre, dix motions de censure de la gauche ont été repoussées, le RN refusant de les voter. Les deux derniers 49.3 ont été déclenchés le 16 ; les textes seront définitivement adoptés vendredi 18 au soir si les dernières motions échouent. Au Sénat, des élus LR et centristes ont quitté l'hémicycle pour protester contre l'effort demandé aux collectivités.",
+        "why": "Le budget passe sans majorité claire parce que le RN ne censure pas : cela montre la fragilité du gouvernement. Le résultat du vote final reste à vérifier.",
+        "source": "LCP - https://lcp.fr/actualites/budget-2027-les-quatre-motions-de-censure-de-gauche-repoussees-deux-nouveaux-493 ; franceinfo (AFP) - https://www.franceinfo.fr/economie/budget/sebastien-lecornu-active-deux-derniers-49-3-sur-le-budget-de-l-etat-et-le-budget-de-la-secu-pour-2027-leur-adoption-definitive-attendue-vendredi_8332641.html ; Petites Affiches - https://www.petitesaffiches.fr/politique,104/l-essentiel-de-l-actualite-de-ce,48338.html"
       },
       {
         "category": "économie",
@@ -155,24 +160,24 @@
       },
       {
         "category": "géopolitique",
-        "headline": "Ukraine : échange de prisonniers, offre de négociations de Merz et soutien réaffirmé de l'UE",
-        "body": "Le 15 décembre, Kiev et Moscou ont chacun libéré 500 prisonniers, première étape d'un échange d'environ 3 400 personnes. En marge du G20, le chancelier allemand Friedrich Merz a proposé à la Russie des négociations de paix incluant l'Ukraine, les Européens et Washington. Le 16, le sommet européen a réaffirmé son soutien à Kiev et veut ouvrir tous les chapitres d'adhésion avant la fin de l'année.",
-        "why": "L'Europe cherche à s'inviter à la table des discussions, jusqu'ici dominées par Washington ; c'est un fil à suivre pour les épreuves de culture générale.",
-        "source": "La Presse (Canada) - https://www.lapresse.ca/international/europe/2026-12-15/l-ukraine-et-la-russie-echangent-500-prisonniers-de-guerre-de-chaque-camp.php ; franceinfo - https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-l-union-europeenne-affiche-son-soutien-a-volodymyr-zelensky-malmene-au-g20_8332899.html"
+        "headline": "Ukraine : échange de prisonniers, soutien réaffirmé de l'UE et 22e paquet de sanctions contre Moscou",
+        "body": "Le 15 décembre, Kiev et Moscou ont chacun libéré 500 prisonniers, première étape d'un échange d'environ 3 400 personnes. Le 16, le sommet européen a réaffirmé son soutien à Kiev et veut ouvrir tous les chapitres d'adhésion avant la fin de l'année. Le 17, le Conseil de l'UE a adopté un 22e paquet de sanctions : les sanctions économiques sont prolongées de 36 mois, jusqu'à fin 2029, six banques russes de plus voient leurs avoirs gelés et 74 navires de la « flotte fantôme » sont ajoutés à la liste.",
+        "why": "L'Europe cherche à peser dans des discussions jusqu'ici dominées par Washington. Prolonger les sanctions de trois ans d'un coup évite d'avoir à les revoter tous les six mois.",
+        "source": "La Presse (Canada) - https://www.lapresse.ca/international/europe/2026-12-15/l-ukraine-et-la-russie-echangent-500-prisonniers-de-guerre-de-chaque-camp.php ; franceinfo - https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-l-union-europeenne-affiche-son-soutien-a-volodymyr-zelensky-malmene-au-g20_8332899.html ; Agence Europe - https://agenceurope.eu/fr/bulletin/article/14006/11/lue-adopte-son-22e-paquet-de-sanctions ; Libnanews - https://libnanews.com/russie-lue-adopte-son-22%E1%B5%89-paquet-de-sanctions-et-prolonge-les-mesures-jusquen-2029"
       },
       {
         "category": "géopolitique",
-        "headline": "Détroit d'Ormuz : nouvelle attaque sur un pétrolier, la reprise des exportations du Golfe fragilisée",
-        "body": "Le 14 décembre, un pétrolier quittant le détroit a été touché par un projectile non identifié près d'Oman, selon l'organisme britannique UKMTO. La marine iranienne affirme que cinq pétroliers ont heurté des mines, ce que les États-Unis démentent ; rien n'est confirmé de façon indépendante. Le trafic reste inférieur d'environ 60 % à son niveau d'avant la guerre.",
-        "why": "Ormuz est le passage de plus d'un cinquième du pétrole mondial : toute attaque pèse sur les prix de l'énergie et l'inflation. Les affirmations iraniennes ne sont pas vérifiées.",
-        "source": "L'Energeek - https://lenergeek.com/2026/12/14/petrole-ormuz-attaque-exportations-golfe-decembre-2026/ ; France 24 - https://www.france24.com/fr/moyen-orient/20261214-en-direct-iran-cible-koweit-centre-controle-drones-americains-gaza-israel"
+        "headline": "Détroit d'Ormuz : les attaques de pétroliers reprennent, le Brent remonte à 89,66 dollars",
+        "body": "Le 14 décembre, un pétrolier quittant le détroit a été touché par un projectile près d'Oman, selon l'organisme britannique UKMTO. Le 17, trois autres pétroliers ont été attaqués dans la région, et le baril de Brent a bondi de 4,04 % à 89,66 dollars. L'Iran, en guerre depuis fin février, revendique le contrôle du détroit ; ses affirmations sur des mines ne sont pas confirmées de façon indépendante.",
+        "why": "Ormuz est le passage d'une grande part du pétrole mondial : chaque attaque fait monter les prix de l'énergie, donc l'inflation, donc les taux.",
+        "source": "L'Energeek - https://lenergeek.com/2026/12/14/petrole-ormuz-attaque-exportations-golfe-decembre-2026/ ; Allnews (AFP) - https://www.allnews.ch/content/march%C3%A9s/p%C3%A9trole-les-prix-grimpent-face-aux-attaques-de-navires-au-moyen-orient"
       },
       {
-        "category": "tech",
-        "headline": "OpenAI lance GPT-6.3 Astra, avec un mode « persistant » de plusieurs heures",
-        "body": "Le 11 décembre, OpenAI a commencé à déployer ce nouveau modèle phare dans ChatGPT, Codex et son API, à prix inchangé par rapport à la version précédente. Il ajoute la perception native de l'audio et de la vidéo et un mode capable de travailler jusqu'à 24 heures sur une tâche. Les performances annoncées viennent d'OpenAI elle-même.",
-        "why": "La course aux modèles s'accélère (nouvelle version en moins d'un mois) et se déplace vers des agents autonomes ; les benchmarks sont des chiffres de l'éditeur.",
-        "source": "Fortune - https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/ ; MacRumors - https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/"
+        "category": "france",
+        "headline": "Réseaux sociaux : un nouveau projet de loi pour interdire certaines plateformes aux moins de 15 ans",
+        "body": "Présenté en Conseil des ministres le 17 décembre, le texte vise les plateformes qui utilisent des fonctions jugées addictives, comme le défilement infini : TikTok, Instagram et X sont notamment concernés. Une première loi, votée en juillet 2026, avait été censurée par le Conseil constitutionnel. Le gouvernement vise une application au 1er avril 2027.",
+        "why": "Un exemple du parcours d'une loi (vote, censure, réécriture) et un enjeu pour le modèle économique des plateformes.",
+        "source": "LCP - https://lcp.fr/actualites/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-ce-que-contient-le-texte-presente ; franceinfo - https://www.franceinfo.fr/internet/reseaux-sociaux/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-un-nouveau-texte-presente-en-conseil-des-ministres-pour-cibler-les-reseaux-sociaux-nocifs_8333133.html"
       },
       {
         "category": "tech",
@@ -186,7 +191,7 @@
       {
         "name": "Christine Lagarde",
         "role": "Présidente de la BCE",
-        "why": "Elle annonce la décision de la BCE le 17 décembre et quitte son poste début février 2027."
+        "why": "Elle a annoncé le 17 décembre la troisième hausse de taux de l'année et quitte son poste début février 2027."
       },
       {
         "name": "Pablo Hernández de Cos",
@@ -196,7 +201,17 @@
       {
         "name": "Sébastien Lecornu",
         "role": "Premier ministre français",
-        "why": "Il a recouru à plusieurs 49.3 pour les budgets 2027 de l'État et de la Sécurité sociale, et résisté à dix motions de censure."
+        "why": "Il a recouru à une série de 49.3 pour les budgets 2027 de l'État et de la Sécurité sociale, et résisté à dix motions de censure."
+      },
+      {
+        "name": "Andrew Bailey",
+        "role": "Gouverneur de la Banque d'Angleterre",
+        "why": "Il a voté le 17 décembre avec la courte majorité (5 contre 4) qui a laissé le taux britannique à 4 %."
+      },
+      {
+        "name": "Kazuo Ueda",
+        "role": "Gouverneur de la Banque du Japon",
+        "why": "Sa banque centrale a relevé son taux à 1,5 % le 18 décembre, un plus haut depuis une trentaine d'années."
       },
       {
         "name": "António Costa",
@@ -204,24 +219,14 @@
         "why": "Il a présidé le sommet européen du 16 décembre, qui a réaffirmé le soutien de l'UE à l'Ukraine."
       },
       {
-        "name": "Friedrich Merz",
-        "role": "Chancelier allemand",
-        "why": "Il a proposé à la Russie des négociations de paix avec l'Ukraine, les Européens et les États-Unis."
-      },
-      {
         "name": "Maroš Šefčovič",
         "role": "Commissaire européen au commerce",
         "why": "Il a signé l'accord UE-Inde le 16 décembre."
       },
       {
-        "name": "Andrew Bailey",
-        "role": "Gouverneur de la Banque d'Angleterre",
-        "why": "Son vote est jugé décisif pour la décision de taux britannique du 17 décembre."
-      },
-      {
-        "name": "Kazuo Ueda",
-        "role": "Gouverneur de la Banque du Japon",
-        "why": "Ses signaux ont convaincu les marchés d'une hausse de taux le 18 décembre."
+        "name": "Volodymyr Zelensky",
+        "role": "Président de l'Ukraine",
+        "why": "Présent au sommet de Bruxelles le 16 décembre, il cherche des garanties de financement et l'avancée de l'adhésion de son pays à l'UE."
       }
     ],
     "terms": [
@@ -232,6 +237,10 @@
       {
         "term": "Taux de dépôt (BCE)",
         "definition": "Taux auquel les banques placent leur argent à la BCE. C'est le principal taux directeur de la zone euro, celui qui sert de repère à sa politique monétaire."
+      },
+      {
+        "term": "Effets de second tour",
+        "definition": "Quand une hausse de prix au départ limitée, comme celle de l'énergie, se diffuse aux autres prix et aux salaires, ce qui installe l'inflation dans la durée."
       },
       {
         "term": "Motion de censure",
