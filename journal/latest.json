@@ -1,147 +1,166 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-21",
   "today": {
-    "title": "19 déc. : les budgets 2027 définitivement adoptés, le CAC 40 repasse les 8 100 points, la Banque de France abaisse ses prévisions",
-    "summary": "Le 18 décembre au soir, les budgets 2027 de l'État et de la Sécurité sociale ont été définitivement adoptés : les quatre dernières motions de censure ont échoué. C'était le vote laissé en suspens dans l'édition d'hier. Le même jour, la Banque de France a encore abaissé ses prévisions de croissance et annoncé une probable hausse du taux du Livret A en février. En Bourse, Paris et Wall Street ont fini la semaine en hausse, mais Stellantis ralentit ses usines et a perdu plus de 14 % en cinq jours. À l'ONU, une résolution portée par la France organise le départ des casques bleus du Liban en 2027. Le pétrole reste autour de 90 dollars.",
+    "title": "21 déc. : mobilisation du 19 décembre et commerces en berne, rachat de SFR signé, le pont de Crimée de nouveau frappé",
+    "summary": "Le week-end a été marqué en France par une nouvelle journée de mobilisation contre la vie chère, samedi 19 décembre : 73 000 manifestants selon le ministère de l'Intérieur, 662 interpellations, et des commerçants qui disent avoir perdu 40 % de leur chiffre d'affaires. Le même jour, Orange, Free et Bouygues Telecom ont signé le rachat de SFR pour 20,35 milliards d'euros. Dimanche, l'Ukraine a de nouveau frappé le pont de Crimée et le Hezbollah a rassemblé une foule immense à Beyrouth, où Emmanuel Macron est attendu ce lundi. Aux États-Unis, le Sénat a bloqué la loi annuelle sur la défense, une première en 65 ans, mais a voté un contrôle renforcé des exportations de puces d'IA. Les Bourses rouvrent ce lundi après une semaine de fort rebond à Wall Street.",
     "items": [
       {
         "category": "france",
-        "headline": "Budgets 2027 : adoption définitive après le rejet des quatre dernières motions de censure",
-        "body": "Le 18 décembre au soir, les députés ont rejeté quatre motions de censure, deux déposées par LFI, les écologistes et les communistes, deux par le PS. Elles ont réuni entre 119 et 149 voix, loin des 288 nécessaires, car le RN s'est abstenu. Les budgets de l'État et de la Sécurité sociale sont donc définitivement adoptés. Ils visent un déficit public de 5 % du PIB en 2027, avec environ 47 milliards d'euros d'économies nouvelles : gel du point d'indice des fonctionnaires, des APL et de la prime d'activité, effort de 5,4 milliards demandé aux collectivités, surtaxe reconduite sur les grandes entreprises.",
-        "why": "C'est la réponse à la question laissée ouverte hier. Le texte n'est pas encore en vigueur : LFI et le PS ont annoncé saisir le Conseil constitutionnel, qui peut encore annuler certaines mesures.",
-        "source": "Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/les-budgets-de-l-etat-et-de-la-securite-sociale-pour-2027-definitivement-adoptes-de60269517ef6de42befdcebe46c450b ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/budgets-2027-les-grandes-mesures-des-textes-adoptes-936a6fb4fac28d942098d755a8f116ce ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/les-budgets-definitivement-adoptes-les-debats-de-fond-renvoyes-a-la-presidentielle-3d1ff839edce1900472228e463e33780"
+        "headline": "Mobilisation du 19 décembre contre la vie chère : 73 000 manifestants et 662 interpellations",
+        "body": "Samedi 19 décembre, premier jour des vacances scolaires, une nouvelle journée de mobilisation contre la vie chère a eu lieu, à la suite d'appels lancés sur les réseaux sociaux. Le ministère de l'Intérieur a compté 73 000 manifestants, dont 5 500 à Paris ; l'Union étudiante en revendique 100 000. Les cortèges étaient souvent interdits ou éloignés des centres-villes, 70 000 policiers et gendarmes étaient déployés et 662 personnes ont été interpellées. La nuit suivante a été calme, selon une source policière citée par l'AFP.",
+        "why": "Le mouvement, parti à l'automne des lycéens et des étudiants, s'essouffle en nombre (550 000 manifestants le 17 octobre selon l'Intérieur) mais reste un sujet politique à quatre mois de la présidentielle. Compare toujours les chiffres du gouvernement et ceux des organisateurs.",
+        "source": "Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/mobilisation-sociale-quelques-tensions-et-une-mobilisation-limitee-c68f224b9e98590838f06fe34ec8fa12 ; Boursorama (AFP) - https://boursorama.com/actualite-economique/actualites/nuit-calme-apres-la-journee-de-mobilisation-samedi-en-france-ad8294f126be4970a5fd30590404456d"
       },
       {
         "category": "économie",
-        "headline": "La Banque de France abaisse encore ses prévisions : 0,2 % de croissance en 2026, 0,5 % en 2027",
-        "body": "Le 18 décembre, la Banque de France a ramené sa prévision de croissance pour 2026 de 0,4 % à 0,2 %, et celle de 2027 de 0,9 % à 0,5 %. Elle attend un chômage au plus haut à 8,4 % l'an prochain, puis une reprise en 2028 (1 %) et 2029 (1,2 %). Les causes citées : l'énergie de nouveau chère, le crédit plus coûteux et l'incertitude politique à moins de cinq mois de la présidentielle. Son gouverneur, Emmanuel Moulin, a aussi indiqué que le taux du Livret A pourrait passer de 1,7 % à environ 2,5 % au 1er février 2027.",
-        "why": "Le budget 2027 est bâti sur 0,5 % de croissance : la marge d'erreur est faible. Le Livret A montre le lien direct entre inflation, taux de la BCE et épargne des ménages.",
-        "source": "Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/la-banque-de-france-revoit-encore-a-la-baisse-ses-previsions-de-croissance-7ef2d564467b362a16163916f99d8450 ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/livret-a-le-taux-pourrait-etre-revalorise-a-environ-2-5-selon-la-banque-de-france-4087a06b276aea5b9cca5244fb40d468"
-      },
-      {
-        "category": "marchés",
-        "headline": "Le CAC 40 gagne 0,99 % à 8 154,31 points, mais recule de 0,92 % sur la semaine",
-        "body": "Le 18 décembre, l'indice parisien a enchaîné une deuxième hausse et repassé les 8 100 points, dans le sillage de Wall Street. Sur l'ensemble de la semaine, il reste en baisse à cause des deux fortes chutes de mardi et mercredi. Stellantis a repris 2,2 % malgré un avis plus négatif de la banque JPMorgan, mais le titre perd 14,53 % sur la semaine. Hors CAC 40, la société de biotechnologie Nanobiotix a chuté de près de 35 % après le report de l'échéance de son principal essai clinique.",
-        "why": "Regarde toujours la semaine entière et pas seulement la dernière séance : deux jours de hausse n'ont pas effacé les pertes du début de semaine.",
-        "source": "BFM Bourse - https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-fin-de-semaine-positive-pour-le-cac-40-qui-repasse-au-dessus-des-8100-points-1175974.html ; Boursorama (Reuters) - https://www.boursorama.com/bourse/actualites/l-europe-finit-en-hausse-assimilant-les-dernieres-donnees-de-l-annee-83656051a25f639b5bcc2216b1728662"
-      },
-      {
-        "category": "marchés",
-        "headline": "Wall Street termine encore en hausse : le Nasdaq prend 1,92 %, malgré les chutes de Micron et de Nike",
-        "body": "Le 18 décembre, le S&P 500 a gagné 1,46 %, le Nasdaq 1,92 % et le Dow Jones 1,23 %, dans la continuité des séances précédentes. Micron, fabricant de puces mémoire, a pourtant perdu 6,22 % : ses résultats sont records, mais ses prévisions ont déçu, selon l'AFP. Nike a cédé 6,65 % après un chiffre d'affaires trimestriel en baisse de 11 %, à 11 milliards de dollars.",
-        "why": "Une entreprise peut publier des ventes records et baisser en Bourse : ce qui compte, c'est l'écart avec ce que les investisseurs espéraient pour la suite.",
-        "source": "Boursorama (AFP) - https://www.boursorama.com/bourse/actualites/wall-street-cloture-en-hausse-malgre-le-repli-de-micron-1efb07d81c1a8582c38127ca2e489506 ; Stock Titan - https://www.stocktitan.net/articles/stock-market-today-live-december-18-2026"
+        "headline": "Commerces : 40 % de chiffre d'affaires en moins le dernier samedi avant Noël, selon CCI France",
+        "body": "Le réseau des chambres de commerce, CCI France, estime que le chiffre d'affaires des commerçants a reculé de 40 % samedi 19 décembre par rapport au dernier samedi avant Noël de 2025. Son président, Alain Di Crescenzo, juge la situation « très préoccupante ». L'Umih, qui représente les cafés, hôtels et restaurants, parle de pertes de 40 à 80 % dans les centres-villes. Une fédération du commerce de proximité demande le droit d'ouvrir certains dimanches en janvier pour se rattraper.",
+        "why": "Décembre est le mois le plus important de l'année pour beaucoup de commerces : un samedi perdu pèse lourd. C'est un exemple concret du coût économique d'un conflit social, à rapprocher de la croissance déjà presque nulle.",
+        "source": "Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/les-commercants-lourdement-penalises-par-les-manifestations-avant-noel-cc9e882a894394b34ab163ce99a5f992"
       },
       {
         "category": "économie",
-        "headline": "Stellantis ralentit ses usines en Europe et en Amérique du Nord face à la chute de ses ventes",
-        "body": "Selon l'AFP, le constructeur de Peugeot, Fiat et Jeep réduit la cadence sur de nombreux sites. L'usine de Toledo North, aux États-Unis, sera à l'arrêt presque tout le mois de janvier ; celle de Melfi, en Italie, du 21 décembre au 10 février ; Mirafiori, à Turin, passera à une seule équipe. Le groupe applique un plan annoncé en mai : réduire sa capacité européenne de plus de 800 000 véhicules par an d'ici 2030, sans fermer de site, pour utiliser ses usines à 80 % contre 60 % aujourd'hui.",
-        "why": "Une usine qui tourne à 60 % coûte cher, car les frais fixes restent les mêmes. C'est un cas d'école sur les surcapacités de l'automobile européenne, et l'explication de la chute du titre cette semaine.",
-        "source": "Boursorama (AFP) - https://www.boursorama.com/bourse/actualites/face-a-la-crise-stellantis-reduit-ses-capacites-de-production-e4a81e6a287631b4af64f38e2fbe88f7 ; France 24 (AFP) - https://www.france24.com/fr/info-en-continu/20261217-face-%C3%A0-la-crise-stellantis-r%C3%A9duit-ses-capacit%C3%A9s-de-production"
+        "headline": "Télécoms : Orange, Free et Bouygues Telecom signent le rachat de SFR pour 20,35 milliards d'euros",
+        "body": "Selon le site Clubic, les trois opérateurs ont signé samedi 19 décembre leur engagement ferme auprès d'Altice, la maison mère de SFR. Le prix, 20,35 milliards d'euros dette comprise, serait financé à environ 42 % par Bouygues Telecom, 31 % par Free et 27 % par Orange ; une avance de 750 millions est versée à la signature. La veille, trois syndicats avaient signé un accord social : un emploi est garanti aux 8 000 salariés concernés, jusqu'à 24 mois après la vente. L'Autorité de la concurrence doit encore donner son feu vert, et l'opération pourrait aboutir fin 2027.",
+        "why": "La France passerait de quatre à trois opérateurs : moins de concurrence peut vouloir dire des prix plus élevés, d'où le rôle clé de l'Autorité de la concurrence. C'est un cas d'école de concentration d'un secteur.",
+        "source": "Clubic - https://clubic.com/actualite-645181-orange-free-et-bouygues-telecom-signent-enfin-pour-racheter-sfr-et-promettent-un-emploi-a-8-000-salaries.html"
+      },
+      {
+        "category": "marchés",
+        "headline": "Wall Street aborde la semaine de Noël après un rebond de 3,33 % du S&P 500 en cinq jours",
+        "body": "Les Bourses étaient fermées ce week-end et rouvrent ce lundi 21 décembre. Vendredi, le S&P 500 avait terminé à 7 301,33 points, soit un gain de 3,33 % sur la semaine, après trois séances de hausse d'affilée. Le taux des emprunts d'État américains à dix ans reste élevé, à 4,98 %. Selon Zonebourse, Anthropic et SpaceX entrent ce lundi dans l'indice Nasdaq 100, ce qui pourrait entraîner plus de 12 milliards de dollars d'achats automatiques d'après JPMorgan. L'indice des prix PCE, suivi de près par la banque centrale américaine, est attendu mercredi.",
+        "why": "Quand une action entre dans un grand indice, les fonds qui copient cet indice doivent l'acheter : c'est un effet mécanique à connaître. La semaine sera courte et calme en volumes, avec Noël vendredi.",
+        "source": "Boursorama (Zonebourse) - https://boursorama.com/bourse/actualites/wall-street-renoue-avec-l-optimisme-avant-les-fetes-5c9fea9fffd81276f6e16f729c18602a ; The Company Chronicle - https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
       },
       {
         "category": "géopolitique",
-        "headline": "Liban : l'ONU organise le départ des casques bleus de la Finul en 2027, sur un texte français",
-        "body": "Le 18 décembre, le Conseil de sécurité a adopté une résolution portée par la France. Le mandat de la Finul, force d'environ 7 500 casques bleus présente au sud du Liban depuis 1978, expire le 31 décembre. Le texte prévoit un retrait progressif tout au long de 2027 et maintient quelques missions, comme l'aide à l'armée libanaise pour le déminage et le lien entre les armées libanaise et israélienne. Le Conseil décidera d'ici fin mars d'un éventuel soutien international futur. Le Liban voulait une prolongation, les États-Unis s'y opposaient ; le Hezbollah rejette la résolution.",
-        "why": "La France garde un rôle diplomatique au Liban, mais le calendrier est dicté par Washington. Retiens aussi le fonctionnement du Conseil de sécurité : une opération de paix n'existe que tant qu'il renouvelle son mandat.",
-        "source": "Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/liban-le-conseil-de-securite-de-l-onu-autorise-la-finul-a-continuer-certaines-missions-en-2027-143a76ee7b374706e12c05166a559651 ; Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/liban-la-resolution-francaise-sur-un-retrait-progressif-et-ordonne-de-la-finul-adoptee-par-le-conseil-de-securite-b7a8155b01e2a0c7a8823675ae21332a"
+        "headline": "Ukraine : le pont de Crimée de nouveau frappé, 9,8 milliards d'euros attendus de l'UE cette semaine",
+        "body": "Dimanche 20 décembre, l'Ukraine a visé le pont qui relie la Russie à la Crimée annexée avec des drones et des missiles. Le responsable installé par Moscou, Sergueï Aksionov, parle de plus de 200 engins et d'un trafic suspendu ; l'armée ukrainienne dit avoir touché l'arche ferroviaire. L'AFP n'a pas pu vérifier les dégâts. Le pont avait déjà été frappé trois fois en novembre. Le même jour, Volodymyr Zelensky a annoncé que Kiev devrait recevoir cette semaine 9,8 milliards d'euros de l'UE, surtout pour ses dépenses de défense. Trois courtes trêves sont prévues pendant les fêtes, dont une du 24 au 26 décembre.",
+        "why": "Ce pont sert à ravitailler la Crimée et l'armée russe : le viser est un choix stratégique. Note que les bilans viennent des deux camps et ne sont pas vérifiés de façon indépendante.",
+        "source": "Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/le-pont-de-crimee-de-nouveau-attaque-par-l-ukraine-92aa654753c8900b17ef7f513fd3c585 ; Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/l-ukraine-recevra-9-8-milliards-d-euros-de-l-ue-cette-semaine-dit-zelensky-ff709b7b4062ba8efaacec154ead452e"
       },
       {
         "category": "géopolitique",
-        "headline": "Ormuz : le pétrole reste autour de 90 dollars, en hausse d'environ 6 % sur la semaine",
-        "body": "Le 18 décembre, le baril de Brent a terminé proche de 90 dollars, quasi stable sur la journée mais en hausse d'environ 6 % sur la semaine selon Reuters. Les Gardiens de la Révolution iraniens affirment que quatre pétroliers ont heurté des mines jeudi dans le détroit d'Ormuz ; cette affirmation vient d'une agence officielle iranienne. Un analyste de Commerzbank note pourtant que les expéditions par le détroit restent élevées : selon la société Kpler, elles atteignent environ 58 % de leur niveau d'avant-guerre.",
-        "why": "Le marché hésite entre la peur des attaques et le fait que le pétrole continue de passer. Distingue toujours ce qu'un camp affirme de ce qui est confirmé par des sources indépendantes.",
-        "source": "Prix du baril (AFP) - https://prixdubaril.com/news-petrole/75322-le-petrole-hesite-entre-flux-resilients-et-attaques-au-moyen-orient.html ; Boursorama (Reuters) - https://www.boursorama.com/bourse/actualites/l-europe-finit-en-hausse-assimilant-les-dernieres-donnees-de-l-annee-83656051a25f639b5bcc2216b1728662"
+        "headline": "Liban : démonstration de force du Hezbollah à Beyrouth, un mort, Emmanuel Macron attendu ce lundi",
+        "body": "Dimanche 20 décembre, le Hezbollah a réuni environ 200 000 personnes dans le centre de Beyrouth contre les autorités, selon l'AFP. Son chef, Naïm Qassem, a promis de poursuivre la contestation et réclamé l'expulsion de l'ambassadeur américain. En fin de rassemblement, un partisan du mouvement a été tué par balle ; quatre personnes ont été arrêtées. Le Premier ministre, Nawaf Salam, a appelé à l'unité. En toile de fond, un accord signé en juin avec Israël, sous l'égide de Washington, prévoit le désarmement du Hezbollah, mais son application est bloquée. Emmanuel Macron doit rendre visite ce lundi aux soldats français de la Finul.",
+        "why": "Cela prolonge l'article de la dernière édition sur le départ des casques bleus en 2027 : l'État libanais doit s'imposer face au Hezbollah au moment où la force de l'ONU prépare son retrait.",
+        "source": "Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/liban-le-premier-ministre-appelle-a-l-unite-apres-la-mort-d-un-partisan-du-hezbollah-8cbc2cc51a8587979e5aa7e0f9246695"
+      },
+      {
+        "category": "monde",
+        "headline": "États-Unis : le Sénat bloque la loi annuelle sur la défense, une première en 65 ans",
+        "body": "Dans la nuit du 19 au 20 décembre, le texte qui fixe chaque année la politique de défense américaine (le NDAA, environ 1 100 milliards de dollars) a recueilli 56 voix contre 42 au Sénat, alors qu'il en fallait 60 pour avancer. Les démocrates voulaient y limiter le pouvoir du président de lancer des frappes dans la guerre contre l'Iran, commencée fin février. Le Sénat a ensuite suspendu ses travaux jusqu'en janvier, quand s'installera le nouveau Congrès, où les démocrates seront majoritaires après leur victoire aux élections de novembre. Cette loi était votée chaque année depuis 65 ans, rappelle CNBC.",
+        "why": "Au Sénat américain, la majorité simple ne suffit pas : il faut 60 voix sur 100 pour passer outre l'obstruction. C'est aussi un signe du bras de fer entre le Congrès et Donald Trump sur la guerre.",
+        "source": "CNBC - https://www.cnbc.com/2026/12/20/senate-blocks-defense-policy-bill-approves-fisa-renewal.html"
       },
       {
         "category": "tech",
-        "headline": "Google va interdire aux agents d'IA non autorisés l'accès à ses plateformes publicitaires en janvier 2027",
-        "body": "Selon le site spécialisé The Decoder, Google a modifié les règles de ses outils publicitaires professionnels, Google Ad Manager et Google Marketing Platform. À partir de janvier 2027, les agents d'IA et les navigateurs autonomes devront avoir une autorisation explicite pour lire ou modifier des comptes et des campagnes. Google dit vouloir protéger ses plateformes contre les usages malveillants et recommande de passer par ses interfaces officielles (API).",
-        "why": "La publicité est la principale source de revenus de Google. Les agents d'IA, capables d'agir seuls sur un site, obligent les plateformes à décider qui a le droit d'automatiser quoi.",
-        "source": "The Decoder - https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/"
+        "headline": "Puces d'IA : le Sénat américain vote un contrôle renforcé des exportations, sur fond d'inquiétudes autour de Nvidia",
+        "body": "Dimanche 20 décembre, le Sénat américain a adopté un texte qui donne au Congrès un droit de regard sur l'exportation des puces d'intelligence artificielle les plus avancées, selon une dépêche reprise par Boursorama. Il oblige les entreprises à suivre leurs puces pour empêcher la contrebande et pousse les pays alliés à limiter leurs ventes à la Chine de machines servant à fabriquer des puces, comme celles du néerlandais ASML. La Chambre des représentants doit voter ce lundi 21 décembre.",
+        "why": "Les puces sont devenues un enjeu de puissance entre les États-Unis et la Chine. Pour des entreprises comme Nvidia ou ASML, une loi peut fermer un marché entier : c'est un risque politique que les investisseurs surveillent.",
+        "source": "Boursorama (Reuters) - https://boursorama.com/bourse/actualites/le-senat-americain-adopte-une-loi-sur-le-controle-des-exportations-sur-fond-d-inquietudes-concernant-nvidia-9e3217f9e0fad1e1ac8ddb4e6cb9d5d7"
       }
     ],
     "names": [
       {
-        "name": "Sébastien Lecornu",
-        "role": "Premier ministre français",
-        "why": "Ses budgets 2027 sont définitivement adoptés après sept 49.3 en deux semaines et quatorze motions de censure rejetées depuis le 11 décembre."
+        "name": "Laurent Nuñez",
+        "role": "Ministre de l'Intérieur",
+        "why": "Il a annoncé 662 interpellations le 19 décembre et jugé que le dispositif de sécurité avait « parfaitement fonctionné ». Il a aussi dit le 20 décembre que les dates de la présidentielle seraient tranchées dans les jours qui viennent."
       },
       {
-        "name": "Emmanuel Moulin",
-        "role": "Gouverneur de la Banque de France",
-        "why": "Il a annoncé le 18 décembre que le taux du Livret A pourrait monter à environ 2,5 % en février, et s'oppose à un relèvement de son plafond."
+        "name": "Alain Di Crescenzo",
+        "role": "Président de CCI France, le réseau des chambres de commerce et d'industrie",
+        "why": "Il a chiffré à 40 % la baisse du chiffre d'affaires des commerçants samedi 19 décembre."
       },
       {
-        "name": "Roland Lescure",
-        "role": "Ministre de l'Économie",
-        "why": "Il défend le budget 2027 et son objectif d'un déficit public ramené à 5 % du PIB."
+        "name": "Olivier Roussat",
+        "role": "Directeur général du groupe Bouygues",
+        "why": "Son groupe est le premier financeur du rachat de SFR. Il avait estimé en juin à 30 mois le temps nécessaire pour transférer les abonnés, selon Clubic."
       },
       {
-        "name": "Yaël Braun-Pivet",
-        "role": "Présidente de l'Assemblée nationale",
-        "why": "Elle a jugé que le 49.3 était « la moins mauvaise solution » pour faire adopter les budgets, plutôt que des ordonnances."
+        "name": "Volodymyr Zelensky",
+        "role": "Président de l'Ukraine",
+        "why": "Il a annoncé le 20 décembre le versement attendu de 9,8 milliards d'euros par l'UE, le jour d'une nouvelle frappe sur le pont de Crimée."
       },
       {
-        "name": "Jean-Noël Barrot",
-        "role": "Ministre français des Affaires étrangères",
-        "why": "Il a salué l'adoption de la résolution française sur un retrait « progressif et ordonné » de la Finul du Liban."
+        "name": "Naïm Qassem",
+        "role": "Chef du Hezbollah libanais",
+        "why": "Il a promis le 20 décembre, devant une foule immense à Beyrouth, de poursuivre la contestation contre les autorités libanaises."
+      },
+      {
+        "name": "Nawaf Salam",
+        "role": "Premier ministre du Liban",
+        "why": "Il a appelé à l'unité après la mort d'un partisan du Hezbollah, premier décès depuis le début de la contestation le 1er décembre."
       }
     ],
     "terms": [
       {
-        "term": "Récession technique",
-        "definition": "On parle de récession technique quand le PIB d'un pays recule pendant deux trimestres de suite. Cela ne dit rien de la gravité : la baisse peut être très légère. Selon la dépêche Reuters du 18 décembre, la France est dans ce cas."
+        "term": "Valeur d'entreprise",
+        "definition": "Prix d'une société en comptant ses dettes : c'est ce que vaut l'ensemble de l'entreprise, pour ses actionnaires et pour ses créanciers. Les 20,35 milliards d'euros annoncés pour SFR sont une valeur d'entreprise, dette comprise."
       },
       {
-        "term": "Livret A",
-        "definition": "Compte d'épargne réglementé, sans impôt, dont le taux est fixé par l'État à partir d'une formule qui tient compte de l'inflation et des taux à court terme. Quand l'inflation et les taux de la BCE montent, son taux finit par monter aussi."
+        "term": "Autorité de la concurrence",
+        "definition": "Organisme public indépendant qui vérifie, en France, que les rachats d'entreprises et les pratiques commerciales ne réduisent pas trop la concurrence. Elle peut autoriser une opération, l'interdire ou imposer des conditions."
       },
       {
-        "term": "Taux d'utilisation des capacités",
-        "definition": "Part de ce qu'une usine produit réellement par rapport à ce qu'elle pourrait produire au maximum. En dessous d'un certain niveau, l'usine perd de l'argent, car les frais fixes (bâtiments, machines) restent les mêmes."
+        "term": "Obstruction au Sénat américain (filibuster)",
+        "definition": "Règle qui permet à une minorité de sénateurs de bloquer un texte en prolongeant le débat. Pour y mettre fin et passer au vote, il faut 60 voix sur 100, et pas seulement la majorité."
       },
       {
-        "term": "Saisine du Conseil constitutionnel",
-        "definition": "Avant qu'une loi votée soit promulguée, 60 députés ou 60 sénateurs (ou le président, le Premier ministre) peuvent demander au Conseil constitutionnel de vérifier qu'elle respecte la Constitution. Il peut annuler tout ou partie du texte."
+        "term": "Contrôle des exportations",
+        "definition": "Règles par lesquelles un État interdit ou soumet à autorisation la vente à l'étranger de produits jugés sensibles, par exemple des armes ou des puces électroniques très avancées."
       },
       {
-        "term": "Casques bleus",
-        "definition": "Soldats prêtés par des pays membres à l'ONU pour une opération de maintien de la paix. Leur mission est fixée par un mandat du Conseil de sécurité, qui doit être renouvelé régulièrement."
+        "term": "Indice boursier",
+        "definition": "Panier d'actions qui sert de thermomètre à un marché, comme le CAC 40 ou le Nasdaq 100. Des fonds copient exactement ces indices : quand une action y entre, ils doivent l'acheter."
       }
     ]
   },
   "week": {
-    "title": "Semaine du 13 au 19 déc. : budgets 2027 adoptés, hausses de taux, G20, croissance en berne",
-    "summary": "La semaine a été dominée par les banques centrales : la BCE et la Banque du Japon ont relevé leurs taux, tandis que la Banque d'Angleterre a surpris en ne bougeant pas. En France, les budgets 2027 ont été définitivement adoptés le 18 décembre, après sept 49.3 et quatorze motions de censure rejetées. L'Insee puis la Banque de France ont décrit une économie presque à l'arrêt. Le G20 de Miami s'est conclu sans mention du climat ni de l'Ukraine, et l'UE a signé son accord commercial avec l'Inde. En Bourse, le CAC 40 perd 0,92 % sur la semaine malgré un rebond final. Dans le Golfe, les attaques de pétroliers ont fait remonter le pétrole vers 90 dollars.",
+    "title": "Semaine du 14 au 20 déc. : budgets 2027 adoptés, hausses de taux, G20, mobilisation du 19, rachat de SFR",
+    "summary": "La semaine écoulée a été dominée par les banques centrales : la BCE et la Banque du Japon ont relevé leurs taux, la Banque d'Angleterre a surpris en ne bougeant pas. En France, les budgets 2027 ont été définitivement adoptés le 18 décembre, tandis que l'Insee et la Banque de France décrivaient une économie presque à l'arrêt. Samedi 19, une nouvelle journée de mobilisation contre la vie chère a pesé sur les commerces, et le rachat de SFR par ses trois concurrents a été signé. Le G20 de Miami s'est conclu sans mention du climat ni de l'Ukraine, et l'UE a signé son accord commercial avec l'Inde. En Bourse, Paris perd 0,92 % sur la semaine quand Wall Street rebondit de 3,33 %. Le pétrole reste autour de 90 dollars.",
     "items": [
       {
         "category": "marchés",
-        "headline": "Bourses : le CAC 40 perd 0,92 % sur la semaine malgré deux séances de rebond",
-        "body": "Le CAC 40 a reculé jusqu'au 16 décembre (8 012,95 points), plombé par l'automobile, puis a repris 0,77 % le 17 et 0,99 % le 18, à 8 154,31 points. Stellantis, qui ralentit ses usines, perd 14,53 % sur la semaine. À Wall Street, le S&P 500 a gagné 3,2 % le 17, porté par Nvidia après des informations de presse sur un gros achat de puces envisagé par Anthropic, puis encore 1,46 % le 18, malgré les chutes de Micron et de Nike.",
+        "headline": "Bourses : le CAC 40 perd 0,92 % sur la semaine, le S&P 500 rebondit de 3,33 %",
+        "body": "Le CAC 40 a reculé jusqu'au 16 décembre (8 012,95 points), plombé par l'automobile, puis a repris 0,77 % le 17 et 0,99 % le 18, à 8 154,31 points. Stellantis, qui ralentit ses usines, perd 14,53 % sur la semaine. À Wall Street, le S&P 500 a gagné 3,2 % le 17, porté par Nvidia, puis 1,46 % le 18 pour finir à 7 301,33 points, soit 3,33 % de hausse en cinq jours, malgré les chutes de Micron et de Nike.",
         "why": "Les marchés restent suspendus aux valeurs de l'IA et aux taux. Paris suit Wall Street sur la tech, mais reste freiné par l'automobile.",
-        "source": "BFM Bourse - https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-febrile-avant-la-derniere-reunion-monetaire-de-la-bce-de-2026-le-cac-40-s-enfonce-en-direction-des-8000-points-1175784.html ; Boursorama (Reuters) - https://www.boursorama.com/bourse/actualites/l-europe-finit-en-hausse-assimilant-les-dernieres-donnees-de-l-annee-83656051a25f639b5bcc2216b1728662 ; Yahoo Finance (AP) - https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html ; Boursorama (AFP) - https://www.boursorama.com/bourse/actualites/wall-street-cloture-en-hausse-malgre-le-repli-de-micron-1efb07d81c1a8582c38127ca2e489506"
+        "source": "BFM Bourse - https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-fin-de-semaine-positive-pour-le-cac-40-qui-repasse-au-dessus-des-8100-points-1175974.html ; Boursorama (Reuters) - https://www.boursorama.com/bourse/actualites/l-europe-finit-en-hausse-assimilant-les-dernieres-donnees-de-l-annee-83656051a25f639b5bcc2216b1728662 ; The Company Chronicle - https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
       },
       {
         "category": "marchés",
         "headline": "Banques centrales : la BCE et le Japon montent leurs taux, Londres surprend en attendant",
         "body": "Le 17 décembre, la BCE a relevé son taux de dépôt à 2,75 %, sa troisième hausse de l'année, et prévoit 3,1 % d'inflation en 2027. Le même jour, la Banque d'Angleterre a gardé son taux à 4 % par 5 voix contre 4, contre les attentes, en laissant ouverte une hausse en février. Le 18, la Banque du Japon est passée de 1,25 % à 1,5 %, un plus haut depuis environ 31 ans. Le 16, les dirigeants européens avaient désigné Pablo Hernández de Cos pour succéder à Christine Lagarde en février.",
-        "why": "Les attentes de l'édition précédente sont confirmées pour la BCE et le Japon, démenties pour Londres. Partout, c'est l'énergie chère qui oblige à garder des taux élevés.",
-        "source": "Boursorama (AFP) - https://www.boursorama.com/bourse/actualites/la-bce-releve-ses-taux-face-a-un-choc-energetique-plus-durable-qu-anticipe-3ed461fb947f8ca041eb6399650f9e1d ; Boursorama (Reuters) - https://www.boursorama.com/bourse/actualites/gb-la-boe-cree-la-surprise-et-maintient-ses-taux-une-hausse-probable-en-fevrier-5e682e84924a88d42d4da47e4be8dee4 ; Stock Analysis - https://stockanalysis.com/news/boj-raises-rates-december-2026/ ; The Japan Times - https://www.japantimes.co.jp/business/2026/12/18/economy/boj-raises-rates/ ; Axios - https://www.axios.com/2026/12/16/ecb-president-hernandez-de-cos-lagarde"
+        "why": "Partout, c'est l'énergie chère qui oblige à garder des taux élevés. Des taux plus hauts rendent le crédit plus coûteux pour les ménages, les entreprises et les États.",
+        "source": "Boursorama (AFP) - https://www.boursorama.com/bourse/actualites/la-bce-releve-ses-taux-face-a-un-choc-energetique-plus-durable-qu-anticipe-3ed461fb947f8ca041eb6399650f9e1d ; Boursorama (Reuters) - https://www.boursorama.com/bourse/actualites/gb-la-boe-cree-la-surprise-et-maintient-ses-taux-une-hausse-probable-en-fevrier-5e682e84924a88d42d4da47e4be8dee4 ; The Japan Times - https://www.japantimes.co.jp/business/2026/12/18/economy/boj-raises-rates/ ; Axios - https://www.axios.com/2026/12/16/ecb-president-hernandez-de-cos-lagarde"
       },
       {
         "category": "france",
         "headline": "Budgets 2027 : adoption définitive le 18 décembre, après quatorze motions de censure rejetées",
         "body": "Après l'échec de la commission mixte paritaire, Sébastien Lecornu a utilisé sept fois le 49.3 en deux semaines sur les budgets de l'État et de la Sécurité sociale. Du 11 au 18 décembre, les quatorze motions de censure de la gauche ont échoué, le RN refusant de les voter. Les textes, définitivement adoptés le 18 au soir, visent un déficit public de 5 % du PIB en 2027, avec environ 47 milliards d'euros d'économies nouvelles. LFI et le PS ont annoncé saisir le Conseil constitutionnel.",
-        "why": "Le budget passe sans majorité claire parce que le RN ne censure pas : cela montre la fragilité du gouvernement. Pour la première fois depuis la dissolution de 2024, l'année commencera avec un vrai budget, sans loi spéciale.",
-        "source": "Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/les-budgets-de-l-etat-et-de-la-securite-sociale-pour-2027-definitivement-adoptes-de60269517ef6de42befdcebe46c450b ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/les-budgets-definitivement-adoptes-les-debats-de-fond-renvoyes-a-la-presidentielle-3d1ff839edce1900472228e463e33780 ; ICI - https://www.ici.fr/infos/politique/les-budgets-de-la-secu-et-de-l-etat-pour-2027-definitivement-adopte-apres-le-rejet-des-motions-de-censure-par-les-deputes-9675460"
+        "why": "Le budget passe sans majorité claire parce que le RN ne censure pas : cela montre la fragilité du gouvernement. Le Conseil constitutionnel peut encore annuler certaines mesures.",
+        "source": "Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/les-budgets-de-l-etat-et-de-la-securite-sociale-pour-2027-definitivement-adoptes-de60269517ef6de42befdcebe46c450b ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/les-budgets-definitivement-adoptes-les-debats-de-fond-renvoyes-a-la-presidentielle-3d1ff839edce1900472228e463e33780"
+      },
+      {
+        "category": "france",
+        "headline": "Mobilisation du 19 décembre : 73 000 manifestants, 662 interpellations et des commerces pénalisés",
+        "body": "Samedi 19 décembre, une nouvelle journée de mobilisation contre la vie chère a réuni 73 000 personnes selon le ministère de l'Intérieur, 100 000 selon l'Union étudiante. Les cortèges étaient souvent interdits dans les centres-villes ; 70 000 policiers et gendarmes étaient déployés et 662 personnes ont été interpellées. CCI France estime que les commerçants ont perdu 40 % de leur chiffre d'affaires par rapport au dernier samedi avant Noël de 2025.",
+        "why": "Le mouvement social de l'automne faiblit en nombre mais pèse sur le commerce au moment le plus important de l'année, et sur le climat politique avant la présidentielle.",
+        "source": "Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/mobilisation-sociale-quelques-tensions-et-une-mobilisation-limitee-c68f224b9e98590838f06fe34ec8fa12 ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/les-commercants-lourdement-penalises-par-les-manifestations-avant-noel-cc9e882a894394b34ab163ce99a5f992"
       },
       {
         "category": "économie",
         "headline": "Insee et Banque de France : croissance presque nulle et chômage en hausse en 2027",
         "body": "Le 16 décembre, l'Insee a prévu un chômage à 8,5 % à la mi-2027 et seulement 0,2 % de croissance sur 2026. Le 18, la Banque de France a abaissé à son tour ses prévisions : 0,2 % en 2026 et 0,5 % en 2027, avec un pic de chômage à 8,4 %. Elle met en cause l'énergie chère, la hausse du coût du crédit et l'incertitude politique avant la présidentielle. Son gouverneur a aussi annoncé un Livret A probablement relevé de 1,7 % à environ 2,5 % en février.",
         "why": "Croissance faible, inflation qui dure et chômage en hausse : c'est le décor économique dans lequel se votent le budget et les hausses de taux.",
-        "source": "Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/le-chomage-devrait-atteindre-8-5-a-la-mi-2027-selon-l-insee-75971e2765bd731803815709865fccdd ; Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/la-banque-de-france-revoit-encore-a-la-baisse-ses-previsions-de-croissance-7ef2d564467b362a16163916f99d8450 ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/livret-a-le-taux-pourrait-etre-revalorise-a-environ-2-5-selon-la-banque-de-france-4087a06b276aea5b9cca5244fb40d468"
+        "source": "Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/le-chomage-devrait-atteindre-8-5-a-la-mi-2027-selon-l-insee-75971e2765bd731803815709865fccdd ; Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/la-banque-de-france-revoit-encore-a-la-baisse-ses-previsions-de-croissance-7ef2d564467b362a16163916f99d8450"
+      },
+      {
+        "category": "économie",
+        "headline": "Télécoms : le rachat de SFR par Orange, Free et Bouygues Telecom est signé pour 20,35 milliards d'euros",
+        "body": "Selon Clubic, les trois opérateurs ont signé le 19 décembre leur engagement ferme auprès d'Altice, pour 20,35 milliards d'euros dette comprise. La veille, trois syndicats avaient signé un accord social qui garantit un emploi aux 8 000 salariés concernés. L'Autorité de la concurrence doit encore se prononcer ; l'opération pourrait être bouclée fin 2027.",
+        "why": "Passer de quatre à trois opérateurs change la concurrence sur un marché que tout le monde utilise. C'est l'une des plus grosses opérations de l'année en France.",
+        "source": "Clubic - https://clubic.com/actualite-645181-orange-free-et-bouygues-telecom-signent-enfin-pour-racheter-sfr-et-promettent-un-emploi-a-8-000-salaries.html"
       },
       {
         "category": "économie",
@@ -155,35 +174,21 @@
         "headline": "G20 de Miami : une déclaration sans climat ni Ukraine, et un trio Brésil-Canada-Mexique",
         "body": "Le sommet des 14 et 15 décembre, au domaine Trump National Doral, s'est achevé sur un texte axé sur la dérégulation, l'énergie et le commerce. Le climat n'y figure pas, la guerre en Ukraine n'est pas nommée, et le Brésil a refusé de l'approuver. En marge, le Brésil, le Canada et le Mexique, tous trois visés par des droits de douane américains, ont lancé un cadre de coopération sur le commerce et la lutte contre le crime organisé.",
         "why": "Le G20 montre le poids des États-Unis de Trump sur l'agenda mondial, mais aussi la réaction de ses voisins, qui s'organisent sans lui.",
-        "source": "Consilium (UE) - https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/ ; Ukrmedia - https://ukrmedia.news/en/world/g20-miami-doral-declaration-summary/ ; The Manila Times (AP) - https://www.manilatimes.net/2026/12/16/world/americas-emea/brazil-canada-and-mexico-agree-to-deepen-trade-ties-and-fight-organized-crime/2491121"
+        "source": "Consilium (UE) - https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/ ; The Manila Times (AP) - https://www.manilatimes.net/2026/12/16/world/americas-emea/brazil-canada-and-mexico-agree-to-deepen-trade-ties-and-fight-organized-crime/2491121"
       },
       {
         "category": "géopolitique",
-        "headline": "Ukraine : échange de prisonniers, soutien réaffirmé de l'UE et 22e paquet de sanctions contre Moscou",
-        "body": "Le 15 décembre, Kiev et Moscou ont chacun libéré 500 prisonniers, première étape d'un échange d'environ 3 400 personnes. Le 16, le sommet européen a réaffirmé son soutien à Kiev et veut ouvrir tous les chapitres d'adhésion avant la fin de l'année. Le 17, le Conseil de l'UE a adopté un 22e paquet de sanctions : les sanctions économiques sont prolongées de 36 mois, jusqu'à fin 2029, six banques russes de plus voient leurs avoirs gelés et 74 navires de la « flotte fantôme » sont ajoutés à la liste.",
-        "why": "L'Europe cherche à peser dans des discussions jusqu'ici dominées par Washington. Prolonger les sanctions de trois ans d'un coup évite d'avoir à les revoter tous les six mois.",
-        "source": "La Presse (Canada) - https://www.lapresse.ca/international/europe/2026-12-15/l-ukraine-et-la-russie-echangent-500-prisonniers-de-guerre-de-chaque-camp.php ; franceinfo - https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-l-union-europeenne-affiche-son-soutien-a-volodymyr-zelensky-malmene-au-g20_8332899.html ; Agence Europe - https://agenceurope.eu/fr/bulletin/article/14006/11/lue-adopte-son-22e-paquet-de-sanctions ; Libnanews - https://libnanews.com/russie-lue-adopte-son-22%E1%B5%89-paquet-de-sanctions-et-prolonge-les-mesures-jusquen-2029"
+        "headline": "Ukraine : prisonniers échangés, sanctions prolongées jusqu'en 2029, pont de Crimée de nouveau frappé",
+        "body": "Le 15 décembre, Kiev et Moscou ont chacun libéré 500 prisonniers. Le 16, le sommet européen a réaffirmé son soutien à Kiev, et le 17 l'UE a adopté un 22e paquet de sanctions, prolongées de 36 mois, jusqu'à fin 2029. Le 20, l'Ukraine a de nouveau frappé le pont de Crimée, dont le trafic a été suspendu selon les autorités installées par Moscou, et Volodymyr Zelensky a annoncé 9,8 milliards d'euros de l'UE attendus cette semaine. Trois courtes trêves sont prévues pendant les fêtes.",
+        "why": "L'Europe cherche à peser par l'argent et les sanctions, pendant que les combats continuent. Les bilans militaires viennent des deux camps et restent à prendre avec prudence.",
+        "source": "La Presse (Canada) - https://www.lapresse.ca/international/europe/2026-12-15/l-ukraine-et-la-russie-echangent-500-prisonniers-de-guerre-de-chaque-camp.php ; Agence Europe - https://agenceurope.eu/fr/bulletin/article/14006/11/lue-adopte-son-22e-paquet-de-sanctions ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/le-pont-de-crimee-de-nouveau-attaque-par-l-ukraine-92aa654753c8900b17ef7f513fd3c585 ; Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/l-ukraine-recevra-9-8-milliards-d-euros-de-l-ue-cette-semaine-dit-zelensky-ff709b7b4062ba8efaacec154ead452e"
       },
       {
         "category": "géopolitique",
-        "headline": "Détroit d'Ormuz : les attaques de pétroliers reprennent, le Brent remonte vers 90 dollars",
-        "body": "Le 14 décembre, un pétrolier a été touché par un projectile près d'Oman, selon l'organisme britannique UKMTO. Le 17, d'autres pétroliers ont été attaqués et le Brent a bondi de 4,04 % à 89,66 dollars ; il a fini la semaine proche de 90 dollars, en hausse d'environ 6 % en cinq jours. L'Iran, en guerre depuis fin février, revendique le contrôle du détroit et affirme que quatre navires ont heurté des mines, ce qui n'est pas confirmé de façon indépendante. Le pétrole continue toutefois de passer, à un rythme réduit.",
-        "why": "Ormuz est le passage d'une grande part du pétrole mondial : chaque attaque fait monter les prix de l'énergie, donc l'inflation, donc les taux.",
-        "source": "L'Energeek - https://lenergeek.com/2026/12/14/petrole-ormuz-attaque-exportations-golfe-decembre-2026/ ; Allnews (AFP) - https://www.allnews.ch/content/march%C3%A9s/p%C3%A9trole-les-prix-grimpent-face-aux-attaques-de-navires-au-moyen-orient ; Prix du baril (AFP) - https://prixdubaril.com/news-petrole/75322-le-petrole-hesite-entre-flux-resilients-et-attaques-au-moyen-orient.html ; Boursorama (Reuters) - https://www.boursorama.com/bourse/actualites/l-europe-finit-en-hausse-assimilant-les-dernieres-donnees-de-l-annee-83656051a25f639b5bcc2216b1728662"
-      },
-      {
-        "category": "france",
-        "headline": "Réseaux sociaux : un nouveau projet de loi pour interdire certaines plateformes aux moins de 15 ans",
-        "body": "Présenté en Conseil des ministres le 17 décembre, le texte vise les plateformes qui utilisent des fonctions jugées addictives, comme le défilement infini : TikTok, Instagram et X sont notamment concernés. Une première loi, votée en juillet 2026, avait été censurée par le Conseil constitutionnel. Le gouvernement vise une application au 1er avril 2027.",
-        "why": "Un exemple du parcours d'une loi (vote, censure, réécriture) et un enjeu pour le modèle économique des plateformes.",
-        "source": "LCP - https://lcp.fr/actualites/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-ce-que-contient-le-texte-presente ; franceinfo - https://www.franceinfo.fr/internet/reseaux-sociaux/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-un-nouveau-texte-presente-en-conseil-des-ministres-pour-cibler-les-reseaux-sociaux-nocifs_8333133.html"
-      },
-      {
-        "category": "tech",
-        "headline": "Quatre États américains attaquent OpenAI, Anthropic, Google et Meta en justice sur les risques de l'IA",
-        "body": "Le 16 décembre, les procureurs généraux du Rhode Island, du Nouveau-Mexique, du Kentucky et du New Hampshire ont saisi un tribunal fédéral. Ils demandent de suspendre l'entraînement et la sortie des modèles jugés à haut risque tant que leur sûreté n'est pas démontrée, avec un contrôle indépendant. Ils ne réclament pas d'argent ; selon la presse, la plainte vise aussi SpaceX et des entreprises chinoises.",
-        "why": "Faute de loi fédérale, la régulation de l'IA aux États-Unis passe par les États et les tribunaux. Une plainte n'est pas une condamnation : la justice n'a rien tranché.",
-        "source": "MacRumors - https://www.macrumors.com/2026/12/16/ai-risk-lawsuit-states/ ; CyberScoop - https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards/"
+        "headline": "Proche-Orient : le pétrole vers 90 dollars après les attaques à Ormuz, tensions au Liban",
+        "body": "Le 17 décembre, des pétroliers ont été attaqués près du détroit d'Ormuz et le Brent a bondi de 4,04 % ; il a fini la semaine proche de 90 dollars, en hausse d'environ 6 % en cinq jours. Le 18, le Conseil de sécurité de l'ONU a organisé le départ des casques bleus du Liban en 2027, sur un texte français. Le 20, le Hezbollah a réuni environ 200 000 personnes à Beyrouth contre les autorités ; un de ses partisans a été tué par balle.",
+        "why": "Ormuz est le passage d'une grande part du pétrole mondial : chaque attaque fait monter les prix de l'énergie, donc l'inflation, donc les taux. Le Liban, lui, concerne directement la diplomatie française.",
+        "source": "Prix du baril (AFP) - https://prixdubaril.com/news-petrole/75322-le-petrole-hesite-entre-flux-resilients-et-attaques-au-moyen-orient.html ; Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/liban-la-resolution-francaise-sur-un-retrait-progressif-et-ordonne-de-la-finul-adoptee-par-le-conseil-de-securite-b7a8155b01e2a0c7a8823675ae21332a ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/liban-le-premier-ministre-appelle-a-l-unite-apres-la-mort-d-un-partisan-du-hezbollah-8cbc2cc51a8587979e5aa7e0f9246695"
       }
     ],
     "names": [
@@ -195,12 +200,22 @@
       {
         "name": "Pablo Hernández de Cos",
         "role": "Futur président de la BCE, ancien gouverneur de la Banque d'Espagne",
-        "why": "Désigné le 16 décembre par les dirigeants européens pour succéder à Christine Lagarde le 8 février 2027."
+        "why": "Désigné le 16 décembre par les dirigeants européens pour succéder à Christine Lagarde en février 2027."
       },
       {
         "name": "Sébastien Lecornu",
         "role": "Premier ministre français",
         "why": "Il a utilisé sept fois le 49.3 pour faire adopter les budgets 2027 de l'État et de la Sécurité sociale, et résisté à quatorze motions de censure."
+      },
+      {
+        "name": "Emmanuel Moulin",
+        "role": "Gouverneur de la Banque de France",
+        "why": "Il a présenté le 18 décembre des prévisions de croissance abaissées et annoncé une probable hausse du taux du Livret A en février."
+      },
+      {
+        "name": "Laurent Nuñez",
+        "role": "Ministre de l'Intérieur",
+        "why": "Il a dirigé le dispositif de sécurité de la mobilisation du 19 décembre et annoncé 662 interpellations."
       },
       {
         "name": "Andrew Bailey",
@@ -213,33 +228,15 @@
         "why": "Sa banque centrale a relevé son taux à 1,5 % le 18 décembre, un plus haut depuis une trentaine d'années."
       },
       {
-        "name": "António Costa",
-        "role": "Président du Conseil européen",
-        "why": "Il a présidé le sommet européen du 16 décembre, qui a réaffirmé le soutien de l'UE à l'Ukraine."
-      },
-      {
-        "name": "Emmanuel Moulin",
-        "role": "Gouverneur de la Banque de France",
-        "why": "Il a présenté le 18 décembre des prévisions de croissance abaissées et annoncé une probable hausse du taux du Livret A en février."
-      },
-      {
         "name": "Volodymyr Zelensky",
         "role": "Président de l'Ukraine",
-        "why": "Présent au sommet de Bruxelles le 16 décembre, il cherche des garanties de financement et l'avancée de l'adhésion de son pays à l'UE."
+        "why": "Présent au sommet de Bruxelles le 16 décembre, il a annoncé le 20 un versement de 9,8 milliards d'euros de l'UE attendu cette semaine."
       }
     ],
     "terms": [
       {
         "term": "Taux directeur",
         "definition": "Taux d'intérêt fixé par la banque centrale, qui sert de référence aux taux des banques. Le monter freine le crédit et l'inflation ; le baisser stimule l'économie."
-      },
-      {
-        "term": "Taux de dépôt (BCE)",
-        "definition": "Taux auquel les banques placent leur argent à la BCE. C'est le principal taux directeur de la zone euro, celui qui sert de repère à sa politique monétaire."
-      },
-      {
-        "term": "Effets de second tour",
-        "definition": "Quand une hausse de prix au départ limitée, comme celle de l'énergie, se diffuse aux autres prix et aux salaires, ce qui installe l'inflation dans la durée."
       },
       {
         "term": "Motion de censure",
@@ -252,6 +249,14 @@
       {
         "term": "Accord de libre-échange",
         "definition": "Traité entre pays ou blocs qui supprime ou réduit les droits de douane sur beaucoup de produits, pour faciliter les échanges commerciaux."
+      },
+      {
+        "term": "Concentration",
+        "definition": "Situation où des entreprises d'un même secteur fusionnent ou se rachètent, ce qui réduit le nombre de concurrents. Le rachat de SFR par ses trois rivaux en est un exemple ; il doit être autorisé par l'Autorité de la concurrence."
+      },
+      {
+        "term": "Livret A",
+        "definition": "Compte d'épargne réglementé, sans impôt, dont le taux est fixé par l'État à partir d'une formule qui tient compte de l'inflation et des taux à court terme."
       }
     ]
   }
