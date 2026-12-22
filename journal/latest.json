@@ -1,131 +1,131 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "today": {
-    "title": "21 déc. : mobilisation du 19 décembre et commerces en berne, rachat de SFR signé, le pont de Crimée de nouveau frappé",
-    "summary": "Le week-end a été marqué en France par une nouvelle journée de mobilisation contre la vie chère, samedi 19 décembre : 73 000 manifestants selon le ministère de l'Intérieur, 662 interpellations, et des commerçants qui disent avoir perdu 40 % de leur chiffre d'affaires. Le même jour, Orange, Free et Bouygues Telecom ont signé le rachat de SFR pour 20,35 milliards d'euros. Dimanche, l'Ukraine a de nouveau frappé le pont de Crimée et le Hezbollah a rassemblé une foule immense à Beyrouth, où Emmanuel Macron est attendu ce lundi. Aux États-Unis, le Sénat a bloqué la loi annuelle sur la défense, une première en 65 ans, mais a voté un contrôle renforcé des exportations de puces d'IA. Les Bourses rouvrent ce lundi après une semaine de fort rebond à Wall Street.",
+    "title": "22 déc. : le CAC 40 repasse 8 200 points, loi américaine sur les puces d'IA, soldes prolongés, Macron à Beyrouth",
+    "summary": "Les Bourses ont bien commencé la semaine de Noël : lundi 21 décembre, le CAC 40 a gagné 0,82 % et Wall Street a signé une quatrième hausse d'affilée. Aux États-Unis, la Chambre des représentants a voté à l'unanimité la loi qui durcit les exportations de puces d'IA ; l'Union européenne et la Chine protestent. En France, le Premier ministre a prolongé d'une semaine les soldes d'hiver pour aider les commerçants, et Stellantis arrêtera son usine de Rennes tout le mois de février. En Allemagne, la patronne de Commerzbank s'en va alors que l'italien UniCredit prend le contrôle de la banque. Emmanuel Macron est au Liban, et l'Iran promet de se venger après la mort de trois de ses officiers en Irak.",
     "items": [
       {
-        "category": "france",
-        "headline": "Mobilisation du 19 décembre contre la vie chère : 73 000 manifestants et 662 interpellations",
-        "body": "Samedi 19 décembre, premier jour des vacances scolaires, une nouvelle journée de mobilisation contre la vie chère a eu lieu, à la suite d'appels lancés sur les réseaux sociaux. Le ministère de l'Intérieur a compté 73 000 manifestants, dont 5 500 à Paris ; l'Union étudiante en revendique 100 000. Les cortèges étaient souvent interdits ou éloignés des centres-villes, 70 000 policiers et gendarmes étaient déployés et 662 personnes ont été interpellées. La nuit suivante a été calme, selon une source policière citée par l'AFP.",
-        "why": "Le mouvement, parti à l'automne des lycéens et des étudiants, s'essouffle en nombre (550 000 manifestants le 17 octobre selon l'Intérieur) mais reste un sujet politique à quatre mois de la présidentielle. Compare toujours les chiffres du gouvernement et ceux des organisateurs.",
-        "source": "Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/mobilisation-sociale-quelques-tensions-et-une-mobilisation-limitee-c68f224b9e98590838f06fe34ec8fa12 ; Boursorama (AFP) - https://boursorama.com/actualite-economique/actualites/nuit-calme-apres-la-journee-de-mobilisation-samedi-en-france-ad8294f126be4970a5fd30590404456d"
-      },
-      {
-        "category": "économie",
-        "headline": "Commerces : 40 % de chiffre d'affaires en moins le dernier samedi avant Noël, selon CCI France",
-        "body": "Le réseau des chambres de commerce, CCI France, estime que le chiffre d'affaires des commerçants a reculé de 40 % samedi 19 décembre par rapport au dernier samedi avant Noël de 2025. Son président, Alain Di Crescenzo, juge la situation « très préoccupante ». L'Umih, qui représente les cafés, hôtels et restaurants, parle de pertes de 40 à 80 % dans les centres-villes. Une fédération du commerce de proximité demande le droit d'ouvrir certains dimanches en janvier pour se rattraper.",
-        "why": "Décembre est le mois le plus important de l'année pour beaucoup de commerces : un samedi perdu pèse lourd. C'est un exemple concret du coût économique d'un conflit social, à rapprocher de la croissance déjà presque nulle.",
-        "source": "Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/les-commercants-lourdement-penalises-par-les-manifestations-avant-noel-cc9e882a894394b34ab163ce99a5f992"
-      },
-      {
-        "category": "économie",
-        "headline": "Télécoms : Orange, Free et Bouygues Telecom signent le rachat de SFR pour 20,35 milliards d'euros",
-        "body": "Selon le site Clubic, les trois opérateurs ont signé samedi 19 décembre leur engagement ferme auprès d'Altice, la maison mère de SFR. Le prix, 20,35 milliards d'euros dette comprise, serait financé à environ 42 % par Bouygues Telecom, 31 % par Free et 27 % par Orange ; une avance de 750 millions est versée à la signature. La veille, trois syndicats avaient signé un accord social : un emploi est garanti aux 8 000 salariés concernés, jusqu'à 24 mois après la vente. L'Autorité de la concurrence doit encore donner son feu vert, et l'opération pourrait aboutir fin 2027.",
-        "why": "La France passerait de quatre à trois opérateurs : moins de concurrence peut vouloir dire des prix plus élevés, d'où le rôle clé de l'Autorité de la concurrence. C'est un cas d'école de concentration d'un secteur.",
-        "source": "Clubic - https://clubic.com/actualite-645181-orange-free-et-bouygues-telecom-signent-enfin-pour-racheter-sfr-et-promettent-un-emploi-a-8-000-salaries.html"
-      },
-      {
         "category": "marchés",
-        "headline": "Wall Street aborde la semaine de Noël après un rebond de 3,33 % du S&P 500 en cinq jours",
-        "body": "Les Bourses étaient fermées ce week-end et rouvrent ce lundi 21 décembre. Vendredi, le S&P 500 avait terminé à 7 301,33 points, soit un gain de 3,33 % sur la semaine, après trois séances de hausse d'affilée. Le taux des emprunts d'État américains à dix ans reste élevé, à 4,98 %. Selon Zonebourse, Anthropic et SpaceX entrent ce lundi dans l'indice Nasdaq 100, ce qui pourrait entraîner plus de 12 milliards de dollars d'achats automatiques d'après JPMorgan. L'indice des prix PCE, suivi de près par la banque centrale américaine, est attendu mercredi.",
-        "why": "Quand une action entre dans un grand indice, les fonds qui copient cet indice doivent l'acheter : c'est un effet mécanique à connaître. La semaine sera courte et calme en volumes, avec Noël vendredi.",
-        "source": "Boursorama (Zonebourse) - https://boursorama.com/bourse/actualites/wall-street-renoue-avec-l-optimisme-avant-les-fetes-5c9fea9fffd81276f6e16f729c18602a ; The Company Chronicle - https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+        "headline": "Le CAC 40 repasse les 8 200 points, Wall Street enchaîne une quatrième hausse",
+        "body": "Lundi 21 décembre, le CAC 40 a gagné 0,82 % pour finir à 8 221,56 points, dans des échanges peu nourris avant Noël. Vinci a perdu 3,75 % : le groupe a abaissé ses prévisions à cause de deux mesures fiscales du budget 2027, qui lui coûteraient 640 millions d'euros. À New York, le S&P 500 a pris 0,7 %, à 7 349,16 points, sa plus longue série de hausses depuis octobre, et le taux américain à dix ans est remonté à 5,01 %. Anthropic a reculé de 4,2 % pour son premier jour dans l'indice Nasdaq 100. Mardi, une enquête a montré que le moral des consommateurs américains a chuté en décembre, à 92,2 points alors que 102 étaient attendus.",
+        "why": "Un gérant cité par l'AFP parle d'un « rallye du père Noël » aidé par l'adoption du budget, qui rassure sur la France. L'exemple de Vinci montre qu'une loi de finances peut peser directement sur le cours d'une action.",
+        "source": "Boursorama (AFP) - https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-hausse-1ba213d7bca34b65f03af74a522290d7 ; BNN Bloomberg (AP) - https://www.bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/ ; Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/usa-la-confiance-des-consommateurs-se-degrade-en-decembre-conference-board-eb9542d63e5a3f4add52090dfe7e6b22"
       },
       {
-        "category": "géopolitique",
-        "headline": "Ukraine : le pont de Crimée de nouveau frappé, 9,8 milliards d'euros attendus de l'UE cette semaine",
-        "body": "Dimanche 20 décembre, l'Ukraine a visé le pont qui relie la Russie à la Crimée annexée avec des drones et des missiles. Le responsable installé par Moscou, Sergueï Aksionov, parle de plus de 200 engins et d'un trafic suspendu ; l'armée ukrainienne dit avoir touché l'arche ferroviaire. L'AFP n'a pas pu vérifier les dégâts. Le pont avait déjà été frappé trois fois en novembre. Le même jour, Volodymyr Zelensky a annoncé que Kiev devrait recevoir cette semaine 9,8 milliards d'euros de l'UE, surtout pour ses dépenses de défense. Trois courtes trêves sont prévues pendant les fêtes, dont une du 24 au 26 décembre.",
-        "why": "Ce pont sert à ravitailler la Crimée et l'armée russe : le viser est un choix stratégique. Note que les bilans viennent des deux camps et ne sont pas vérifiés de façon indépendante.",
-        "source": "Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/le-pont-de-crimee-de-nouveau-attaque-par-l-ukraine-92aa654753c8900b17ef7f513fd3c585 ; Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/l-ukraine-recevra-9-8-milliards-d-euros-de-l-ue-cette-semaine-dit-zelensky-ff709b7b4062ba8efaacec154ead452e"
+        "category": "france",
+        "headline": "Soldes d'hiver : le gouvernement les prolonge d'une semaine, les commerçants sont divisés",
+        "body": "Lundi 21 décembre, Sébastien Lecornu a annoncé que les soldes d'hiver, qui commencent le 6 janvier, dureront une semaine de plus. Matignon veut soutenir les commerces de centre-ville « après un automne difficile », marqué par les manifestations. CCI France approuve mais juge que cela sera loin de compenser les ventes perdues. La Confédération des commerçants de France aurait préféré un début des soldes repoussé à fin janvier, et un syndicat de petites entreprises regrette une semaine de plus à vendre avec de faibles marges.",
+        "why": "C'est la suite directe du samedi 19 décembre, où les commerçants disaient avoir perdu 40 % de leur chiffre d'affaires. Retiens que les dates des soldes sont fixées par l'État, et que vendre plus longtemps en promotion ne veut pas dire gagner plus.",
+        "source": "Boursorama - https://www.boursorama.com/actualite-economique/actualites/prolongation-des-soldes-d-hiver-l-annonce-de-lecornu-seme-la-discorde-chez-les-commercants-05e848db81375d6e04fdbb043b0faed3"
       },
       {
-        "category": "géopolitique",
-        "headline": "Liban : démonstration de force du Hezbollah à Beyrouth, un mort, Emmanuel Macron attendu ce lundi",
-        "body": "Dimanche 20 décembre, le Hezbollah a réuni environ 200 000 personnes dans le centre de Beyrouth contre les autorités, selon l'AFP. Son chef, Naïm Qassem, a promis de poursuivre la contestation et réclamé l'expulsion de l'ambassadeur américain. En fin de rassemblement, un partisan du mouvement a été tué par balle ; quatre personnes ont été arrêtées. Le Premier ministre, Nawaf Salam, a appelé à l'unité. En toile de fond, un accord signé en juin avec Israël, sous l'égide de Washington, prévoit le désarmement du Hezbollah, mais son application est bloquée. Emmanuel Macron doit rendre visite ce lundi aux soldats français de la Finul.",
-        "why": "Cela prolonge l'article de la dernière édition sur le départ des casques bleus en 2027 : l'État libanais doit s'imposer face au Hezbollah au moment où la force de l'ONU prépare son retrait.",
-        "source": "Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/liban-le-premier-ministre-appelle-a-l-unite-apres-la-mort-d-un-partisan-du-hezbollah-8cbc2cc51a8587979e5aa7e0f9246695"
+        "category": "économie",
+        "headline": "Banques : la patronne de Commerzbank s'en va, l'italien UniCredit prend le contrôle",
+        "body": "La banque allemande Commerzbank a annoncé lundi 21 décembre que sa dirigeante, Bettina Orlopp, et trois autres membres de la direction ont accepté de quitter leurs fonctions, selon Reuters. Ils resteront en poste jusqu'à l'arrivée de leurs successeurs, après une assemblée des actionnaires prévue début février. En échange, UniCredit a retiré sa demande de vote de défiance contre toute la direction. D'après le site International Finance, la banque italienne détient désormais 50,05 % des droits de vote.",
+        "why": "C'est une prise de contrôle hostile : la direction de Commerzbank s'y opposait depuis des mois. Elle donne naissance à un grand groupe bancaire européen, à cheval sur l'Italie et l'Allemagne.",
+        "source": "RTÉ (Reuters) - https://www.rte.ie/news/business/2026/1222/1603775-commerzbank-ceo-and-3-board-members-agree-to-step-down/ ; International Finance - https://internationalfinance.com/banking/commerzbank-ceo-bettina-orlopp-to-resign-as-unicredit-secures-control-of-german-lender/"
       },
       {
-        "category": "monde",
-        "headline": "États-Unis : le Sénat bloque la loi annuelle sur la défense, une première en 65 ans",
-        "body": "Dans la nuit du 19 au 20 décembre, le texte qui fixe chaque année la politique de défense américaine (le NDAA, environ 1 100 milliards de dollars) a recueilli 56 voix contre 42 au Sénat, alors qu'il en fallait 60 pour avancer. Les démocrates voulaient y limiter le pouvoir du président de lancer des frappes dans la guerre contre l'Iran, commencée fin février. Le Sénat a ensuite suspendu ses travaux jusqu'en janvier, quand s'installera le nouveau Congrès, où les démocrates seront majoritaires après leur victoire aux élections de novembre. Cette loi était votée chaque année depuis 65 ans, rappelle CNBC.",
-        "why": "Au Sénat américain, la majorité simple ne suffit pas : il faut 60 voix sur 100 pour passer outre l'obstruction. C'est aussi un signe du bras de fer entre le Congrès et Donald Trump sur la guerre.",
-        "source": "CNBC - https://www.cnbc.com/2026/12/20/senate-blocks-defense-policy-bill-approves-fisa-renewal.html"
+        "category": "économie",
+        "headline": "Automobile : Stellantis arrêtera son usine de Rennes pendant tout le mois de février",
+        "body": "Stellantis prévoit de suspendre de nouveau la production de son usine de Rennes-La Janais pendant tout le mois de février, à cause de stocks de voitures trop élevés, ont indiqué les syndicats mardi 22 décembre. Le site, qui fabrique la Citroën C5 Aircross, est déjà à l'arrêt depuis la semaine dernière et jusqu'à la mi-janvier. Les syndicats décrivent une situation très inquiétante pour les salariés.",
+        "why": "Quand les voitures ne se vendent pas, le constructeur arrête ses usines plutôt que de produire pour rien. C'est un signe concret de la crise de l'automobile en Europe, qui pèse aussi sur l'action Stellantis.",
+        "source": "France 3 Bretagne - https://france3-regions.franceinfo.fr/bretagne/ille-et-vilaine/rennes/on-savait-notre-industrie-en-crise-mais-a-ce-point-c-est-catastrophique-l-usine-stellantis-de-rennes-annonce-un-mois-d-arret-complet-de-sa-production-en-fevrier-3470006.html ; Investing.com - https://www.investing.com/news/stock-market-news/stellantis-to-halt-rennes-factory-output-for-all-of-february-93CH-5099743"
       },
       {
         "category": "tech",
-        "headline": "Puces d'IA : le Sénat américain vote un contrôle renforcé des exportations, sur fond d'inquiétudes autour de Nvidia",
-        "body": "Dimanche 20 décembre, le Sénat américain a adopté un texte qui donne au Congrès un droit de regard sur l'exportation des puces d'intelligence artificielle les plus avancées, selon une dépêche reprise par Boursorama. Il oblige les entreprises à suivre leurs puces pour empêcher la contrebande et pousse les pays alliés à limiter leurs ventes à la Chine de machines servant à fabriquer des puces, comme celles du néerlandais ASML. La Chambre des représentants doit voter ce lundi 21 décembre.",
-        "why": "Les puces sont devenues un enjeu de puissance entre les États-Unis et la Chine. Pour des entreprises comme Nvidia ou ASML, une loi peut fermer un marché entier : c'est un risque politique que les investisseurs surveillent.",
-        "source": "Boursorama (Reuters) - https://boursorama.com/bourse/actualites/le-senat-americain-adopte-une-loi-sur-le-controle-des-exportations-sur-fond-d-inquietudes-concernant-nvidia-9e3217f9e0fad1e1ac8ddb4e6cb9d5d7"
+        "headline": "Puces d'IA : le Congrès américain adopte la loi sur les exportations, l'Europe et la Chine protestent",
+        "body": "Lundi 21 décembre, la Chambre des représentants a voté par 331 voix contre 0 le texte déjà adopté dimanche par le Sénat. Il renforce le contrôle des ventes de puces d'IA à l'étranger, pour éviter qu'elles n'arrivent en Chine, et vise aussi les machines qui servent à fabriquer des puces. Le vote intervient en plein scandale autour de Nvidia, dont le patron, Jensen Huang, a été entendu plusieurs fois au Congrès en décembre. Donald Trump doit encore signer la loi. Mardi, la Commission européenne a dit garder « toutes les options sur la table » : le texte pousse les alliés à appliquer les mêmes restrictions, ce qui touche le néerlandais ASML. Pékin promet des « mesures vigoureuses ».",
+        "why": "Une loi américaine peut s'imposer à des entreprises européennes : c'est ce qu'on appelle l'extraterritorialité. À la Bourse de Paris, les valeurs de puces comme STMicroelectronics et Soitec reculaient mardi matin.",
+        "source": "CNBC - https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/restrictions-americaines-sur-les-puces-l-ue-dit-envisager-toutes-les-options-pour-proteger-ses-interets-d28dd64498ab68add60f420db2046de6"
+      },
+      {
+        "category": "géopolitique",
+        "headline": "Liban : Emmanuel Macron propose une nouvelle mission internationale pour épauler l'armée libanaise",
+        "body": "Lundi 21 décembre au soir, Emmanuel Macron a passé le Noël des armées avec les soldats français de la Finul, la force de l'ONU au Liban, à Deir Kifa. Ils sont près de 700, et le retrait de cette force doit commencer dès le 31 décembre. Il a proposé une « nouvelle mission multinationale » pour accompagner l'armée libanaise, sans préciser qui la financerait ni avec quels pays. Mardi, il a rencontré à Beyrouth le président Joseph Aoun, sous pression du Hezbollah, qui refuse d'être désarmé.",
+        "why": "C'est la suite de la manifestation géante du Hezbollah dimanche. La France cherche à garder un rôle au Liban après le départ des casques bleus, mais une mission sans financement ni partenaires reste pour l'instant une idée.",
+        "source": "Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/macron-a-beyrouth-pour-soutenir-le-president-libanais-sous-pression-f01d5e86d25ccdd5924aea92555fb8fa ; Toute l'Europe - https://www.touteleurope.eu/l-ue-dans-le-monde/emmanuel-macron-en-deplacement-au-liban-pour-sa-derniere-visite-aux-troupes-armees-a-noel/"
+      },
+      {
+        "category": "géopolitique",
+        "headline": "L'Iran promet de se venger après la mort de trois de ses officiers en Irak, le pétrole reste sous 90 dollars",
+        "body": "Lundi 21 décembre, trois Iraniens ont été tués dans l'explosion de leur véhicule dans le sud de l'Irak. Téhéran accuse une frappe américaine, et un haut responsable iranien a promis une « douloureuse vengeance ». Le Premier ministre irakien dénonce une violation du droit international et a ordonné une enquête. Le même jour, trois navires ont encore été visés près du détroit d'Ormuz. Le baril de Brent restait pourtant sous 90 dollars mardi matin, autour de 88 dollars.",
+        "why": "La guerre entre les États-Unis et l'Iran déborde sur l'Irak voisin. Si le pétrole ne flambe pas, c'est que les marchés attendent beaucoup de pétrole disponible en 2027 : le prix dépend autant de l'offre prévue que des tensions.",
+        "source": "Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/l-iran-jure-vengeance-apres-la-mort-en-irak-de-trois-de-ses-officiers-imputee-aux-usa-8adbfb6644561658fd7c9724b5b901ca ; Prix du baril - https://prixdubaril.com/news-petrole/75332-le-brent-s-effrite-les-attaques-persistent-autour-d-ormuz.html"
+      },
+      {
+        "category": "monde",
+        "headline": "Serbie : 20 morts dans l'explosion d'une usine d'explosifs, Washington soupçonne les services russes",
+        "body": "Le bilan des explosions du 12 décembre dans l'usine Prva Iskra, en banlieue de Belgrade, est passé à 20 morts, a annoncé mardi 22 décembre le ministre serbe de l'Intérieur par intérim. On comptait aussi environ 1 800 blessés et des milliers d'habitants ont dû être relogés. Les autorités serbes n'ont pas établi les causes. Selon le New York Times, le renseignement américain attribue la catastrophe au GRU, le renseignement militaire russe. Moscou dément.",
+        "why": "La Serbie est un pays candidat à l'UE mais proche de la Russie. Une accusation de sabotage, non prouvée à ce stade, montre comment la rivalité entre Moscou et les Occidentaux se joue aussi dans les Balkans.",
+        "source": "Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/serbie-le-bilan-de-l-explosion-de-l-usine-prva-iskra-s-alourdit-a-20-morts-0f36246ad1c5af45d15afd793b4ead00"
       }
     ],
     "names": [
       {
-        "name": "Laurent Nuñez",
-        "role": "Ministre de l'Intérieur",
-        "why": "Il a annoncé 662 interpellations le 19 décembre et jugé que le dispositif de sécurité avait « parfaitement fonctionné ». Il a aussi dit le 20 décembre que les dates de la présidentielle seraient tranchées dans les jours qui viennent."
+        "name": "Sébastien Lecornu",
+        "role": "Premier ministre français",
+        "why": "Il a annoncé le 21 décembre une semaine de soldes d'hiver en plus, pour aider les commerçants après les manifestations de l'automne."
       },
       {
-        "name": "Alain Di Crescenzo",
-        "role": "Président de CCI France, le réseau des chambres de commerce et d'industrie",
-        "why": "Il a chiffré à 40 % la baisse du chiffre d'affaires des commerçants samedi 19 décembre."
+        "name": "Bettina Orlopp",
+        "role": "Présidente du directoire (dirigeante) de la banque allemande Commerzbank",
+        "why": "Elle a accepté de quitter son poste alors qu'UniCredit prend le contrôle de sa banque, un rachat auquel elle s'opposait."
       },
       {
-        "name": "Olivier Roussat",
-        "role": "Directeur général du groupe Bouygues",
-        "why": "Son groupe est le premier financeur du rachat de SFR. Il avait estimé en juin à 30 mois le temps nécessaire pour transférer les abonnés, selon Clubic."
+        "name": "Andrea Orcel",
+        "role": "Directeur général de la banque italienne UniCredit",
+        "why": "Sa banque prend le contrôle de Commerzbank malgré l'opposition de la direction allemande ; il a salué une clarification bienvenue."
       },
       {
-        "name": "Volodymyr Zelensky",
-        "role": "Président de l'Ukraine",
-        "why": "Il a annoncé le 20 décembre le versement attendu de 9,8 milliards d'euros par l'UE, le jour d'une nouvelle frappe sur le pont de Crimée."
+        "name": "Joseph Aoun",
+        "role": "Président du Liban",
+        "why": "Il a reçu Emmanuel Macron le 22 décembre à Beyrouth, alors que le Hezbollah conteste dans la rue le projet de le désarmer."
       },
       {
-        "name": "Naïm Qassem",
-        "role": "Chef du Hezbollah libanais",
-        "why": "Il a promis le 20 décembre, devant une foule immense à Beyrouth, de poursuivre la contestation contre les autorités libanaises."
+        "name": "Ursula von der Leyen",
+        "role": "Présidente de la Commission européenne",
+        "why": "Elle a dit « regretter » la loi américaine sur les puces d'IA et appelé à coopérer avec Washington plutôt qu'à subir ses règles."
       },
       {
-        "name": "Nawaf Salam",
-        "role": "Premier ministre du Liban",
-        "why": "Il a appelé à l'unité après la mort d'un partisan du Hezbollah, premier décès depuis le début de la contestation le 1er décembre."
+        "name": "Jensen Huang",
+        "role": "Patron de Nvidia, premier fabricant mondial de puces pour l'IA",
+        "why": "Il a été entendu plusieurs fois par le Congrès américain en décembre ; le scandale qui touche son groupe a accéléré le vote de la loi sur les exportations."
       }
     ],
     "terms": [
       {
-        "term": "Valeur d'entreprise",
-        "definition": "Prix d'une société en comptant ses dettes : c'est ce que vaut l'ensemble de l'entreprise, pour ses actionnaires et pour ses créanciers. Les 20,35 milliards d'euros annoncés pour SFR sont une valeur d'entreprise, dette comprise."
+        "term": "Rallye de Noël",
+        "definition": "Hausse des Bourses souvent observée dans les derniers jours de décembre. Ce n'est pas une règle : c'est une habitude statistique, aidée par des échanges peu nombreux et l'optimisme de fin d'année."
       },
       {
-        "term": "Autorité de la concurrence",
-        "definition": "Organisme public indépendant qui vérifie, en France, que les rachats d'entreprises et les pratiques commerciales ne réduisent pas trop la concurrence. Elle peut autoriser une opération, l'interdire ou imposer des conditions."
+        "term": "Prise de contrôle hostile",
+        "definition": "Rachat d'une entreprise contre l'avis de ses dirigeants. L'acheteur passe directement par les actionnaires, en accumulant des actions, jusqu'à détenir plus de la moitié des droits de vote."
       },
       {
-        "term": "Obstruction au Sénat américain (filibuster)",
-        "definition": "Règle qui permet à une minorité de sénateurs de bloquer un texte en prolongeant le débat. Pour y mettre fin et passer au vote, il faut 60 voix sur 100, et pas seulement la majorité."
+        "term": "Extraterritorialité",
+        "definition": "Fait pour une loi nationale de s'appliquer en dehors du pays qui l'a votée. Les États-Unis l'utilisent souvent : une entreprise européenne qui ne respecte pas leurs règles risque d'être privée du marché ou de la technologie américaine."
       },
       {
-        "term": "Contrôle des exportations",
-        "definition": "Règles par lesquelles un État interdit ou soumet à autorisation la vente à l'étranger de produits jugés sensibles, par exemple des armes ou des puces électroniques très avancées."
+        "term": "Confiance des consommateurs",
+        "definition": "Indice tiré d'une enquête mensuelle auprès des ménages sur leur situation et leurs projets d'achat. Quand il baisse, on craint que les gens dépensent moins, ce qui freine l'économie."
       },
       {
-        "term": "Indice boursier",
-        "definition": "Panier d'actions qui sert de thermomètre à un marché, comme le CAC 40 ou le Nasdaq 100. Des fonds copient exactement ces indices : quand une action y entre, ils doivent l'acheter."
+        "term": "Soldes",
+        "definition": "Périodes, fixées par l'État, pendant lesquelles les commerçants ont le droit de vendre à perte pour écouler leurs stocks. En France, il y en a deux par an, en hiver et en été."
       }
     ]
   },
   "week": {
-    "title": "Semaine du 14 au 20 déc. : budgets 2027 adoptés, hausses de taux, G20, mobilisation du 19, rachat de SFR",
-    "summary": "La semaine écoulée a été dominée par les banques centrales : la BCE et la Banque du Japon ont relevé leurs taux, la Banque d'Angleterre a surpris en ne bougeant pas. En France, les budgets 2027 ont été définitivement adoptés le 18 décembre, tandis que l'Insee et la Banque de France décrivaient une économie presque à l'arrêt. Samedi 19, une nouvelle journée de mobilisation contre la vie chère a pesé sur les commerces, et le rachat de SFR par ses trois concurrents a été signé. Le G20 de Miami s'est conclu sans mention du climat ni de l'Ukraine, et l'UE a signé son accord commercial avec l'Inde. En Bourse, Paris perd 0,92 % sur la semaine quand Wall Street rebondit de 3,33 %. Le pétrole reste autour de 90 dollars.",
+    "title": "Semaine du 16 au 22 déc. : budgets 2027 adoptés, hausses de taux, mobilisation du 19, rachat de SFR, loi américaine sur les puces",
+    "summary": "Ces sept derniers jours ont été dominés par les banques centrales : la BCE et la Banque du Japon ont relevé leurs taux, la Banque d'Angleterre a surpris en ne bougeant pas. En France, les budgets 2027 ont été définitivement adoptés le 18 décembre, dans une économie presque à l'arrêt selon l'Insee et la Banque de France. La mobilisation du 19 décembre a pesé sur les commerces, d'où des soldes d'hiver prolongés, et le rachat de SFR par ses trois concurrents a été signé. Aux États-Unis, le Congrès a durci les exportations de puces d'IA. Les Bourses ont rebondi : le CAC 40 est repassé au-dessus de 8 200 points. Au Proche-Orient, les tensions restent vives autour d'Ormuz, du Liban et de l'Irak.",
     "items": [
       {
         "category": "marchés",
-        "headline": "Bourses : le CAC 40 perd 0,92 % sur la semaine, le S&P 500 rebondit de 3,33 %",
-        "body": "Le CAC 40 a reculé jusqu'au 16 décembre (8 012,95 points), plombé par l'automobile, puis a repris 0,77 % le 17 et 0,99 % le 18, à 8 154,31 points. Stellantis, qui ralentit ses usines, perd 14,53 % sur la semaine. À Wall Street, le S&P 500 a gagné 3,2 % le 17, porté par Nvidia, puis 1,46 % le 18 pour finir à 7 301,33 points, soit 3,33 % de hausse en cinq jours, malgré les chutes de Micron et de Nike.",
-        "why": "Les marchés restent suspendus aux valeurs de l'IA et aux taux. Paris suit Wall Street sur la tech, mais reste freiné par l'automobile.",
-        "source": "BFM Bourse - https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-fin-de-semaine-positive-pour-le-cac-40-qui-repasse-au-dessus-des-8100-points-1175974.html ; Boursorama (Reuters) - https://www.boursorama.com/bourse/actualites/l-europe-finit-en-hausse-assimilant-les-dernieres-donnees-de-l-annee-83656051a25f639b5bcc2216b1728662 ; The Company Chronicle - https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+        "headline": "Bourses : le rebond se poursuit, le CAC 40 repasse 8 200 points et le S&P 500 aligne quatre hausses",
+        "body": "Le CAC 40 était tombé à 8 012,95 points le 16 décembre, plombé par l'automobile, avant de remonter : 8 154,31 points le 18, puis 8 221,56 points lundi 21 (+0,82 %). À Wall Street, le S&P 500 a bondi de 3,2 % le 17, porté par Nvidia, et a terminé lundi à 7 349,16 points, sa quatrième hausse de suite. Le taux américain à dix ans est repassé au-dessus de 5 %.",
+        "why": "Les marchés restent suspendus aux valeurs de l'IA et aux taux. À Paris, l'adoption du budget a rassuré, mais l'automobile reste un point faible.",
+        "source": "BFM Bourse - https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-fin-de-semaine-positive-pour-le-cac-40-qui-repasse-au-dessus-des-8100-points-1175974.html ; Boursorama (AFP) - https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-hausse-1ba213d7bca34b65f03af74a522290d7 ; BNN Bloomberg (AP) - https://www.bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/"
       },
       {
         "category": "marchés",
@@ -143,10 +143,10 @@
       },
       {
         "category": "france",
-        "headline": "Mobilisation du 19 décembre : 73 000 manifestants, 662 interpellations et des commerces pénalisés",
-        "body": "Samedi 19 décembre, une nouvelle journée de mobilisation contre la vie chère a réuni 73 000 personnes selon le ministère de l'Intérieur, 100 000 selon l'Union étudiante. Les cortèges étaient souvent interdits dans les centres-villes ; 70 000 policiers et gendarmes étaient déployés et 662 personnes ont été interpellées. CCI France estime que les commerçants ont perdu 40 % de leur chiffre d'affaires par rapport au dernier samedi avant Noël de 2025.",
+        "headline": "Mobilisation du 19 décembre : 73 000 manifestants, des commerces pénalisés et des soldes prolongés",
+        "body": "Samedi 19 décembre, une nouvelle journée de mobilisation contre la vie chère a réuni 73 000 personnes selon le ministère de l'Intérieur, 100 000 selon l'Union étudiante ; 662 personnes ont été interpellées. CCI France estime que les commerçants ont perdu 40 % de leur chiffre d'affaires par rapport au dernier samedi avant Noël de 2025. Lundi 21, Sébastien Lecornu a annoncé une semaine de soldes d'hiver en plus pour les aider, une mesure qui divise les commerçants.",
         "why": "Le mouvement social de l'automne faiblit en nombre mais pèse sur le commerce au moment le plus important de l'année, et sur le climat politique avant la présidentielle.",
-        "source": "Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/mobilisation-sociale-quelques-tensions-et-une-mobilisation-limitee-c68f224b9e98590838f06fe34ec8fa12 ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/les-commercants-lourdement-penalises-par-les-manifestations-avant-noel-cc9e882a894394b34ab163ce99a5f992"
+        "source": "Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/mobilisation-sociale-quelques-tensions-et-une-mobilisation-limitee-c68f224b9e98590838f06fe34ec8fa12 ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/les-commercants-lourdement-penalises-par-les-manifestations-avant-noel-cc9e882a894394b34ab163ce99a5f992 ; Boursorama - https://www.boursorama.com/actualite-economique/actualites/prolongation-des-soldes-d-hiver-l-annonce-de-lecornu-seme-la-discorde-chez-les-commercants-05e848db81375d6e04fdbb043b0faed3"
       },
       {
         "category": "économie",
@@ -170,25 +170,25 @@
         "source": "Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/l-ue-et-l-inde-signent-un-accord-de-libre-echange-e593cd881f8ece90b448066053cb1dcf ; franceinfo - https://www.franceinfo.fr/monde/europe/union-europeenne/l-union-europeenne-et-l-inde-signent-un-accord-commercial-historique-etablissant-une-zone-de-libre-echange-reliant-deux-milliards-d-habitants_8332182.html"
       },
       {
-        "category": "monde",
-        "headline": "G20 de Miami : une déclaration sans climat ni Ukraine, et un trio Brésil-Canada-Mexique",
-        "body": "Le sommet des 14 et 15 décembre, au domaine Trump National Doral, s'est achevé sur un texte axé sur la dérégulation, l'énergie et le commerce. Le climat n'y figure pas, la guerre en Ukraine n'est pas nommée, et le Brésil a refusé de l'approuver. En marge, le Brésil, le Canada et le Mexique, tous trois visés par des droits de douane américains, ont lancé un cadre de coopération sur le commerce et la lutte contre le crime organisé.",
-        "why": "Le G20 montre le poids des États-Unis de Trump sur l'agenda mondial, mais aussi la réaction de ses voisins, qui s'organisent sans lui.",
-        "source": "Consilium (UE) - https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/ ; The Manila Times (AP) - https://www.manilatimes.net/2026/12/16/world/americas-emea/brazil-canada-and-mexico-agree-to-deepen-trade-ties-and-fight-organized-crime/2491121"
+        "category": "tech",
+        "headline": "Puces d'IA : le Congrès américain durcit les exportations, l'Europe et la Chine protestent",
+        "body": "Le Sénat le 20 décembre, puis la Chambre des représentants le 21 (331 voix contre 0), ont adopté une loi qui renforce le contrôle des ventes de puces d'IA à l'étranger et vise aussi les machines servant à les fabriquer. Le vote a été accéléré par le scandale autour de Nvidia. Donald Trump doit encore la signer. La Commission européenne dit garder « toutes les options sur la table », car le texte pousse les alliés, dont les Pays-Bas d'ASML, à appliquer les mêmes restrictions.",
+        "why": "Les puces sont devenues un enjeu de puissance entre les États-Unis et la Chine, et l'Europe se retrouve prise entre les deux.",
+        "source": "CNBC - https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/restrictions-americaines-sur-les-puces-l-ue-dit-envisager-toutes-les-options-pour-proteger-ses-interets-d28dd64498ab68add60f420db2046de6"
       },
       {
         "category": "géopolitique",
-        "headline": "Ukraine : prisonniers échangés, sanctions prolongées jusqu'en 2029, pont de Crimée de nouveau frappé",
-        "body": "Le 15 décembre, Kiev et Moscou ont chacun libéré 500 prisonniers. Le 16, le sommet européen a réaffirmé son soutien à Kiev, et le 17 l'UE a adopté un 22e paquet de sanctions, prolongées de 36 mois, jusqu'à fin 2029. Le 20, l'Ukraine a de nouveau frappé le pont de Crimée, dont le trafic a été suspendu selon les autorités installées par Moscou, et Volodymyr Zelensky a annoncé 9,8 milliards d'euros de l'UE attendus cette semaine. Trois courtes trêves sont prévues pendant les fêtes.",
+        "headline": "Ukraine : sanctions prolongées jusqu'en 2029, pont de Crimée de nouveau frappé, trêves prévues pour les fêtes",
+        "body": "Le 16 décembre, le sommet européen a réaffirmé son soutien à Kiev, et le 17 l'UE a adopté un 22e paquet de sanctions, prolongées de 36 mois, jusqu'à fin 2029. Le 20, l'Ukraine a de nouveau frappé le pont de Crimée, dont le trafic a été suspendu selon les autorités installées par Moscou, et Volodymyr Zelensky a annoncé 9,8 milliards d'euros de l'UE attendus cette semaine. Trois courtes trêves sont prévues pendant les fêtes, dont une du 24 au 26 décembre.",
         "why": "L'Europe cherche à peser par l'argent et les sanctions, pendant que les combats continuent. Les bilans militaires viennent des deux camps et restent à prendre avec prudence.",
-        "source": "La Presse (Canada) - https://www.lapresse.ca/international/europe/2026-12-15/l-ukraine-et-la-russie-echangent-500-prisonniers-de-guerre-de-chaque-camp.php ; Agence Europe - https://agenceurope.eu/fr/bulletin/article/14006/11/lue-adopte-son-22e-paquet-de-sanctions ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/le-pont-de-crimee-de-nouveau-attaque-par-l-ukraine-92aa654753c8900b17ef7f513fd3c585 ; Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/l-ukraine-recevra-9-8-milliards-d-euros-de-l-ue-cette-semaine-dit-zelensky-ff709b7b4062ba8efaacec154ead452e"
+        "source": "Agence Europe - https://agenceurope.eu/fr/bulletin/article/14006/11/lue-adopte-son-22e-paquet-de-sanctions ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/le-pont-de-crimee-de-nouveau-attaque-par-l-ukraine-92aa654753c8900b17ef7f513fd3c585 ; Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/l-ukraine-recevra-9-8-milliards-d-euros-de-l-ue-cette-semaine-dit-zelensky-ff709b7b4062ba8efaacec154ead452e"
       },
       {
         "category": "géopolitique",
-        "headline": "Proche-Orient : le pétrole vers 90 dollars après les attaques à Ormuz, tensions au Liban",
-        "body": "Le 17 décembre, des pétroliers ont été attaqués près du détroit d'Ormuz et le Brent a bondi de 4,04 % ; il a fini la semaine proche de 90 dollars, en hausse d'environ 6 % en cinq jours. Le 18, le Conseil de sécurité de l'ONU a organisé le départ des casques bleus du Liban en 2027, sur un texte français. Le 20, le Hezbollah a réuni environ 200 000 personnes à Beyrouth contre les autorités ; un de ses partisans a été tué par balle.",
+        "headline": "Proche-Orient : attaques à Ormuz, Macron au Liban, l'Iran promet de se venger",
+        "body": "Le 17 décembre, des pétroliers ont été attaqués près du détroit d'Ormuz et le Brent a bondi de 4,04 % ; il évolue depuis un peu sous 90 dollars. Le 18, l'ONU a organisé le départ des casques bleus du Liban en 2027. Le 20, le Hezbollah a réuni environ 200 000 personnes à Beyrouth. Les 21 et 22, Emmanuel Macron y a proposé une nouvelle mission multinationale pour épauler l'armée libanaise. Le 21, trois officiers iraniens ont été tués en Irak ; Téhéran accuse les États-Unis et promet de se venger.",
         "why": "Ormuz est le passage d'une grande part du pétrole mondial : chaque attaque fait monter les prix de l'énergie, donc l'inflation, donc les taux. Le Liban, lui, concerne directement la diplomatie française.",
-        "source": "Prix du baril (AFP) - https://prixdubaril.com/news-petrole/75322-le-petrole-hesite-entre-flux-resilients-et-attaques-au-moyen-orient.html ; Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/liban-la-resolution-francaise-sur-un-retrait-progressif-et-ordonne-de-la-finul-adoptee-par-le-conseil-de-securite-b7a8155b01e2a0c7a8823675ae21332a ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/liban-le-premier-ministre-appelle-a-l-unite-apres-la-mort-d-un-partisan-du-hezbollah-8cbc2cc51a8587979e5aa7e0f9246695"
+        "source": "Prix du baril (AFP) - https://prixdubaril.com/news-petrole/75322-le-petrole-hesite-entre-flux-resilients-et-attaques-au-moyen-orient.html ; Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/liban-la-resolution-francaise-sur-un-retrait-progressif-et-ordonne-de-la-finul-adoptee-par-le-conseil-de-securite-b7a8155b01e2a0c7a8823675ae21332a ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/macron-a-beyrouth-pour-soutenir-le-president-libanais-sous-pression-f01d5e86d25ccdd5924aea92555fb8fa ; Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/l-iran-jure-vengeance-apres-la-mort-en-irak-de-trois-de-ses-officiers-imputee-aux-usa-8adbfb6644561658fd7c9724b5b901ca"
       }
     ],
     "names": [
@@ -205,7 +205,7 @@
       {
         "name": "Sébastien Lecornu",
         "role": "Premier ministre français",
-        "why": "Il a utilisé sept fois le 49.3 pour faire adopter les budgets 2027 de l'État et de la Sécurité sociale, et résisté à quatorze motions de censure."
+        "why": "Il a fait adopter les budgets 2027 en utilisant sept fois le 49.3, puis annoncé le 21 décembre la prolongation des soldes d'hiver."
       },
       {
         "name": "Emmanuel Moulin",
@@ -218,11 +218,6 @@
         "why": "Il a dirigé le dispositif de sécurité de la mobilisation du 19 décembre et annoncé 662 interpellations."
       },
       {
-        "name": "Andrew Bailey",
-        "role": "Gouverneur de la Banque d'Angleterre",
-        "why": "Il a voté le 17 décembre avec la courte majorité (5 contre 4) qui a laissé le taux britannique à 4 %."
-      },
-      {
         "name": "Kazuo Ueda",
         "role": "Gouverneur de la Banque du Japon",
         "why": "Sa banque centrale a relevé son taux à 1,5 % le 18 décembre, un plus haut depuis une trentaine d'années."
@@ -231,6 +226,11 @@
         "name": "Volodymyr Zelensky",
         "role": "Président de l'Ukraine",
         "why": "Présent au sommet de Bruxelles le 16 décembre, il a annoncé le 20 un versement de 9,8 milliards d'euros de l'UE attendu cette semaine."
+      },
+      {
+        "name": "Ursula von der Leyen",
+        "role": "Présidente de la Commission européenne",
+        "why": "Elle a dit « regretter » la loi américaine sur les puces d'IA, adoptée le 21 décembre, et appelé à coopérer avec Washington."
       }
     ],
     "terms": [
@@ -255,8 +255,8 @@
         "definition": "Situation où des entreprises d'un même secteur fusionnent ou se rachètent, ce qui réduit le nombre de concurrents. Le rachat de SFR par ses trois rivaux en est un exemple ; il doit être autorisé par l'Autorité de la concurrence."
       },
       {
-        "term": "Livret A",
-        "definition": "Compte d'épargne réglementé, sans impôt, dont le taux est fixé par l'État à partir d'une formule qui tient compte de l'inflation et des taux à court terme."
+        "term": "Contrôle des exportations",
+        "definition": "Règles par lesquelles un État interdit ou soumet à autorisation la vente à l'étranger de produits jugés sensibles, par exemple des armes ou des puces électroniques très avancées."
       }
     ]
   }
