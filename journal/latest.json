@@ -1,145 +1,140 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "today": {
-    "title": "22 déc. : le CAC 40 repasse 8 200 points, loi américaine sur les puces d'IA, soldes prolongés, Macron à Beyrouth",
-    "summary": "Les Bourses ont bien commencé la semaine de Noël : lundi 21 décembre, le CAC 40 a gagné 0,82 % et Wall Street a signé une quatrième hausse d'affilée. Aux États-Unis, la Chambre des représentants a voté à l'unanimité la loi qui durcit les exportations de puces d'IA ; l'Union européenne et la Chine protestent. En France, le Premier ministre a prolongé d'une semaine les soldes d'hiver pour aider les commerçants, et Stellantis arrêtera son usine de Rennes tout le mois de février. En Allemagne, la patronne de Commerzbank s'en va alors que l'italien UniCredit prend le contrôle de la banque. Emmanuel Macron est au Liban, et l'Iran promet de se venger après la mort de trois de ses officiers en Irak.",
+    "title": "23 déc. : les puces font reculer Wall Street, 340 milliards d'emprunts pour l'État en 2027, Trump temporise sur l'Iran",
+    "summary": "Mardi 22 décembre, le CAC 40 a signé une cinquième hausse d'affilée, mais Wall Street a reculé : la loi américaine sur les exportations de puces et une note de crédit abaissée ont fait chuter Nvidia. En France, l'État prévoit d'emprunter un montant record de 340 milliards d'euros en 2027, les budgets sont attaqués devant le Conseil constitutionnel et les Français continuent de retirer de l'argent de leur Livret A. Anthropic a sorti deux nouveaux modèles d'IA. Donald Trump a reçu le nouveau Premier ministre israélien et dit n'avoir aucun projet immédiat de frappes contre l'Iran. En Ukraine, des frappes russes ont fait au moins huit morts à quelques heures de la trêve de Noël.",
     "items": [
       {
         "category": "marchés",
-        "headline": "Le CAC 40 repasse les 8 200 points, Wall Street enchaîne une quatrième hausse",
-        "body": "Lundi 21 décembre, le CAC 40 a gagné 0,82 % pour finir à 8 221,56 points, dans des échanges peu nourris avant Noël. Vinci a perdu 3,75 % : le groupe a abaissé ses prévisions à cause de deux mesures fiscales du budget 2027, qui lui coûteraient 640 millions d'euros. À New York, le S&P 500 a pris 0,7 %, à 7 349,16 points, sa plus longue série de hausses depuis octobre, et le taux américain à dix ans est remonté à 5,01 %. Anthropic a reculé de 4,2 % pour son premier jour dans l'indice Nasdaq 100. Mardi, une enquête a montré que le moral des consommateurs américains a chuté en décembre, à 92,2 points alors que 102 étaient attendus.",
-        "why": "Un gérant cité par l'AFP parle d'un « rallye du père Noël » aidé par l'adoption du budget, qui rassure sur la France. L'exemple de Vinci montre qu'une loi de finances peut peser directement sur le cours d'une action.",
-        "source": "Boursorama (AFP) - https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-hausse-1ba213d7bca34b65f03af74a522290d7 ; BNN Bloomberg (AP) - https://www.bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/ ; Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/usa-la-confiance-des-consommateurs-se-degrade-en-decembre-conference-board-eb9542d63e5a3f4add52090dfe7e6b22"
+        "headline": "Le CAC 40 aligne une cinquième hausse, mais les puces font reculer Wall Street",
+        "body": "Mardi 22 décembre, le CAC 40 a gagné 0,55 % pour finir à 8 267,09 points, malgré la chute des valeurs de puces : Soitec a perdu environ 8,4 % et STMicroelectronics 3,8 %. À New York, la série de quatre hausses s'est arrêtée : le S&P 500 a cédé 0,4 %, à 7 318,07 points, et le Nasdaq 1,1 %. Nvidia a perdu environ 4,6 % : en plus de la loi sur les exportations de puces, l'agence S&P Global a abaissé sa note de crédit de AA à AA-. Mercredi matin, les Bourses européennes étaient attendues en hausse, avant un chiffre de l'inflation américaine.",
+        "why": "Paris monte pendant que New York baisse : les indices ne contiennent pas les mêmes entreprises. Le Nasdaq est rempli de valeurs technologiques, il souffre donc davantage quand les puces chutent.",
+        "source": "Boursorama (AFP) - https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-finit-en-hausse-4566d6b0242ad158d790da09d819cd6b ; WTOP (AP) - https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-22-2026/ ; Yahoo Finance - https://finance.yahoo.com/markets/article/nvidia-stock-leads-chip-sector-lower-as-house-passes-export-bill-135500219.html ; Boursorama (Reuters) - https://www.boursorama.com/bourse/actualites/hausse-en-vue-en-europe-avant-l-inflation-americaine-actualise-8bd93ec2b4a8d9882376e5ca4e4d8a56"
       },
       {
         "category": "france",
-        "headline": "Soldes d'hiver : le gouvernement les prolonge d'une semaine, les commerçants sont divisés",
-        "body": "Lundi 21 décembre, Sébastien Lecornu a annoncé que les soldes d'hiver, qui commencent le 6 janvier, dureront une semaine de plus. Matignon veut soutenir les commerces de centre-ville « après un automne difficile », marqué par les manifestations. CCI France approuve mais juge que cela sera loin de compenser les ventes perdues. La Confédération des commerçants de France aurait préféré un début des soldes repoussé à fin janvier, et un syndicat de petites entreprises regrette une semaine de plus à vendre avec de faibles marges.",
-        "why": "C'est la suite directe du samedi 19 décembre, où les commerçants disaient avoir perdu 40 % de leur chiffre d'affaires. Retiens que les dates des soldes sont fixées par l'État, et que vendre plus longtemps en promotion ne veut pas dire gagner plus.",
-        "source": "Boursorama - https://www.boursorama.com/actualite-economique/actualites/prolongation-des-soldes-d-hiver-l-annonce-de-lecornu-seme-la-discorde-chez-les-commercants-05e848db81375d6e04fdbb043b0faed3"
+        "headline": "Dette : l'État prévoit d'emprunter un montant record de 340 milliards d'euros en 2027",
+        "body": "L'Agence France Trésor, qui gère la dette de l'État, a présenté mardi 22 décembre son programme pour 2027. Elle prévoit d'emprunter 340 milliards d'euros à moyen et long terme sur les marchés, contre 310 milliards en 2026, qui était déjà un record. Ce montant était déjà inscrit dans le budget adopté la semaine dernière. Une bonne partie sert à rembourser d'anciens emprunts qui arrivent à échéance, notamment ceux contractés pendant la crise du Covid. L'agence ajoute aussi une vente de titres facultative chaque mois, selon la demande.",
+        "why": "Un État ne rembourse pas vraiment sa dette : il emprunte de nouveau pour payer les anciens prêts. Avec des taux plus élevés qu'avant, chaque nouvel emprunt coûte plus cher en intérêts.",
+        "source": "Agence France Trésor - https://www.aft.gouv.fr/fr/publications/communiques-presse/22-decembre-2026-programme-indicatif-financement-letat-pour-2027 ; Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/france-l-aft-confirme-un-plan-de-financement-de-340-mds-en-2027-et-assouplit-le-calendrier-des-adjudications-acb7a24aa360369d38a4f54534434921"
+      },
+      {
+        "category": "france",
+        "headline": "Budgets 2027 : neuf recours devant le Conseil constitutionnel, l'impôt sur les indemnités de rupture visé",
+        "body": "Le Conseil constitutionnel a enregistré lundi 21 décembre six recours contre le budget de l'État et trois contre celui de la Sécurité sociale, venus de la gauche comme de la droite. Tous les recours sur le budget de l'État contestent son article 2, qui crée un impôt sur les indemnités de rupture versées en 2026. Sébastien Lecornu a lui-même saisi le Conseil pour faire vérifier que cet impôt peut s'appliquer à des sommes déjà perçues. Tant que le Conseil n'a pas tranché, les lois ne peuvent pas être promulguées. La date de la décision n'est pas encore connue.",
+        "why": "Le vote du Parlement n'est pas la dernière étape : le Conseil constitutionnel peut annuler un article sans faire tomber tout le budget. Un impôt qui s'applique à des revenus déjà touchés pose la question de la rétroactivité.",
+        "source": "CNews - https://www.cnews.fr/france/2026-12-21/budget-2027-la-gauche-et-la-droite-saisissent-le-conseil-constitutionnel-et ; LégiFiscal - https://www.legifiscal.fr/actualites-fiscales/4801-loi-finances-2027-6-saisines-conseil-constitutionnel-indemnites-rupture-premiere-ligne.html"
       },
       {
         "category": "économie",
-        "headline": "Banques : la patronne de Commerzbank s'en va, l'italien UniCredit prend le contrôle",
-        "body": "La banque allemande Commerzbank a annoncé lundi 21 décembre que sa dirigeante, Bettina Orlopp, et trois autres membres de la direction ont accepté de quitter leurs fonctions, selon Reuters. Ils resteront en poste jusqu'à l'arrivée de leurs successeurs, après une assemblée des actionnaires prévue début février. En échange, UniCredit a retiré sa demande de vote de défiance contre toute la direction. D'après le site International Finance, la banque italienne détient désormais 50,05 % des droits de vote.",
-        "why": "C'est une prise de contrôle hostile : la direction de Commerzbank s'y opposait depuis des mois. Elle donne naissance à un grand groupe bancaire européen, à cheval sur l'Italie et l'Allemagne.",
-        "source": "RTÉ (Reuters) - https://www.rte.ie/news/business/2026/1222/1603775-commerzbank-ceo-and-3-board-members-agree-to-step-down/ ; International Finance - https://internationalfinance.com/banking/commerzbank-ceo-bettina-orlopp-to-resign-as-unicredit-secures-control-of-german-lender/"
-      },
-      {
-        "category": "économie",
-        "headline": "Automobile : Stellantis arrêtera son usine de Rennes pendant tout le mois de février",
-        "body": "Stellantis prévoit de suspendre de nouveau la production de son usine de Rennes-La Janais pendant tout le mois de février, à cause de stocks de voitures trop élevés, ont indiqué les syndicats mardi 22 décembre. Le site, qui fabrique la Citroën C5 Aircross, est déjà à l'arrêt depuis la semaine dernière et jusqu'à la mi-janvier. Les syndicats décrivent une situation très inquiétante pour les salariés.",
-        "why": "Quand les voitures ne se vendent pas, le constructeur arrête ses usines plutôt que de produire pour rien. C'est un signe concret de la crise de l'automobile en Europe, qui pèse aussi sur l'action Stellantis.",
-        "source": "France 3 Bretagne - https://france3-regions.franceinfo.fr/bretagne/ille-et-vilaine/rennes/on-savait-notre-industrie-en-crise-mais-a-ce-point-c-est-catastrophique-l-usine-stellantis-de-rennes-annonce-un-mois-d-arret-complet-de-sa-production-en-fevrier-3470006.html ; Investing.com - https://www.investing.com/news/stock-market-news/stellantis-to-halt-rennes-factory-output-for-all-of-february-93CH-5099743"
+        "headline": "Livret A : les retraits continuent, plus de 10 milliards d'euros sortis depuis janvier",
+        "body": "Selon les chiffres de la Caisse des dépôts publiés mercredi 23 décembre, les Français ont retiré en novembre environ 590 millions d'euros de plus qu'ils n'en ont déposé sur leurs Livrets A. Sur les onze premiers mois de l'année, les retraits nets atteignent 10,13 milliards d'euros. Il reste environ 439,5 milliards d'euros sur l'ensemble des Livrets A. Son taux, de 1,7 %, est jugé peu intéressant ; il pourrait remonter autour de 2,5 % en février.",
+        "why": "Quand l'inflation dépasse le taux du Livret A, l'argent placé perd du pouvoir d'achat. Les épargnants vont alors chercher des placements qui rapportent plus, ou piochent dans leur épargne pour payer leurs dépenses.",
+        "source": "Moneyvox - https://www.moneyvox.fr/livret-a/actualites/111862/la-decollecte-depasse-les-10-milliards-euros-en-2026 ; CNews - https://www.cnews.fr/france/2026-12-23/livret-les-francais-continuent-de-retirer-leur-argent-du-produit-depargne-le-plus"
       },
       {
         "category": "tech",
-        "headline": "Puces d'IA : le Congrès américain adopte la loi sur les exportations, l'Europe et la Chine protestent",
-        "body": "Lundi 21 décembre, la Chambre des représentants a voté par 331 voix contre 0 le texte déjà adopté dimanche par le Sénat. Il renforce le contrôle des ventes de puces d'IA à l'étranger, pour éviter qu'elles n'arrivent en Chine, et vise aussi les machines qui servent à fabriquer des puces. Le vote intervient en plein scandale autour de Nvidia, dont le patron, Jensen Huang, a été entendu plusieurs fois au Congrès en décembre. Donald Trump doit encore signer la loi. Mardi, la Commission européenne a dit garder « toutes les options sur la table » : le texte pousse les alliés à appliquer les mêmes restrictions, ce qui touche le néerlandais ASML. Pékin promet des « mesures vigoureuses ».",
-        "why": "Une loi américaine peut s'imposer à des entreprises européennes : c'est ce qu'on appelle l'extraterritorialité. À la Bourse de Paris, les valeurs de puces comme STMicroelectronics et Soitec reculaient mardi matin.",
-        "source": "CNBC - https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/restrictions-americaines-sur-les-puces-l-ue-dit-envisager-toutes-les-options-pour-proteger-ses-interets-d28dd64498ab68add60f420db2046de6"
+        "headline": "IA : Anthropic lance deux nouveaux modèles, Claude Opus 5.6 et Sonnet 5.6, sans hausse de prix",
+        "body": "L'entreprise américaine Anthropic a sorti lundi 21 décembre deux nouvelles versions de son assistant Claude, quelques heures après une annonce de son concurrent OpenAI. Sonnet 5.6 est accessible à tous, Opus 5.6 est réservé aux abonnés payants, et les tarifs pour les entreprises ne changent pas. Anthropic affirme faire mieux que ses rivaux à plusieurs tests, des résultats publiés par l'entreprise elle-même. Elle dit avoir retardé la sortie d'Opus 5.6 pour renforcer les protections contre des usages dangereux, en biologie ou en piratage informatique.",
+        "why": "La course entre les grands noms de l'IA se joue à coups de sorties rapprochées. Garde un œil critique : les scores annoncés au lancement viennent des entreprises et n'ont pas encore été vérifiés par d'autres.",
+        "source": "Android Authority - https://www.androidauthority.com/claude-opus-5-6-sonnet-5-6-released-3748981/ ; The Decoder - https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/ ; Yahoo Finance - https://finance.yahoo.com/technology/article/anthropic-launches-claude-opus-56-and-sonnet-56-on-the-same-day-openai-debuts-new-model-214847850.html"
       },
       {
         "category": "géopolitique",
-        "headline": "Liban : Emmanuel Macron propose une nouvelle mission internationale pour épauler l'armée libanaise",
-        "body": "Lundi 21 décembre au soir, Emmanuel Macron a passé le Noël des armées avec les soldats français de la Finul, la force de l'ONU au Liban, à Deir Kifa. Ils sont près de 700, et le retrait de cette force doit commencer dès le 31 décembre. Il a proposé une « nouvelle mission multinationale » pour accompagner l'armée libanaise, sans préciser qui la financerait ni avec quels pays. Mardi, il a rencontré à Beyrouth le président Joseph Aoun, sous pression du Hezbollah, qui refuse d'être désarmé.",
-        "why": "C'est la suite de la manifestation géante du Hezbollah dimanche. La France cherche à garder un rôle au Liban après le départ des casques bleus, mais une mission sans financement ni partenaires reste pour l'instant une idée.",
-        "source": "Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/macron-a-beyrouth-pour-soutenir-le-president-libanais-sous-pression-f01d5e86d25ccdd5924aea92555fb8fa ; Toute l'Europe - https://www.touteleurope.eu/l-ue-dans-le-monde/emmanuel-macron-en-deplacement-au-liban-pour-sa-derniere-visite-aux-troupes-armees-a-noel/"
+        "headline": "Iran : après avoir reçu le nouveau Premier ministre israélien, Trump dit n'avoir « aucun projet immédiat » de frappes",
+        "body": "Mardi 22 décembre, Donald Trump a reçu pour la première fois Gadi Eisenkot, le nouveau Premier ministre israélien, dans sa résidence de Mar-a-Lago, en Floride. Après environ deux heures d'entretien, il a déclaré qu'il n'y avait « aucun projet immédiat » de nouvelle action militaire contre l'Iran, tout en prévenant que Téhéran ferait mieux de « bien se tenir ». Il avait dit auparavant qu'il déciderait de la suite en janvier. Les deux hommes ont aussi parlé de Gaza, du Hezbollah libanais et de commerce. L'ancien Premier ministre Benyamin Netanyahou, lui, a réclamé à la télévision américaine une action contre le régime iranien.",
+        "why": "La veille, l'Iran promettait de se venger après la mort de trois de ses officiers en Irak. Ces propos font baisser un peu la tension, mais rien n'est réglé : la décision américaine est seulement repoussée à janvier.",
+        "source": "Axios - https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes ; Al Jazeera - https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran ; CNBC - https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html"
       },
       {
         "category": "géopolitique",
-        "headline": "L'Iran promet de se venger après la mort de trois de ses officiers en Irak, le pétrole reste sous 90 dollars",
-        "body": "Lundi 21 décembre, trois Iraniens ont été tués dans l'explosion de leur véhicule dans le sud de l'Irak. Téhéran accuse une frappe américaine, et un haut responsable iranien a promis une « douloureuse vengeance ». Le Premier ministre irakien dénonce une violation du droit international et a ordonné une enquête. Le même jour, trois navires ont encore été visés près du détroit d'Ormuz. Le baril de Brent restait pourtant sous 90 dollars mardi matin, autour de 88 dollars.",
-        "why": "La guerre entre les États-Unis et l'Iran déborde sur l'Irak voisin. Si le pétrole ne flambe pas, c'est que les marchés attendent beaucoup de pétrole disponible en 2027 : le prix dépend autant de l'offre prévue que des tensions.",
-        "source": "Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/l-iran-jure-vengeance-apres-la-mort-en-irak-de-trois-de-ses-officiers-imputee-aux-usa-8adbfb6644561658fd7c9724b5b901ca ; Prix du baril - https://prixdubaril.com/news-petrole/75332-le-brent-s-effrite-les-attaques-persistent-autour-d-ormuz.html"
+        "headline": "Ukraine : frappes russes meurtrières sur Kiev et Zaporijjia à quelques heures de la trêve de Noël",
+        "body": "Dans la nuit de mardi à mercredi, la Russie a multiplié les frappes sur les grandes villes ukrainiennes, faisant au moins huit morts, dont six à Zaporijjia. À Kiev, visée par des missiles balistiques, plus de 330 000 foyers ont été privés d'électricité selon l'opérateur DTEK. Mardi, Volodymyr Zelensky a dit avoir parlé au téléphone avec Donald Trump pour préparer les trois trêves négociées avec l'aide des États-Unis. La première doit commencer mercredi soir et durer 48 heures ; un nouvel échange de prisonniers est aussi attendu d'ici la fin de l'année.",
+        "why": "Frapper fort juste avant un cessez-le-feu est fréquent : chaque camp veut être en position de force. Le vrai test sera de voir si la trêve est respectée, ce qui dirait si des discussions plus larges sont possibles.",
+        "source": "franceinfo - https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-affirme-avoir-discute-avec-donald-trump-avant-les-treves-de-fin-d-annee-en-ukraine_8340308.html ; La Libre (AFP) - https://www.lalibre.be/dernieres-depeches/2026/12/22/ukraine-tirs-de-missiles-balistiques-russes-sur-kiev-frappes-meurtrieres-sur-zaporijjia-Q3VU25KDDREU7FGAKXULUNZBZI/ ; CNews - https://www.cnews.fr/monde/2026-12-23/guerre-en-ukraine-les-frappes-russes-se-multiplient-sur-kiev-et-zaporijia-avant"
       },
       {
         "category": "monde",
-        "headline": "Serbie : 20 morts dans l'explosion d'une usine d'explosifs, Washington soupçonne les services russes",
-        "body": "Le bilan des explosions du 12 décembre dans l'usine Prva Iskra, en banlieue de Belgrade, est passé à 20 morts, a annoncé mardi 22 décembre le ministre serbe de l'Intérieur par intérim. On comptait aussi environ 1 800 blessés et des milliers d'habitants ont dû être relogés. Les autorités serbes n'ont pas établi les causes. Selon le New York Times, le renseignement américain attribue la catastrophe au GRU, le renseignement militaire russe. Moscou dément.",
-        "why": "La Serbie est un pays candidat à l'UE mais proche de la Russie. Une accusation de sabotage, non prouvée à ce stade, montre comment la rivalité entre Moscou et les Occidentaux se joue aussi dans les Balkans.",
-        "source": "Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/serbie-le-bilan-de-l-explosion-de-l-usine-prva-iskra-s-alourdit-a-20-morts-0f36246ad1c5af45d15afd793b4ead00"
+        "headline": "Yémen : 19 morts dans l'attaque d'un camp près de Sanaa, les Houthis accusent l'Arabie saoudite",
+        "body": "Mardi 22 décembre, une attaque a touché un camp près de Sanaa, la capitale du Yémen tenue par les rebelles houthis. Leur ministère de la Santé fait état de 19 morts, dont 12 enfants, et de 35 blessés. Les Houthis accusent l'Arabie saoudite et annoncent des représailles ; le gouvernement yéménite, leur adversaire, parle d'un missile houthi retombé sur place. L'agence Reuters n'a pas pu vérifier l'origine de l'attaque. Le camp abritait une minorité très pauvre.",
+        "why": "Les Houthis sont soutenus par l'Iran : la reprise des combats avec l'Arabie saoudite est un front de plus dans la crise du Proche-Orient. Note aussi que le bilan vient d'un seul camp, d'où la prudence des agences.",
+        "source": "La Libre (AFP) - https://www.lalibre.be/dernieres-depeches/2026/12/22/yemen-19-morts-dans-une-frappe-saoudienne-selon-les-houthis-qui-annoncent-une-riposte-Q6IYIH2FH5D4NMCTPUNLZCZP7I/"
       }
     ],
     "names": [
       {
+        "name": "Gadi Eisenkot",
+        "role": "Nouveau Premier ministre d'Israël",
+        "why": "Il a rencontré Donald Trump pour la première fois le 22 décembre en Floride. Il répète que l'Iran ne doit pas avoir l'arme nucléaire."
+      },
+      {
+        "name": "Donald Trump",
+        "role": "Président des États-Unis",
+        "why": "Il dit n'avoir aucun projet immédiat de frappes contre l'Iran, doit encore signer ou non la loi sur les puces d'IA, et a parlé à Volodymyr Zelensky avant les trêves en Ukraine."
+      },
+      {
+        "name": "Volodymyr Zelensky",
+        "role": "Président de l'Ukraine",
+        "why": "Il a annoncé le 22 décembre un entretien avec Donald Trump pour préparer les trêves de Noël et du Nouvel An."
+      },
+      {
         "name": "Sébastien Lecornu",
         "role": "Premier ministre français",
-        "why": "Il a annoncé le 21 décembre une semaine de soldes d'hiver en plus, pour aider les commerçants après les manifestations de l'automne."
+        "why": "Il a lui-même saisi le Conseil constitutionnel sur le budget 2027, pour faire vérifier l'impôt sur les indemnités de rupture."
       },
       {
-        "name": "Bettina Orlopp",
-        "role": "Présidente du directoire (dirigeante) de la banque allemande Commerzbank",
-        "why": "Elle a accepté de quitter son poste alors qu'UniCredit prend le contrôle de sa banque, un rachat auquel elle s'opposait."
-      },
-      {
-        "name": "Andrea Orcel",
-        "role": "Directeur général de la banque italienne UniCredit",
-        "why": "Sa banque prend le contrôle de Commerzbank malgré l'opposition de la direction allemande ; il a salué une clarification bienvenue."
-      },
-      {
-        "name": "Joseph Aoun",
-        "role": "Président du Liban",
-        "why": "Il a reçu Emmanuel Macron le 22 décembre à Beyrouth, alors que le Hezbollah conteste dans la rue le projet de le désarmer."
-      },
-      {
-        "name": "Ursula von der Leyen",
-        "role": "Présidente de la Commission européenne",
-        "why": "Elle a dit « regretter » la loi américaine sur les puces d'IA et appelé à coopérer avec Washington plutôt qu'à subir ses règles."
-      },
-      {
-        "name": "Jensen Huang",
-        "role": "Patron de Nvidia, premier fabricant mondial de puces pour l'IA",
-        "why": "Il a été entendu plusieurs fois par le Congrès américain en décembre ; le scandale qui touche son groupe a accéléré le vote de la loi sur les exportations."
+        "name": "Benyamin Netanyahou",
+        "role": "Ancien Premier ministre d'Israël",
+        "why": "Remplacé par Gadi Eisenkot, il continue de réclamer publiquement une action contre le régime iranien."
       }
     ],
     "terms": [
       {
-        "term": "Rallye de Noël",
-        "definition": "Hausse des Bourses souvent observée dans les derniers jours de décembre. Ce n'est pas une règle : c'est une habitude statistique, aidée par des échanges peu nombreux et l'optimisme de fin d'année."
+        "term": "Agence France Trésor (AFT)",
+        "definition": "Service de l'État chargé d'emprunter de l'argent sur les marchés pour financer le déficit et rembourser les anciens emprunts. Elle vend des titres de dette, comme les OAT, à des investisseurs lors de ventes appelées adjudications."
       },
       {
-        "term": "Prise de contrôle hostile",
-        "definition": "Rachat d'une entreprise contre l'avis de ses dirigeants. L'acheteur passe directement par les actionnaires, en accumulant des actions, jusqu'à détenir plus de la moitié des droits de vote."
+        "term": "Note de crédit",
+        "definition": "Appréciation donnée par une agence de notation (S&P, Moody's, Fitch) sur la capacité d'une entreprise ou d'un État à rembourser ses dettes. Elle va de AAA, la meilleure, à D. Une note abaissée peut rendre les emprunts plus chers."
       },
       {
-        "term": "Extraterritorialité",
-        "definition": "Fait pour une loi nationale de s'appliquer en dehors du pays qui l'a votée. Les États-Unis l'utilisent souvent : une entreprise européenne qui ne respecte pas leurs règles risque d'être privée du marché ou de la technologie américaine."
+        "term": "Décollecte",
+        "definition": "Situation où les retraits dépassent les dépôts sur un produit d'épargne pendant une période. C'est le contraire de la collecte."
       },
       {
-        "term": "Confiance des consommateurs",
-        "definition": "Indice tiré d'une enquête mensuelle auprès des ménages sur leur situation et leurs projets d'achat. Quand il baisse, on craint que les gens dépensent moins, ce qui freine l'économie."
+        "term": "Saisine du Conseil constitutionnel",
+        "definition": "Demande faite au Conseil constitutionnel de vérifier qu'une loi votée respecte la Constitution. Elle peut venir de 60 députés, de 60 sénateurs, du président ou du Premier ministre, et bloque la promulgation jusqu'à la décision."
       },
       {
-        "term": "Soldes",
-        "definition": "Périodes, fixées par l'État, pendant lesquelles les commerçants ont le droit de vendre à perte pour écouler leurs stocks. En France, il y en a deux par an, en hiver et en été."
+        "term": "Rétroactivité",
+        "definition": "Fait pour une règle de s'appliquer à des situations antérieures à son adoption, par exemple un impôt sur des revenus déjà perçus. Elle est très encadrée en droit français."
       }
     ]
   },
   "week": {
-    "title": "Semaine du 16 au 22 déc. : budgets 2027 adoptés, hausses de taux, mobilisation du 19, rachat de SFR, loi américaine sur les puces",
-    "summary": "Ces sept derniers jours ont été dominés par les banques centrales : la BCE et la Banque du Japon ont relevé leurs taux, la Banque d'Angleterre a surpris en ne bougeant pas. En France, les budgets 2027 ont été définitivement adoptés le 18 décembre, dans une économie presque à l'arrêt selon l'Insee et la Banque de France. La mobilisation du 19 décembre a pesé sur les commerces, d'où des soldes d'hiver prolongés, et le rachat de SFR par ses trois concurrents a été signé. Aux États-Unis, le Congrès a durci les exportations de puces d'IA. Les Bourses ont rebondi : le CAC 40 est repassé au-dessus de 8 200 points. Au Proche-Orient, les tensions restent vives autour d'Ormuz, du Liban et de l'Irak.",
+    "title": "Semaine du 17 au 23 déc. : hausses de taux, budgets 2027 adoptés puis contestés, loi américaine sur les puces, trêve en vue en Ukraine",
+    "summary": "Ces sept derniers jours ont commencé avec les banques centrales : la BCE et la Banque du Japon ont relevé leurs taux, la Banque d'Angleterre a surpris en ne bougeant pas. En France, les budgets 2027 ont été adoptés le 18 décembre puis attaqués devant le Conseil constitutionnel, et l'État prévoit 340 milliards d'euros d'emprunts en 2027. La mobilisation du 19 décembre a pesé sur les commerces, et le rachat de SFR a été signé. Aux États-Unis, le Congrès a durci les exportations de puces d'IA, ce qui a fait chuter Nvidia. Le CAC 40 a enchaîné cinq hausses. Donald Trump temporise sur l'Iran, et une trêve de Noël doit commencer en Ukraine.",
     "items": [
       {
         "category": "marchés",
-        "headline": "Bourses : le rebond se poursuit, le CAC 40 repasse 8 200 points et le S&P 500 aligne quatre hausses",
-        "body": "Le CAC 40 était tombé à 8 012,95 points le 16 décembre, plombé par l'automobile, avant de remonter : 8 154,31 points le 18, puis 8 221,56 points lundi 21 (+0,82 %). À Wall Street, le S&P 500 a bondi de 3,2 % le 17, porté par Nvidia, et a terminé lundi à 7 349,16 points, sa quatrième hausse de suite. Le taux américain à dix ans est repassé au-dessus de 5 %.",
-        "why": "Les marchés restent suspendus aux valeurs de l'IA et aux taux. À Paris, l'adoption du budget a rassuré, mais l'automobile reste un point faible.",
-        "source": "BFM Bourse - https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-fin-de-semaine-positive-pour-le-cac-40-qui-repasse-au-dessus-des-8100-points-1175974.html ; Boursorama (AFP) - https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-hausse-1ba213d7bca34b65f03af74a522290d7 ; BNN Bloomberg (AP) - https://www.bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/"
+        "headline": "Bourses : cinq hausses d'affilée pour le CAC 40, Wall Street freinée par les puces",
+        "body": "Le CAC 40 est remonté de 8 154,31 points le 18 décembre à 8 221,56 points lundi 21, puis 8 267,09 points mardi 22 (+0,55 %), sa cinquième hausse de suite. À Wall Street, le S&P 500 avait bondi de 3,2 % le 17 et aligné quatre hausses, avant de céder 0,4 % mardi, à 7 318,07 points. Le Nasdaq a perdu 1,1 % : Nvidia a chuté d'environ 4,6 % après le vote de la loi sur les puces et l'abaissement de sa note de crédit par S&P Global.",
+        "why": "Les marchés restent suspendus aux valeurs de l'IA et aux taux. À Paris, l'adoption du budget a rassuré ; à New York, tout dépend encore beaucoup de quelques géants de la tech.",
+        "source": "BFM Bourse - https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-fin-de-semaine-positive-pour-le-cac-40-qui-repasse-au-dessus-des-8100-points-1175974.html ; Boursorama (AFP) - https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-finit-en-hausse-4566d6b0242ad158d790da09d819cd6b ; WTOP (AP) - https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-22-2026/"
       },
       {
         "category": "marchés",
         "headline": "Banques centrales : la BCE et le Japon montent leurs taux, Londres surprend en attendant",
-        "body": "Le 17 décembre, la BCE a relevé son taux de dépôt à 2,75 %, sa troisième hausse de l'année, et prévoit 3,1 % d'inflation en 2027. Le même jour, la Banque d'Angleterre a gardé son taux à 4 % par 5 voix contre 4, contre les attentes, en laissant ouverte une hausse en février. Le 18, la Banque du Japon est passée de 1,25 % à 1,5 %, un plus haut depuis environ 31 ans. Le 16, les dirigeants européens avaient désigné Pablo Hernández de Cos pour succéder à Christine Lagarde en février.",
+        "body": "Le 17 décembre, la BCE a relevé son taux de dépôt à 2,75 %, sa troisième hausse de l'année, et prévoit 3,1 % d'inflation en 2027. Le même jour, la Banque d'Angleterre a gardé son taux à 4 % par 5 voix contre 4, contre les attentes, en laissant ouverte une hausse en février. Le 18, la Banque du Japon est passée de 1,25 % à 1,5 %, un plus haut depuis environ 31 ans.",
         "why": "Partout, c'est l'énergie chère qui oblige à garder des taux élevés. Des taux plus hauts rendent le crédit plus coûteux pour les ménages, les entreprises et les États.",
-        "source": "Boursorama (AFP) - https://www.boursorama.com/bourse/actualites/la-bce-releve-ses-taux-face-a-un-choc-energetique-plus-durable-qu-anticipe-3ed461fb947f8ca041eb6399650f9e1d ; Boursorama (Reuters) - https://www.boursorama.com/bourse/actualites/gb-la-boe-cree-la-surprise-et-maintient-ses-taux-une-hausse-probable-en-fevrier-5e682e84924a88d42d4da47e4be8dee4 ; The Japan Times - https://www.japantimes.co.jp/business/2026/12/18/economy/boj-raises-rates/ ; Axios - https://www.axios.com/2026/12/16/ecb-president-hernandez-de-cos-lagarde"
+        "source": "Boursorama (AFP) - https://www.boursorama.com/bourse/actualites/la-bce-releve-ses-taux-face-a-un-choc-energetique-plus-durable-qu-anticipe-3ed461fb947f8ca041eb6399650f9e1d ; Boursorama (Reuters) - https://www.boursorama.com/bourse/actualites/gb-la-boe-cree-la-surprise-et-maintient-ses-taux-une-hausse-probable-en-fevrier-5e682e84924a88d42d4da47e4be8dee4 ; The Japan Times - https://www.japantimes.co.jp/business/2026/12/18/economy/boj-raises-rates/"
       },
       {
         "category": "france",
-        "headline": "Budgets 2027 : adoption définitive le 18 décembre, après quatorze motions de censure rejetées",
-        "body": "Après l'échec de la commission mixte paritaire, Sébastien Lecornu a utilisé sept fois le 49.3 en deux semaines sur les budgets de l'État et de la Sécurité sociale. Du 11 au 18 décembre, les quatorze motions de censure de la gauche ont échoué, le RN refusant de les voter. Les textes, définitivement adoptés le 18 au soir, visent un déficit public de 5 % du PIB en 2027, avec environ 47 milliards d'euros d'économies nouvelles. LFI et le PS ont annoncé saisir le Conseil constitutionnel.",
-        "why": "Le budget passe sans majorité claire parce que le RN ne censure pas : cela montre la fragilité du gouvernement. Le Conseil constitutionnel peut encore annuler certaines mesures.",
-        "source": "Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/les-budgets-de-l-etat-et-de-la-securite-sociale-pour-2027-definitivement-adoptes-de60269517ef6de42befdcebe46c450b ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/les-budgets-definitivement-adoptes-les-debats-de-fond-renvoyes-a-la-presidentielle-3d1ff839edce1900472228e463e33780"
+        "headline": "Budgets 2027 : adoptés le 18 décembre, puis attaqués devant le Conseil constitutionnel",
+        "body": "Sébastien Lecornu a utilisé sept fois le 49.3 sur les budgets de l'État et de la Sécurité sociale, et toutes les motions de censure de la gauche ont échoué, le RN refusant de les voter. Les textes, définitivement adoptés le 18 au soir, visent un déficit public de 5 % du PIB en 2027. Le 21, le Conseil constitutionnel a enregistré six recours contre le budget de l'État et trois contre celui de la Sécurité sociale ; l'impôt sur les indemnités de rupture versées en 2026 est le plus contesté. Le 22, l'Agence France Trésor a confirmé 340 milliards d'euros d'emprunts en 2027, un record.",
+        "why": "Le budget passe sans majorité claire, ce qui montre la fragilité du gouvernement. Le Conseil constitutionnel peut encore annuler certaines mesures, et la dette à financer n'a jamais été aussi élevée.",
+        "source": "Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/les-budgets-de-l-etat-et-de-la-securite-sociale-pour-2027-definitivement-adoptes-de60269517ef6de42befdcebe46c450b ; CNews - https://www.cnews.fr/france/2026-12-21/budget-2027-la-gauche-et-la-droite-saisissent-le-conseil-constitutionnel-et ; Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/france-l-aft-confirme-un-plan-de-financement-de-340-mds-en-2027-et-assouplit-le-calendrier-des-adjudications-acb7a24aa360369d38a4f54534434921"
       },
       {
         "category": "france",
@@ -150,10 +145,10 @@
       },
       {
         "category": "économie",
-        "headline": "Insee et Banque de France : croissance presque nulle et chômage en hausse en 2027",
-        "body": "Le 16 décembre, l'Insee a prévu un chômage à 8,5 % à la mi-2027 et seulement 0,2 % de croissance sur 2026. Le 18, la Banque de France a abaissé à son tour ses prévisions : 0,2 % en 2026 et 0,5 % en 2027, avec un pic de chômage à 8,4 %. Elle met en cause l'énergie chère, la hausse du coût du crédit et l'incertitude politique avant la présidentielle. Son gouverneur a aussi annoncé un Livret A probablement relevé de 1,7 % à environ 2,5 % en février.",
+        "headline": "Économie française : prévisions abaissées par la Banque de France, l'épargne quitte le Livret A",
+        "body": "Le 18 décembre, la Banque de France a abaissé ses prévisions de croissance : 0,2 % en 2026 et 0,5 % en 2027, avec un pic de chômage à 8,4 %. Elle met en cause l'énergie chère, la hausse du coût du crédit et l'incertitude politique avant la présidentielle. Son gouverneur a annoncé un Livret A probablement relevé de 1,7 % à environ 2,5 % en février. En attendant, les retraits continuent : 590 millions d'euros nets en novembre et 10,13 milliards depuis janvier, selon les chiffres publiés le 23.",
         "why": "Croissance faible, inflation qui dure et chômage en hausse : c'est le décor économique dans lequel se votent le budget et les hausses de taux.",
-        "source": "Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/le-chomage-devrait-atteindre-8-5-a-la-mi-2027-selon-l-insee-75971e2765bd731803815709865fccdd ; Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/la-banque-de-france-revoit-encore-a-la-baisse-ses-previsions-de-croissance-7ef2d564467b362a16163916f99d8450"
+        "source": "Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/la-banque-de-france-revoit-encore-a-la-baisse-ses-previsions-de-croissance-7ef2d564467b362a16163916f99d8450 ; Moneyvox - https://www.moneyvox.fr/livret-a/actualites/111862/la-decollecte-depasse-les-10-milliards-euros-en-2026"
       },
       {
         "category": "économie",
@@ -164,31 +159,31 @@
       },
       {
         "category": "économie",
-        "headline": "L'UE et l'Inde signent leur accord de libre-échange le 16 décembre",
-        "body": "Le Conseil de l'UE avait autorisé la signature le 9 décembre ; elle a eu lieu à Bruxelles le 16. L'accord, qui couvre un marché de près de 2 milliards d'habitants, doit encore franchir des étapes avant de s'appliquer, sans date fixée pour l'application provisoire. Il est présenté comme une réponse aux droits de douane américains.",
-        "why": "C'est l'un des plus gros accords commerciaux de l'UE, négocié en réaction au protectionnisme américain et à la concurrence chinoise.",
-        "source": "Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/l-ue-et-l-inde-signent-un-accord-de-libre-echange-e593cd881f8ece90b448066053cb1dcf ; franceinfo - https://www.franceinfo.fr/monde/europe/union-europeenne/l-union-europeenne-et-l-inde-signent-un-accord-commercial-historique-etablissant-une-zone-de-libre-echange-reliant-deux-milliards-d-habitants_8332182.html"
+        "headline": "Banques et automobile : UniCredit prend le contrôle de Commerzbank, Stellantis arrête Rennes en février",
+        "body": "Le 21 décembre, la banque allemande Commerzbank a annoncé le départ de sa dirigeante, Bettina Orlopp, et de trois autres membres de la direction, alors que l'italien UniCredit détient désormais un peu plus de la moitié des droits de vote. Le 22, les syndicats ont indiqué que Stellantis suspendra la production de son usine de Rennes pendant tout le mois de février, à cause de stocks de voitures trop élevés.",
+        "why": "Deux signes de l'économie européenne : les banques se regroupent par-delà les frontières, parfois de force, et l'automobile traverse une crise qui touche directement des usines françaises.",
+        "source": "RTÉ (Reuters) - https://www.rte.ie/news/business/2026/1222/1603775-commerzbank-ceo-and-3-board-members-agree-to-step-down/ ; France 3 Bretagne - https://france3-regions.franceinfo.fr/bretagne/ille-et-vilaine/rennes/on-savait-notre-industrie-en-crise-mais-a-ce-point-c-est-catastrophique-l-usine-stellantis-de-rennes-annonce-un-mois-d-arret-complet-de-sa-production-en-fevrier-3470006.html"
       },
       {
         "category": "tech",
-        "headline": "Puces d'IA : le Congrès américain durcit les exportations, l'Europe et la Chine protestent",
-        "body": "Le Sénat le 20 décembre, puis la Chambre des représentants le 21 (331 voix contre 0), ont adopté une loi qui renforce le contrôle des ventes de puces d'IA à l'étranger et vise aussi les machines servant à les fabriquer. Le vote a été accéléré par le scandale autour de Nvidia. Donald Trump doit encore la signer. La Commission européenne dit garder « toutes les options sur la table », car le texte pousse les alliés, dont les Pays-Bas d'ASML, à appliquer les mêmes restrictions.",
+        "headline": "Puces d'IA : le Congrès américain durcit les exportations, Nvidia chute, l'Europe et la Chine protestent",
+        "body": "Le Sénat le 20 décembre, puis la Chambre des représentants le 21 (331 voix contre 0), ont adopté une loi qui renforce le contrôle des ventes de puces d'IA à l'étranger et vise aussi les machines servant à les fabriquer. Donald Trump n'a pas encore dit s'il la signerait. La Commission européenne dit garder « toutes les options sur la table », car le texte pousse les alliés, dont les Pays-Bas d'ASML, à appliquer les mêmes restrictions. Le 22, Nvidia a perdu environ 4,6 % en Bourse. Par ailleurs, Anthropic a lancé le 21 ses modèles Claude Opus 5.6 et Sonnet 5.6.",
         "why": "Les puces sont devenues un enjeu de puissance entre les États-Unis et la Chine, et l'Europe se retrouve prise entre les deux.",
-        "source": "CNBC - https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/restrictions-americaines-sur-les-puces-l-ue-dit-envisager-toutes-les-options-pour-proteger-ses-interets-d28dd64498ab68add60f420db2046de6"
+        "source": "CNBC - https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/restrictions-americaines-sur-les-puces-l-ue-dit-envisager-toutes-les-options-pour-proteger-ses-interets-d28dd64498ab68add60f420db2046de6 ; Yahoo Finance - https://finance.yahoo.com/markets/article/nvidia-stock-leads-chip-sector-lower-as-house-passes-export-bill-135500219.html ; Android Authority - https://www.androidauthority.com/claude-opus-5-6-sonnet-5-6-released-3748981/"
       },
       {
         "category": "géopolitique",
-        "headline": "Ukraine : sanctions prolongées jusqu'en 2029, pont de Crimée de nouveau frappé, trêves prévues pour les fêtes",
-        "body": "Le 16 décembre, le sommet européen a réaffirmé son soutien à Kiev, et le 17 l'UE a adopté un 22e paquet de sanctions, prolongées de 36 mois, jusqu'à fin 2029. Le 20, l'Ukraine a de nouveau frappé le pont de Crimée, dont le trafic a été suspendu selon les autorités installées par Moscou, et Volodymyr Zelensky a annoncé 9,8 milliards d'euros de l'UE attendus cette semaine. Trois courtes trêves sont prévues pendant les fêtes, dont une du 24 au 26 décembre.",
-        "why": "L'Europe cherche à peser par l'argent et les sanctions, pendant que les combats continuent. Les bilans militaires viennent des deux camps et restent à prendre avec prudence.",
-        "source": "Agence Europe - https://agenceurope.eu/fr/bulletin/article/14006/11/lue-adopte-son-22e-paquet-de-sanctions ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/le-pont-de-crimee-de-nouveau-attaque-par-l-ukraine-92aa654753c8900b17ef7f513fd3c585 ; Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/l-ukraine-recevra-9-8-milliards-d-euros-de-l-ue-cette-semaine-dit-zelensky-ff709b7b4062ba8efaacec154ead452e"
+        "headline": "Ukraine : sanctions prolongées jusqu'en 2029, frappes meurtrières avant la trêve de Noël",
+        "body": "Le 17 décembre, l'UE a adopté un 22e paquet de sanctions contre la Russie, prolongées de 36 mois, jusqu'à fin 2029. Le 20, l'Ukraine a de nouveau frappé le pont de Crimée. Dans la nuit du 22 au 23, des frappes russes ont fait au moins huit morts, dont six à Zaporijjia, et privé de courant plus de 330 000 foyers à Kiev. Volodymyr Zelensky a parlé à Donald Trump pour préparer trois courtes trêves négociées avec l'aide américaine ; la première doit commencer mercredi 23 au soir, pour 48 heures.",
+        "why": "L'Europe cherche à peser par l'argent et les sanctions, pendant que les combats continuent. Le respect de la trêve dira si des discussions plus larges sont possibles.",
+        "source": "Agence Europe - https://agenceurope.eu/fr/bulletin/article/14006/11/lue-adopte-son-22e-paquet-de-sanctions ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/le-pont-de-crimee-de-nouveau-attaque-par-l-ukraine-92aa654753c8900b17ef7f513fd3c585 ; franceinfo - https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-affirme-avoir-discute-avec-donald-trump-avant-les-treves-de-fin-d-annee-en-ukraine_8340308.html ; CNews - https://www.cnews.fr/monde/2026-12-23/guerre-en-ukraine-les-frappes-russes-se-multiplient-sur-kiev-et-zaporijia-avant"
       },
       {
         "category": "géopolitique",
-        "headline": "Proche-Orient : attaques à Ormuz, Macron au Liban, l'Iran promet de se venger",
-        "body": "Le 17 décembre, des pétroliers ont été attaqués près du détroit d'Ormuz et le Brent a bondi de 4,04 % ; il évolue depuis un peu sous 90 dollars. Le 18, l'ONU a organisé le départ des casques bleus du Liban en 2027. Le 20, le Hezbollah a réuni environ 200 000 personnes à Beyrouth. Les 21 et 22, Emmanuel Macron y a proposé une nouvelle mission multinationale pour épauler l'armée libanaise. Le 21, trois officiers iraniens ont été tués en Irak ; Téhéran accuse les États-Unis et promet de se venger.",
+        "headline": "Proche-Orient : attaques à Ormuz, Macron au Liban, Trump temporise sur l'Iran",
+        "body": "Le 17 décembre, des pétroliers ont été attaqués près du détroit d'Ormuz et le Brent a bondi de 4,04 %. Le 18, l'ONU a organisé le départ des casques bleus du Liban en 2027 ; les 21 et 22, Emmanuel Macron a proposé à Beyrouth une nouvelle mission multinationale pour épauler l'armée libanaise. Le 21, trois officiers iraniens ont été tués en Irak et Téhéran a promis de se venger. Le 22, après avoir reçu le nouveau Premier ministre israélien Gadi Eisenkot, Donald Trump a dit n'avoir « aucun projet immédiat » de frappes contre l'Iran. Le même jour, une attaque a fait 19 morts près de Sanaa, au Yémen, selon les Houthis.",
         "why": "Ormuz est le passage d'une grande part du pétrole mondial : chaque attaque fait monter les prix de l'énergie, donc l'inflation, donc les taux. Le Liban, lui, concerne directement la diplomatie française.",
-        "source": "Prix du baril (AFP) - https://prixdubaril.com/news-petrole/75322-le-petrole-hesite-entre-flux-resilients-et-attaques-au-moyen-orient.html ; Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/liban-la-resolution-francaise-sur-un-retrait-progressif-et-ordonne-de-la-finul-adoptee-par-le-conseil-de-securite-b7a8155b01e2a0c7a8823675ae21332a ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/macron-a-beyrouth-pour-soutenir-le-president-libanais-sous-pression-f01d5e86d25ccdd5924aea92555fb8fa ; Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/l-iran-jure-vengeance-apres-la-mort-en-irak-de-trois-de-ses-officiers-imputee-aux-usa-8adbfb6644561658fd7c9724b5b901ca"
+        "source": "Prix du baril (AFP) - https://prixdubaril.com/news-petrole/75322-le-petrole-hesite-entre-flux-resilients-et-attaques-au-moyen-orient.html ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/macron-a-beyrouth-pour-soutenir-le-president-libanais-sous-pression-f01d5e86d25ccdd5924aea92555fb8fa ; Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/l-iran-jure-vengeance-apres-la-mort-en-irak-de-trois-de-ses-officiers-imputee-aux-usa-8adbfb6644561658fd7c9724b5b901ca ; Axios - https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes"
       }
     ],
     "names": [
@@ -198,14 +193,9 @@
         "why": "Elle a annoncé le 17 décembre la troisième hausse de taux de l'année et quitte son poste début février 2027."
       },
       {
-        "name": "Pablo Hernández de Cos",
-        "role": "Futur président de la BCE, ancien gouverneur de la Banque d'Espagne",
-        "why": "Désigné le 16 décembre par les dirigeants européens pour succéder à Christine Lagarde en février 2027."
-      },
-      {
         "name": "Sébastien Lecornu",
         "role": "Premier ministre français",
-        "why": "Il a fait adopter les budgets 2027 en utilisant sept fois le 49.3, puis annoncé le 21 décembre la prolongation des soldes d'hiver."
+        "why": "Il a fait adopter les budgets 2027 en utilisant sept fois le 49.3, prolongé les soldes d'hiver, puis saisi lui-même le Conseil constitutionnel sur un article du budget."
       },
       {
         "name": "Emmanuel Moulin",
@@ -225,7 +215,12 @@
       {
         "name": "Volodymyr Zelensky",
         "role": "Président de l'Ukraine",
-        "why": "Présent au sommet de Bruxelles le 16 décembre, il a annoncé le 20 un versement de 9,8 milliards d'euros de l'UE attendu cette semaine."
+        "why": "Il a parlé à Donald Trump le 22 décembre pour préparer les trêves de fin d'année, alors que les frappes russes continuaient."
+      },
+      {
+        "name": "Gadi Eisenkot",
+        "role": "Nouveau Premier ministre d'Israël",
+        "why": "Il a rencontré Donald Trump pour la première fois le 22 décembre ; à la sortie, le président américain a écarté des frappes immédiates contre l'Iran."
       },
       {
         "name": "Ursula von der Leyen",
@@ -240,15 +235,15 @@
       },
       {
         "term": "Motion de censure",
-        "definition": "Vote des députés pour renverser le gouvernement. Elle n'est adoptée que si au moins 289 députés (majorité absolue) la votent."
+        "definition": "Vote des députés pour renverser le gouvernement. Elle n'est adoptée que si une majorité absolue des députés la vote."
       },
       {
         "term": "Détroit d'Ormuz",
         "definition": "Passage maritime étroit entre l'Iran et Oman, par où transite une grande part du pétrole mondial. Sa fermeture ou son insécurité fait monter les prix de l'énergie."
       },
       {
-        "term": "Accord de libre-échange",
-        "definition": "Traité entre pays ou blocs qui supprime ou réduit les droits de douane sur beaucoup de produits, pour faciliter les échanges commerciaux."
+        "term": "Agence France Trésor (AFT)",
+        "definition": "Service de l'État chargé d'emprunter de l'argent sur les marchés pour financer le déficit et rembourser les anciens emprunts, en vendant des titres de dette à des investisseurs."
       },
       {
         "term": "Concentration",
