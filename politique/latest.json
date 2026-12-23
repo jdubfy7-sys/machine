@@ -1,7 +1,225 @@
 {
   "date": "2026-12-23",
-  "title": "Première édition à venir",
-  "summary": "Le journal politique est rédigé chaque matin. La première édition arrive avec la prochaine mise à jour.",
-  "pays": [],
+  "title": "23 déc. : budget 2027 devant le Conseil constitutionnel, présidentielle avancée, trêve de Noël en Ukraine, nouveau Parlement espagnol",
+  "summary": "En France, le budget 2027 attend la décision du Conseil constitutionnel et l'Élysée avance la présidentielle d'une semaine, aux 11 et 25 avril. Une première trêve de 48 heures doit débuter cette nuit entre la Russie et l'Ukraine. En Espagne, le nouveau Parlement s'installe pendant que la droite négocie un gouvernement ; l'Italie et l'Argentine votent leur budget. Aux États-Unis, le Sénat convoque le ministre de la Défense sur la guerre en Iran et Donald Trump reçoit le Premier ministre israélien. Au Liban, des partisans du Hezbollah bloquent Beyrouth, et l'ONU s'apprête à nommer une dirigeante par intérim.",
+  "pays": [
+    {
+      "code": "FRA",
+      "items": [
+        {
+          "headline": "Le budget 2027 est entre les mains du Conseil constitutionnel",
+          "body": "Les budgets de l'État et de la Sécurité sociale pour 2027 ont été adoptés définitivement le 18 décembre, après plusieurs recours à l'article 49.3 (qui permet au gouvernement de faire passer un texte sans vote, sauf si une motion de censure le renverse). Le 21 décembre, le Conseil constitutionnel a été saisi par des députés, par des sénateurs Les Républicains et par le Premier ministre Sébastien Lecornu lui-même. Un des recours de députés vise l'article 82, qui concerne les collectivités territoriales. Trois recours ont aussi été déposés contre le budget de la Sécurité sociale.",
+          "why": "Une loi votée n'entre pas tout de suite en vigueur : si 60 députés ou 60 sénateurs saisissent le Conseil constitutionnel, la promulgation est suspendue le temps qu'il vérifie que le texte respecte la Constitution. Il peut annuler certains articles sans annuler tout le budget.",
+          "source": "Conseil constitutionnel - https://www.conseil-constitutionnel.fr/sites/default/files/2026-12/2026919dc_saisinedep-2.pdf ; Conseil constitutionnel - https://www.conseil-constitutionnel.fr/sites/default/files/2026-12/2026919dc_saisinesen_1.pdf ; Politique Matin - https://www.politiquematin.fr/budget-securite-sociale-2027-trois-saisines-conseil-constitutionnel"
+        },
+        {
+          "headline": "Présidentielle 2027 : les deux tours avancés d'une semaine, aux 11 et 25 avril",
+          "body": "L'Élysée a annoncé que l'élection présidentielle aura lieu les 11 et 25 avril 2027, et non plus les 18 avril et 2 mai. Avec l'ancien calendrier, le second tour serait tombé au lendemain des défilés du 1er-Mai. Les parrainages (les signatures d'élus nécessaires pour être candidat) devront eux aussi être déposés une semaine plus tôt. Bruno Retailleau, candidat Les Républicains, qui avait saisi le Conseil constitutionnel début décembre pour demander ce changement, a réagi par « Mieux vaut tard que jamais » ; d'autres candidats critiquent une décision tardive.",
+          "why": "La date de la présidentielle est fixée par le pouvoir exécutif, dans une fenêtre imposée par la Constitution (entre 20 et 35 jours avant la fin du mandat en cours). Changer la date décale tout le calendrier des candidats, notamment la collecte des 500 parrainages.",
+          "source": "France Info - https://www.franceinfo.fr/elections/mieux-vaut-tard-que-jamais-il-y-a-un-defaut-d-anticipation-les-reactions-politiques-au-changement-des-dates-de-l-election-presidentielle_8341727.html ; ICI - https://www.ici.fr/infos/elections/presidentielle-2027-insupportable-mieux-vaut-tard-que-jamais-le-changement-de-dates-fait-reagir-les-candidats-1030023"
+        },
+        {
+          "headline": "Le gouvernement gèle près de deux milliards d'euros de plus dans les ministères",
+          "body": "Une circulaire de la direction du budget prévoit de mettre en réserve environ deux milliards d'euros supplémentaires en 2027, ce qui porte le total des crédits gelés à 11 milliards. Selon Bercy, c'est une réserve de précaution : après la présidentielle, l'argent pourra être rendu aux ministères, reporté ou annulé. Éric Coquerel, président La France insoumise de la commission des finances de l'Assemblée, dénonce « un coup de rabot dans le dos », annoncé après l'adoption du budget.",
+          "why": "Le budget voté par le Parlement fixe un plafond de dépenses, pas une obligation de dépenser. Le gouvernement peut « geler » une partie des crédits en cours d'année, ce que l'opposition conteste souvent car le Parlement n'a pas voté ce gel.",
+          "source": "France Info - https://www.franceinfo.fr/economie/budget/dans-son-budget-2027-le-gouvernement-impose-un-gel-de-pres-de-deux-milliards-d-euros-supplementaires-aux-ministeres_8341271.html ; LCP - https://lcp.fr/actualites/budget-2027-le-gouvernement-renforce-le-gel-des-credits-des-ministeres-avant-l-election"
+        },
+        {
+          "headline": "La cour d'appel de Paris écarte l'immunité parlementaire de Nadine Morano dans une affaire de tweet",
+          "body": "La cour d'appel de Paris a annulé le non-lieu (la décision d'arrêter les poursuites) rendu dans l'enquête ouverte en 2019 pour « injure publique » après un tweet de la députée européenne Nadine Morano publié en 2018, au lendemain de la Marche des fiertés. Selon l'association Stop homophobie, qui avait fait appel, la cour a jugé que ce message n'avait pas de lien avec son mandat. Le dossier retourne chez le juge d'instruction ; ce n'est pas une condamnation.",
+          "why": "L'immunité parlementaire protège les élus pour ce qu'ils disent ou font dans l'exercice de leur mandat, pas pour tous leurs propos. C'est à la justice de dire si un propos est lié ou non au mandat.",
+          "source": "France Info - https://www.franceinfo.fr/politique/ump/nadine-morano/la-cour-d-appel-ecarte-l-immunite-parlementaire-de-nadine-morano-et-relance-l-instruction-dans-l-affaire-d-un-tweet-contre-la-marche-des-fiertes_8341178.html"
+        }
+      ]
+    },
+    {
+      "code": "ESP",
+      "items": [
+        {
+          "headline": "Le nouveau Parlement espagnol siège pour la première fois, la droite négocie un gouvernement",
+          "body": "Les députés élus lors des législatives du mois dernier se sont réunis ce mercredi pour la première fois. Cayetana Álvarez de Toledo, du Parti populaire (PP, droite), a été élue présidente du Congrès des députés, la chambre basse de 350 sièges, avec 186 voix. Le PP (132 sièges) et Vox (52 sièges, classé à l'extrême droite) discutent d'une coalition mais n'ont pas encore de programme commun. Le chef de Vox, Santiago Abascal, se dit confiant que le chef du PP, Alberto Núñez Feijóo, deviendra chef du gouvernement. Les socialistes ont 116 sièges.",
+          "why": "En Espagne, gagner les élections ne suffit pas : le chef du gouvernement doit obtenir un vote d'investiture des députés. Sans majorité absolue (176 sièges) à lui seul, un parti doit négocier avec d'autres.",
+          "source": "Euronews - https://euronews.com/2026/12/23/spains-new-parliament-opens-amid-talks-on-right-wing-coalition ; The Washington Times (AP) - https://www.washingtontimes.com/news/2026/dec/23/spains-new-parliament-meets-conservative-far-right-parties-negotiate/"
+        }
+      ]
+    },
+    {
+      "code": "DEU",
+      "items": [
+        {
+          "headline": "Friedrich Merz refuse de lancer une procédure d'interdiction de l'AfD",
+          "body": "Le chancelier Friedrich Merz a rejeté la demande du Bundesrat (la chambre qui représente les 16 régions) de créer un groupe de travail commun pour étudier une interdiction du parti AfD. Il a déclaré que le gouvernement fédéral ne le ferait pas pour l'instant et qu'il n'y a pas de majorité pour cela au Bundestag, en ajoutant que le Bundesrat est libre de déposer seul une demande. Des responsables du SPD, partenaire de coalition de Merz, et plusieurs dirigeants régionaux critiquent ce refus.",
+          "why": "En Allemagne, seul le Tribunal constitutionnel de Karlsruhe peut interdire un parti, et seulement à la demande du gouvernement, du Bundestag ou du Bundesrat. La question divise jusque dans la coalition au pouvoir.",
+          "source": "Bloomberg - https://www.bloomberg.com/news/articles/2026-12-22/merz-rejects-new-effort-to-ban-far-right-afd-risking-fresh-row"
+        }
+      ]
+    },
+    {
+      "code": "ITA",
+      "items": [
+        {
+          "headline": "Les députés italiens adoptent le budget 2027, le Sénat doit voter avant le 31 décembre",
+          "body": "La Chambre des députés a approuvé mardi le budget 2027 du gouvernement de Giorgia Meloni, d'environ 26 milliards d'euros. La veille, le gouvernement avait remporté un vote de confiance sur ce texte par 216 voix contre 134. Le budget prolonge une baisse d'impôts et prévoit une régularisation de constructions illégales. Une taxe sur les banques et une taxe visant les contribuables fortunés qui quittent le pays ont été allégées pendant les négociations. Le Parti démocrate (opposition) critique le texte.",
+          "why": "En Italie, les deux chambres ont les mêmes pouvoirs : un budget doit être voté dans les mêmes termes par les députés et les sénateurs. Le gouvernement lie souvent le texte à un vote de confiance pour accélérer l'adoption.",
+          "source": "Bloomberg - https://www.bloomberg.com/news/articles/2026-12-22/meloni-s-budget-approved-by-lower-house-as-italy-election-looms ; Euronext (Reuters) - https://live.euronext.com/en/financial-news/italy-government-wins-budget-confidence-vote-after-voter-friendly-revisions"
+        }
+      ]
+    },
+    {
+      "code": "UKR",
+      "items": [
+        {
+          "headline": "Une trêve de Noël doit commencer cette nuit entre la Russie et l'Ukraine",
+          "body": "Une première pause de 48 heures dans les combats doit débuter le 24 décembre à 0 h 01, heure de Moscou. C'est la première de trois trêves négociées avec la médiation des États-Unis (Noël, Nouvel An, Noël orthodoxe). Le porte-parole du Kremlin, Dmitri Peskov, a dit que la Russie la respecterait si l'Ukraine le fait aussi. Kiev demande plutôt un cessez-le-feu continu du 24 décembre au 8 janvier ; le Kremlin dit s'en tenir à trois périodes. Des frappes ont encore eu lieu avant la trêve : au moins 14 morts selon des sources ukrainiennes.",
+          "why": "Une trêve est un arrêt temporaire des combats, pas un accord de paix. Chaque camp la conditionne au comportement de l'autre, et les négociations de fond sur la fin de la guerre restent bloquées.",
+          "source": "US News (Reuters) - https://www.usnews.com/news/world/articles/2026-12-23/kremlin-says-russia-will-stick-to-holiday-ceasefire ; Meduza - https://meduza.io/en/news/2026/12/18/zelensky-calls-for-an-uninterrupted-ceasefire-from-december-24-to-january-8-rather-than-three-shorter-holiday-truces-proposed-by-russia"
+        }
+      ]
+    },
+    {
+      "code": "USA",
+      "items": [
+        {
+          "headline": "Le ministre de la Défense convoqué par le Sénat pour s'expliquer sur la guerre en Iran",
+          "body": "Le sénateur démocrate Jack Reed, qui présidera la commission des forces armées du Sénat en janvier, a convoqué le ministre de la Défense Pete Hegseth à une audition prévue le 12 janvier 2027 sur la guerre menée par les États-Unis en Iran. Une seconde audition doit entendre un haut responsable du Pentagone, Elbridge Colby, et l'amiral Brad Cooper, qui dirige les opérations. Pete Hegseth, qui défend cette campagne, n'a pas été entendu par le Congrès sur ce sujet depuis juillet.",
+          "why": "Aux États-Unis, le Congrès contrôle l'exécutif : ses commissions peuvent convoquer des ministres et des militaires. Les démocrates, qui auront la majorité dans les deux chambres en janvier, s'en servent pour examiner une guerre décidée par le président.",
+          "source": "NPR - https://www.npr.org/2026/12/22/nx-s1-6088786/senate-armed-services-committee-announces-hearings-focused-on-the-war-in-iran ; CBS News - https://www.cbsnews.com/news/hegseth-senate-armed-services-january-12-2027/"
+        },
+        {
+          "headline": "Le Congrès à majorité républicaine termine ses travaux sans voter la loi de défense",
+          "body": "La Chambre des représentants a tenu lundi ses derniers votes avant l'arrivée, en janvier, du nouveau Congrès où les démocrates seront majoritaires. Plusieurs textes ont été envoyés au président Donald Trump pour signature. En revanche, la grande loi annuelle sur la défense n'a pas été adoptée : dimanche, elle n'a pas réuni les 60 voix nécessaires au Sénat, faute d'accord entre démocrates et républicains sur le financement des opérations en Iran. Elle est renvoyée au prochain Congrès.",
+          "why": "Au Sénat américain, la plupart des lois ont besoin de 60 voix sur 100 pour avancer, ce qui oblige les deux partis à s'entendre. Quand une élection change la majorité, l'ancien Congrès siège encore quelques semaines avant de céder la place.",
+          "source": "Roll Call - https://rollcall.com/2026/12/22/house-members-cast-final-votes-of-trumps-gop-majority ; CBS News - https://www.cbsnews.com/news/hegseth-senate-armed-services-january-12-2027/"
+        },
+        {
+          "headline": "Donald Trump reçoit le Premier ministre israélien Gadi Eisenkot et dit ne rien prévoir « d'immédiat » contre l'Iran",
+          "body": "Donald Trump a reçu mardi en Floride, dans sa résidence de Mar-a-Lago, le Premier ministre israélien Gadi Eisenkot, pour leur première rencontre. Le président américain a déclaré ne pas chercher « quoi que ce soit d'immédiat » sur le plan militaire contre l'Iran, tout en l'avertissant de « bien se comporter ». Gadi Eisenkot a confirmé que son gouvernement soutient le plan américain en 20 points pour Gaza, qui prévoit le désarmement du Hamas, le retrait de l'armée israélienne et la reconstruction du territoire.",
+          "why": "Les États-Unis sont le principal allié d'Israël : une première rencontre entre les deux dirigeants sert à accorder leurs positions sur l'Iran et sur Gaza. Elle montre aussi que les décisions militaires d'Israël se discutent en partie à Washington.",
+          "source": "Al Jazeera - https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran ; The Washington Post - https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
+        }
+      ]
+    },
+    {
+      "code": "LBN",
+      "items": [
+        {
+          "headline": "Des partisans du Hezbollah bloquent des routes à Beyrouth contre le projet de désarmement",
+          "body": "Des partisans du Hezbollah ont bloqué mercredi de nombreuses routes à Beyrouth et autour, dont celle de l'aéroport, avec des blocs de béton, des camions et des pneus enflammés. C'est la plus forte mobilisation depuis le début, il y a trois semaines, des manifestations contre le projet du gouvernement de désarmer le mouvement. Le Premier ministre Nawaf Salam a critiqué ces blocages, en disant qu'ils ne permettront ni de récupérer des terres occupées ni de reconstruire des maisons. Les manifestants ont commencé à se disperser dans l'après-midi et l'armée a rouvert des routes.",
+          "why": "Au Liban, le Hezbollah est à la fois un parti politique et un groupe armé. Le gouvernement veut que seul l'État détienne des armes, ce que le mouvement et ses partisans refusent : le désaccord se joue aussi dans la rue.",
+          "source": "France 24 - https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut ; Al Jazeera - https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut"
+        }
+      ]
+    },
+    {
+      "code": "PSE",
+      "items": [
+        {
+          "headline": "Trois morts dans des frappes israéliennes dans le centre de la bande de Gaza, selon les autorités de santé palestiniennes",
+          "body": "Des frappes israéliennes ont touché mercredi les camps de Maghazi et de Nousseirat ainsi que la ville de Zawaida, dans le centre de la bande de Gaza. Elles ont fait au moins trois morts, selon les responsables de santé palestiniens. Ces frappes ont lieu alors qu'un plan américain en 20 points prévoit un cessez-le-feu, le désarmement du Hamas et le retrait progressif de l'armée israélienne ; Israël dit préparer un plan militaire au cas où le désarmement du Hamas échouerait.",
+          "why": "Un cessez-le-feu n'arrête pas toujours toutes les violences. Dans un conflit, les bilans viennent souvent d'une seule des parties : il faut toujours regarder qui donne le chiffre.",
+          "source": "KSAT (AP) - https://ksat.com/news/world/2026/12/23/protests-in-beirut-intensify-and-israeli-strikes-kill-3-in-gaza-and-other-mideast-news"
+        }
+      ]
+    },
+    {
+      "code": "JPN",
+      "items": [
+        {
+          "headline": "Le Parlement japonais clôt sa session avec une baisse de TVA et une réduction du nombre de députés",
+          "body": "La session du Parlement japonais s'achève ce mercredi après une prolongation. Le Sénat devait voter ce jour-là une loi supprimant 31 sièges à la Chambre des représentants (la chambre basse). Le 14 décembre, il avait déjà adopté, par 126 voix contre 117, la baisse de la taxe sur la consommation (l'équivalent de la TVA) sur l'alimentation, de 8 % à 1 % pendant deux ans à partir d'avril 2027. C'étaient deux priorités de la Première ministre Sanae Takaichi.",
+          "why": "Au Japon, le Parlement ne siège que pendant des sessions à durée limitée : un gouvernement doit faire voter ses textes avant la clôture, ou demander une prolongation.",
+          "source": "The Japan Times - https://www.japantimes.co.jp/news/2026/12/23/japan/politics/parliament-wrap-up/ ; The Japan Times - https://www.japantimes.co.jp/news/2026/12/14/japan/politics/tax-cut-bill-passed-in-upper-house/"
+        }
+      ]
+    },
+    {
+      "code": "AUS",
+      "items": [
+        {
+          "headline": "Australie : la sécurité des parlementaires renforcée après l'agression présumée d'une députée",
+          "body": "Le gouvernement australien a accepté sur le principe les 12 recommandations d'un rapport sur la sécurité des élus. Ce rapport avait été accéléré après l'agression présumée de la députée Helen Haines en octobre. Les députés et sénateurs fédéraux devraient recevoir une alarme personnelle et un niveau minimal de protection de leur domicile.",
+          "why": "Dans une démocratie, les élus doivent pouvoir rencontrer les citoyens sans danger. Quand un élu est attaqué, l'État revoit les règles de protection de tous les parlementaires.",
+          "source": "ABC News (Australie) - https://abc.net.au/news/2026-12-23/security-overhaul-for-mps-after-helen-haines-attack/107529042"
+        }
+      ]
+    },
+    {
+      "code": "ZMB",
+      "items": [
+        {
+          "headline": "Zambie : le Parlement demande au gouvernement de préparer la fin de la limite des mandats présidentiels",
+          "body": "L'Assemblée nationale zambienne a adopté mardi une motion qui demande au gouvernement de préparer une révision de la Constitution, pour supprimer la limite de deux mandats présidentiels et porter le mandat des députés à sept ans. Les députés d'opposition ont quitté la salle avant le vote. La limite reste en vigueur : il faudra un projet de loi, pas avant 2027, voté par au moins deux tiers des députés. L'Oasis Forum, un collectif de la société civile, rejette cette initiative. Le président Hakainde Hichilema a été réélu en août 2026.",
+          "why": "Une motion exprime un souhait du Parlement mais ne change pas la loi. Modifier la Constitution demande une majorité renforcée, justement pour qu'une majorité simple ne puisse pas changer seule les règles du jeu.",
+          "source": "Lusaka Times - https://www.lusakatimes.com/2026/12/22/parliament-opens-door-to-scrapping-presidential-term-limits/ ; Lusaka Times - https://www.lusakatimes.com/2026/12/23/oasis-forum-rejects-push-to-remove-presidential-term-limit/"
+        }
+      ]
+    },
+    {
+      "code": "SEN",
+      "items": [
+        {
+          "headline": "Sénégal : Ousmane Sonko critique le président Bassirou Diomaye Faye après l'accord avec le FMI",
+          "body": "Le Fonds monétaire international (FMI) a approuvé un programme de prêt de 2 milliards de dollars sur 36 mois pour le Sénégal. Ousmane Sonko, désormais président de l'Assemblée nationale, reproche au président Faye d'avoir accepté du FMI ce qu'il avait refusé aux députés, et d'avoir mis en vigueur les budgets par décret, en s'appuyant sur l'article 68 de la Constitution, après leur rejet par l'Assemblée. Il parle d'un différend « doctrinaire et idéologique ». Le ministre des Finances, Cheikh Diba, répond que « le FMI ne gouverne pas le Sénégal ».",
+          "why": "Quand un pays emprunte au FMI, il s'engage sur des objectifs de budget, ce qui pose la question de qui décide : le président, le Parlement ou le prêteur. Ici, le désaccord oppose deux dirigeants issus du même camp.",
+          "source": "Alwihda Info - https://www.alwihdainfo.com/senegal-un-accord-avec-le-fmi-a-2-milliards-ravive-les-tensions-entre-bassirou-diomaye-faye-et-sonko/ ; Seneweb - https://www.seneweb.com/fr/news/Politique/ousmane-sonko-attaque-frontalement-diomaye-faye-nous-avons-un-president-completement-egare_n_999007181.html"
+        }
+      ]
+    },
+    {
+      "code": "NGA",
+      "items": [
+        {
+          "headline": "Le Nigeria ferme des postes-frontières avec le Niger après l'arrivée de milliers de personnes expulsées",
+          "body": "Le président nigérian Bola Tinubu a ordonné la fermeture de certains points de passage avec le Niger et la création d'une force spéciale de sécurité aux frontières. Plus de 20 000 personnes sont arrivées dans les États de Yobe et de Borno : des Arabes mahamides que les autorités militaires du Niger ont sommés de partir avant le 31 décembre, en les accusant d'être entrés illégalement ou d'avoir obtenu leurs papiers par fraude. L'organisation Human Rights Watch juge cette expulsion illégale. Le Nigeria dit discuter avec le Niger, le Tchad, l'ONU et l'Union africaine.",
+          "why": "Une décision prise dans un pays peut créer une crise chez son voisin. Fermer une frontière est un outil de politique étrangère, que les États combinent ici avec des discussions diplomatiques.",
+          "source": "The Washington Post - https://www.washingtonpost.com/world/2026/12/21/nigeria-niger-border-closure-nomads-sahel-security/83cd8838-fd84-11f1-80de-af242cb53285_story.html ; AllAfrica - https://allafrica.com/stories/202612230010.html"
+        }
+      ]
+    },
+    {
+      "code": "BFA",
+      "items": [
+        {
+          "headline": "Les dirigeants du Burkina Faso, du Mali et du Niger réunis en sommet à Ouagadougou",
+          "body": "La troisième session ordinaire du Collège des chefs d'État de la Confédération des États du Sahel (AES), qui regroupe le Burkina Faso, le Mali et le Niger, se tient ce mercredi à Ouagadougou. Au programme annoncé : la force militaire commune, une banque régionale et la présidence tournante de la Confédération, exercée depuis un an par le Burkinabè Ibrahim Traoré. Les décisions du sommet n'étaient pas encore connues au moment de la rédaction.",
+          "why": "Ces trois pays dirigés par des militaires ont quitté la Cedeao, l'organisation régionale d'Afrique de l'Ouest, et construisent leur propre alliance. Un sommet de chefs d'État est le lieu où une telle alliance prend ses décisions.",
+          "source": "AllAfrica - https://fr.allafrica.com/stories/202612230171.html ; Mali 24 - https://mali24.info/sommet-annuel-de-laes-ouagadougou-accueille-le-rendez-vous-du-23-decembre/"
+        }
+      ]
+    },
+    {
+      "code": "ARG",
+      "items": [
+        {
+          "headline": "Argentine : le Congrès adopte définitivement le budget 2027 de Javier Milei",
+          "body": "La Chambre des députés argentine a donné mardi son accord définitif au budget 2027, par 144 voix pour, 6 contre et 85 abstentions, celles du bloc péroniste (opposition). Les députés ont accepté une modification du Sénat qui réduit l'enveloppe des universités. Ils ont aussi voté une loi d'incitation aux grands investissements, appelée « Súper RIGI ». Le président Javier Milei a suivi la séance depuis une tribune ; des élus d'opposition ont quitté la salle un moment en lui reprochant de se moquer d'eux.",
+          "why": "Quand les deux chambres ne votent pas le même texte, il fait la navette : ici les députés ont accepté la version du Sénat pour clore le débat. S'abstenir permet à une opposition de ne pas bloquer un texte sans le soutenir.",
+          "source": "Infobae - https://www.infobae.com/politica/2026/12/22/diputados-en-vivo-el-oficialismo-logro-el-quorum-y-se-debate-para-aprobar-el-presupuesto-2027-y-el-super-rigi/ ; C5N - https://www.c5n.com/politica/camara-diputados-sesion-presupuesto-super-rigi-22-diciembre-2026"
+        }
+      ]
+    },
+    {
+      "code": "MEX",
+      "items": [
+        {
+          "headline": "La présidente du Mexique met en garde contre une intervention militaire américaine à Cuba",
+          "body": "La présidente mexicaine Claudia Sheinbaum a déclaré lundi que « c'est le peuple cubain qui définit l'avenir de Cuba » et que les différends entre pays doivent se régler par le dialogue et à l'ONU. Elle a aussi demandé la fin du blocus énergétique qui touche l'île. Donald Trump a plusieurs fois menacé de « prendre » Cuba ; son administration n'a annoncé aucune décision d'action militaire. Le président cubain Miguel Díaz-Canel a prévenu qu'un pays qui attaquerait Cuba connaîtrait « l'enfer sur terre ».",
+          "why": "Le Mexique défend de longue date le principe de non-intervention : un État ne doit pas se mêler par la force des affaires d'un autre. C'est une position classique de la diplomatie latino-américaine face aux États-Unis.",
+          "source": "CBS News - https://www.cbsnews.com/news/mexico-claudia-sheinbaum-warns-military-intervention-cuba-us-pressure/"
+        }
+      ]
+    },
+    {
+      "code": "GUY",
+      "items": [
+        {
+          "headline": "ONU : la diplomate guyanienne Catherine Pollard proposée comme secrétaire générale par intérim",
+          "body": "Le Conseil de sécurité de l'ONU a recommandé à l'unanimité la Guyanienne Catherine Pollard, haute responsable de l'organisation, pour diriger l'ONU par intérim du 1er janvier au 28 février 2027. Le mandat d'António Guterres se termine le 31 décembre et le Conseil n'a pas réussi, après 11 tentatives, à s'accorder sur un successeur. L'Assemblée générale (193 États) doit encore approuver ce choix. Catherine Pollard serait la première femme à diriger l'ONU ; la résolution précise qu'elle ne pourra pas être candidate au poste définitif.",
+          "why": "Le secrétaire général de l'ONU est choisi par le Conseil de sécurité, où cinq pays (États-Unis, Russie, Chine, France, Royaume-Uni) ont un droit de veto, puis nommé par l'Assemblée générale. Sans accord entre ces cinq, la nomination est bloquée.",
+          "source": "Al Jazeera - https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief ; ABC News (Australie) - https://www.abc.net.au/news/2026-12-22/un-secretary-general-interim-catherine-pollard/107526688"
+        }
+      ]
+    }
+  ],
   "dirigeants": []
 }
