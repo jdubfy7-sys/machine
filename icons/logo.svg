@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
-  <!-- Logo de Machine : un M formé de deux chevrons montants, dégradé sable, sur fond nuit arrondi. -->
+  <!-- Logo de Machine : un M formé de deux chevrons montants, dégradé crème sur fond bordeaux, sur fond arrondi. -->
   <defs>
     <radialGradient id="glow" cx="256" cy="200" r="340" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#2c3d5c"/>
-      <stop offset="1" stop-color="#131b2b"/>
+      <stop offset="0" stop-color="#6a161b"/>
+      <stop offset="1" stop-color="#4d0e12"/>
     </radialGradient>
     <linearGradient id="ink" x1="100" y1="380" x2="420" y2="140" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#c5a57d"/>
-      <stop offset="0.5" stop-color="#d5b893"/>
-      <stop offset="1" stop-color="#ecd9bb"/>
+      <stop offset="0" stop-color="#e9dfb4"/>
+      <stop offset="0.5" stop-color="#f5efc6"/>
+      <stop offset="1" stop-color="#fffbe6"/>
     </linearGradient>
     <mask id="gap" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
       <rect width="512" height="512" fill="#fff"/>
