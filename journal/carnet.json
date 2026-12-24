@@ -1,0 +1,292 @@
+{
+  "jours": [
+    {
+      "date": "2026-12-24",
+      "points": [
+        {
+          "category": "marchés",
+          "text": "Le CAC 40 gagne 1,07 % avant Noël, porté par la chute du pétrole ; Wall Street rebondit"
+        },
+        {
+          "category": "économie",
+          "text": "États-Unis : l'inflation remonte à 3,8 % et le moral des ménages chute"
+        },
+        {
+          "category": "économie",
+          "text": "Luxe : une banque américaine prévoit un fort ralentissement des ventes, Kering au plus bas depuis dix ans"
+        },
+        {
+          "category": "france",
+          "text": "Budget 2027 : le gouvernement gèle près de deux milliards d'euros de plus dans les ministères"
+        },
+        {
+          "category": "tech",
+          "text": "Puces d'IA : Trump a jusqu'au 1er janvier pour signer ou bloquer la loi, la Chine menace de riposter"
+        },
+        {
+          "category": "géopolitique",
+          "text": "Ukraine : la trêve de Noël a commencé, Moscou accuse déjà Kiev de l'avoir violée"
+        },
+        {
+          "category": "monde",
+          "text": "Liban : des partisans du Hezbollah bloquent des routes à Beyrouth, un sapin de Noël incendié"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "points": [
+        {
+          "category": "marchés",
+          "text": "Le CAC 40 aligne une cinquième hausse, mais les puces font reculer Wall Street"
+        },
+        {
+          "category": "france",
+          "text": "Dette : l'État prévoit d'emprunter un montant record de 340 milliards d'euros en 2027"
+        },
+        {
+          "category": "france",
+          "text": "Budgets 2027 : neuf recours devant le Conseil constitutionnel, l'impôt sur les indemnités de rupture visé"
+        },
+        {
+          "category": "économie",
+          "text": "Livret A : les retraits continuent, plus de 10 milliards d'euros sortis depuis janvier"
+        },
+        {
+          "category": "tech",
+          "text": "IA : Anthropic lance deux nouveaux modèles, Claude Opus 5.6 et Sonnet 5.6, sans hausse de prix"
+        },
+        {
+          "category": "géopolitique",
+          "text": "Iran : après avoir reçu le nouveau Premier ministre israélien, Trump dit n'avoir « aucun projet immédiat » de frappes"
+        },
+        {
+          "category": "géopolitique",
+          "text": "Ukraine : frappes russes meurtrières sur Kiev et Zaporijjia à quelques heures de la trêve de Noël"
+        },
+        {
+          "category": "monde",
+          "text": "Yémen : 19 morts dans l'attaque d'un camp près de Sanaa, les Houthis accusent l'Arabie saoudite"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "points": [
+        {
+          "category": "marchés",
+          "text": "Le CAC 40 repasse les 8 200 points, Wall Street enchaîne une quatrième hausse"
+        },
+        {
+          "category": "france",
+          "text": "Soldes d'hiver : le gouvernement les prolonge d'une semaine, les commerçants sont divisés"
+        },
+        {
+          "category": "économie",
+          "text": "Banques : la patronne de Commerzbank s'en va, l'italien UniCredit prend le contrôle"
+        },
+        {
+          "category": "économie",
+          "text": "Automobile : Stellantis arrêtera son usine de Rennes pendant tout le mois de février"
+        },
+        {
+          "category": "tech",
+          "text": "Puces d'IA : le Congrès américain adopte la loi sur les exportations, l'Europe et la Chine protestent"
+        },
+        {
+          "category": "géopolitique",
+          "text": "Liban : Emmanuel Macron propose une nouvelle mission internationale pour épauler l'armée libanaise"
+        },
+        {
+          "category": "géopolitique",
+          "text": "L'Iran promet de se venger après la mort de trois de ses officiers en Irak, le pétrole reste sous 90 dollars"
+        },
+        {
+          "category": "monde",
+          "text": "Serbie : 20 morts dans l'explosion d'une usine d'explosifs, Washington soupçonne les services russes"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "points": [
+        {
+          "category": "france",
+          "text": "Mobilisation du 19 décembre contre la vie chère : 73 000 manifestants et 662 interpellations"
+        },
+        {
+          "category": "économie",
+          "text": "Commerces : 40 % de chiffre d'affaires en moins le dernier samedi avant Noël, selon CCI France"
+        },
+        {
+          "category": "économie",
+          "text": "Télécoms : Orange, Free et Bouygues Telecom signent le rachat de SFR pour 20,35 milliards d'euros"
+        },
+        {
+          "category": "marchés",
+          "text": "Wall Street aborde la semaine de Noël après un rebond de 3,33 % du S&P 500 en cinq jours"
+        },
+        {
+          "category": "géopolitique",
+          "text": "Ukraine : le pont de Crimée de nouveau frappé, 9,8 milliards d'euros attendus de l'UE cette semaine"
+        },
+        {
+          "category": "géopolitique",
+          "text": "Liban : démonstration de force du Hezbollah à Beyrouth, un mort, Emmanuel Macron attendu ce lundi"
+        },
+        {
+          "category": "monde",
+          "text": "États-Unis : le Sénat bloque la loi annuelle sur la défense, une première en 65 ans"
+        },
+        {
+          "category": "tech",
+          "text": "Puces d'IA : le Sénat américain vote un contrôle renforcé des exportations, sur fond d'inquiétudes autour de Nvidia"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "points": [
+        {
+          "category": "france",
+          "text": "Budgets 2027 : adoption définitive après le rejet des quatre dernières motions de censure"
+        },
+        {
+          "category": "économie",
+          "text": "La Banque de France abaisse encore ses prévisions : 0,2 % de croissance en 2026, 0,5 % en 2027"
+        },
+        {
+          "category": "marchés",
+          "text": "Le CAC 40 gagne 0,99 % à 8 154,31 points, mais recule de 0,92 % sur la semaine"
+        },
+        {
+          "category": "marchés",
+          "text": "Wall Street termine encore en hausse : le Nasdaq prend 1,92 %, malgré les chutes de Micron et de Nike"
+        },
+        {
+          "category": "économie",
+          "text": "Stellantis ralentit ses usines en Europe et en Amérique du Nord face à la chute de ses ventes"
+        },
+        {
+          "category": "géopolitique",
+          "text": "Liban : l'ONU organise le départ des casques bleus de la Finul en 2027, sur un texte français"
+        },
+        {
+          "category": "géopolitique",
+          "text": "Ormuz : le pétrole reste autour de 90 dollars, en hausse d'environ 6 % sur la semaine"
+        },
+        {
+          "category": "tech",
+          "text": "Google va interdire aux agents d'IA non autorisés l'accès à ses plateformes publicitaires en janvier 2027"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "points": [
+        {
+          "category": "marchés",
+          "text": "Le CAC 40 gagne 0,77 % et met fin à cinq baisses de suite"
+        },
+        {
+          "category": "marchés",
+          "text": "Wall Street bondit : le S&P 500 prend 3,2 %, Nvidia près de 12 %"
+        },
+        {
+          "category": "économie",
+          "text": "La BCE relève son taux de dépôt à 2,75 %, troisième hausse de l'année"
+        },
+        {
+          "category": "économie",
+          "text": "La Banque d'Angleterre surprend en gardant son taux à 4 %, la Banque du Japon monte à 1,5 %"
+        },
+        {
+          "category": "france",
+          "text": "Budget 2027 : adoption définitive attendue ce vendredi soir, après les dernières motions de censure"
+        },
+        {
+          "category": "france",
+          "text": "Réseaux sociaux : un nouveau projet de loi pour interdire certaines plateformes aux moins de 15 ans"
+        },
+        {
+          "category": "géopolitique",
+          "text": "Golfe : trois pétroliers attaqués en une journée, le Brent bondit de 4 % à 89,66 dollars"
+        },
+        {
+          "category": "monde",
+          "text": "États-Unis : le Congrès annule le veto de Donald Trump sur les dossiers Epstein"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "points": [
+        {
+          "category": "marchés",
+          "text": "Le CAC 40 perd 1,37 % et signe une cinquième baisse de suite, tout près des 8 000 points"
+        },
+        {
+          "category": "marchés",
+          "text": "Wall Street rebondit : le S&P 500 gagne 1,17 %, porté par les puces et un contrat Micron-Apple"
+        },
+        {
+          "category": "économie",
+          "text": "Insee : le chômage monterait à 8,5 % mi-2027, avec une croissance presque nulle"
+        },
+        {
+          "category": "économie",
+          "text": "BCE : Pablo Hernández de Cos choisi pour succéder à Christine Lagarde, décision de taux ce jeudi"
+        },
+        {
+          "category": "france",
+          "text": "Budget 2027 : quatre nouvelles motions de censure rejetées, adoption finale attendue vendredi"
+        },
+        {
+          "category": "france",
+          "text": "Cybersécurité : le Parlement adopte définitivement la loi qui transpose la directive NIS 2"
+        },
+        {
+          "category": "géopolitique",
+          "text": "Sommet européen : les Vingt-Sept réaffirment leur soutien à l'Ukraine après le G20"
+        },
+        {
+          "category": "tech",
+          "text": "Quatre États américains attaquent OpenAI, Anthropic, Google et Meta en justice sur les risques de l'IA"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "points": [
+        {
+          "category": "marchés",
+          "text": "Le CAC 40 chute de 1,1 % et enchaîne une quatrième baisse avant la BCE"
+        },
+        {
+          "category": "géopolitique",
+          "text": "Russie et Ukraine échangent 500 prisonniers chacun, première étape d'un échange record"
+        },
+        {
+          "category": "france",
+          "text": "Budget 2027 : l'Assemblée rejette de nouvelles motions de censure après le 49.3"
+        },
+        {
+          "category": "économie",
+          "text": "L'UE et l'Inde signent leur accord de libre-échange"
+        },
+        {
+          "category": "tech",
+          "text": "Puces IA : Pékin dit que Trump est prêt à exporter plus de puces vers la Chine"
+        },
+        {
+          "category": "économie",
+          "text": "Royaume-Uni : l'inflation reste à 3,6 % en novembre, un peu moins que prévu"
+        },
+        {
+          "category": "géopolitique",
+          "text": "Zelensky reçu à Paris par Macron autour de la coalition antibalistique"
+        }
+      ]
+    }
+  ]
+}
