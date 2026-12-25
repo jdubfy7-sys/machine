@@ -1,28 +1,22 @@
 {
-  "date": "2026-12-24",
-  "title": "24 déc. : trêve de Noël en Ukraine, trêve commerciale États-Unis–Chine prolongée, une dirigeante par intérim à l'ONU, crise en Malaisie",
-  "summary": "La trêve de Noël de 48 heures est entrée en vigueur entre la Russie et l'Ukraine, après une journée de frappes russes. Les États-Unis et la Chine prolongent de six mois leur trêve commerciale, et l'ONU confie sa direction par intérim à la Guyanienne Catherine Pollard, faute d'accord sur un successeur à António Guterres. En France, Emmanuel Macron demande au président iranien de faire cesser des « actions hostiles » et huit lois paraissent au Journal officiel. En Asie, le Premier ministre malaisien perd un allié de sa coalition et les Philippines ont un nouveau vice-président. Au Sahel, le Niger prend la présidence de la confédération formée avec le Mali et le Burkina Faso.",
+  "date": "2026-12-25",
+  "title": "25 déc. : fin de la trêve de Noël en Ukraine, loi américaine sur les puces, budget record au Japon, pas d'accord de coalition en Nouvelle-Zélande",
+  "summary": "La première trêve de Noël entre la Russie et l'Ukraine s'achève ce vendredi soir : Volodymyr Zelensky demande qu'elle soit prolongée, le Kremlin répond que ce n'est pas prévu. Aux États-Unis, Donald Trump annonce qu'il signera une loi limitant la vente de puces électroniques à la Chine, qui promet des contre-mesures. Le gouvernement japonais adopte un projet de budget record, tandis qu'en Nouvelle-Zélande et en Espagne les négociations pour former un gouvernement se poursuivront après les fêtes. En France, l'Iran rejette les accusations formulées la veille par Emmanuel Macron et le budget 2027 attend la décision du Conseil constitutionnel. Au Nigeria, une décision de justice fragilise le principal candidat d'opposition à trois semaines de la présidentielle.",
   "pays": [
     {
       "code": "FRA",
       "items": [
         {
-          "headline": "Emmanuel Macron demande au président iranien de faire cesser les « actions hostiles » contre la France",
-          "body": "Emmanuel Macron a annoncé jeudi 24 décembre s'être entretenu avec le président iranien Massoud Pezeshkian. Il dit lui avoir demandé de faire cesser « impérativement » les « actions hostiles » de l'Iran contre la France et lui avoir exprimé sa « condamnation la plus ferme ». Les deux dirigeants ont aussi parlé de la situation dans le détroit d'Ormuz, un passage maritime par lequel transite une grande partie du pétrole du Golfe. Le compte rendu vient de la partie française, publié sur le réseau X.",
-          "why": "En France, la politique étrangère est surtout conduite par le président de la République : c'est lui qui parle directement aux autres chefs d'État. Un appel entre dirigeants sert à faire passer un message officiel sans rompre le dialogue, même en période de tension.",
-          "source": "France Info - https://franceinfo.fr/monde/iran/emmanuel-macron-annonce-avoir-demande-au-president-iranien-de-faire-cesser-imperativement-les-actions-hostiles-contre-la-france_8342969.html"
+          "headline": "Après l'appel d'Emmanuel Macron, le président iranien rejette les accusations françaises",
+          "body": "Au lendemain de l'entretien téléphonique du 24 décembre, les deux capitales en donnent des récits différents. Emmanuel Macron dit avoir condamné des « actions hostiles » de l'Iran contre la France et demandé qu'elles cessent. Selon le compte rendu iranien, le président Massoud Pezeshkian a rejeté les accusations de cyberattaques (des attaques informatiques) visant la France et affirmé que la diplomatie ne peut pas réussir sous la menace et les sanctions. Les deux dirigeants disent vouloir garder un canal de discussion ; aucun accord n'a été annoncé.",
+          "why": "Après un échange entre chefs d'État, chaque pays publie son propre compte rendu, et les deux versions ne mettent pas l'accent sur les mêmes points. Comparer ces récits permet de voir où se situe vraiment le désaccord.",
+          "source": "France 24 - https://www.france24.com/fr/france/20261224-emmanuel-macron-presse-le-pr%C3%A9sident-iranien-de-faire-cesser-les-actions-hostiles-contre-la-france ; Libnanews - https://libnanews.com/iran-pezeshkian-rejette-les-accusations-de-macron ; WANA - https://wanaen.com/pezeshkian-and-macron-hold-phone-talks/"
         },
         {
-          "headline": "Huit lois publiées au Journal officiel la veille de Noël",
-          "body": "Huit lois ont été promulguées par Emmanuel Macron et publiées au Journal officiel jeudi 24 décembre. L'une maintient la possibilité de payer ses courses au supermarché avec des titres-restaurant ; un décret (un texte du gouvernement) doit encore en fixer le montant. Une autre vise à soutenir la filière du cinéma, adoptée le 10 décembre par l'Assemblée nationale. Une loi porte sur le « devoir conjugal » et deux textes renforcent la coopération entre la France et la Moldavie.",
-          "why": "Une loi votée par le Parlement ne s'applique pas tout de suite : le président doit la promulguer (la signer), puis elle est publiée au Journal officiel. C'est cette publication qui la rend applicable, et certaines mesures attendent encore un décret pour entrer dans le détail.",
-          "source": "CNews - https://www.cnews.fr/france/2026-12-24/quelles-sont-les-8-lois-publiees-par-emmanuel-macron-au-journal-officiel-ce-jeudi"
-        },
-        {
-          "headline": "Présidentielle : le décret officiel attendu fin janvier, La France insoumise critique le moment de l'annonce",
-          "body": "Après l'annonce du nouveau calendrier de la présidentielle (11 et 25 avril 2027), l'Élysée a précisé que le décret de convocation des électeurs, le texte qui fixe officiellement les dates, sera publié fin janvier. La règle impose qu'il paraisse au moins dix semaines avant le premier tour. Le député La France insoumise Antoine Léaument reproche à Emmanuel Macron d'avoir fait cette annonce pendant les vacances de Noël, au risque selon lui que des électeurs ne soient pas informés. L'Élysée justifie le changement par le calendrier, l'ancien second tour tombant au lendemain du 1er-Mai.",
-          "why": "Une annonce politique n'a pas de valeur juridique tant qu'un texte officiel ne l'a pas confirmée : ici, c'est un décret qui fixera vraiment les dates du vote. Les délais légaux servent à laisser aux candidats et aux électeurs le temps de s'organiser.",
-          "source": "Toute l'Europe - https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-fin-des-incertitudes-sur-le-calendrier-le-scrutin-se-tiendra-les-11-et-25-avril/ ; Entrevue - https://entrevue.fr/politique/presidentielle-2027/ne-laissez-pas-macron-vous-voler-cette-election-presidentielle-antoine/"
+          "headline": "Budget 2027 : la loi est suspendue à la décision du Conseil constitutionnel",
+          "body": "Le budget de l'État pour 2027, adopté par le Parlement en décembre, ne peut pas encore entrer en vigueur. Le Conseil constitutionnel, l'institution qui vérifie qu'une loi respecte la Constitution, a été saisi le 21 décembre par des députés, des sénateurs et le Premier ministre (six recours selon le site spécialisé Priveos). Plusieurs recours contestent notamment l'imposition des indemnités versées lors d'une rupture de contrat de travail. Le Conseil a un mois au maximum pour rendre sa décision, soit jusqu'au 21 janvier 2027.",
+          "why": "Voter une loi ne suffit pas : des parlementaires peuvent demander au Conseil constitutionnel de la contrôler avant qu'elle s'applique. Tant qu'il n'a pas tranché, le président ne peut pas la promulguer (la signer).",
+          "source": "Priveos - https://priveos.io/articles/loi-de-finances-2027-saisines-conseil-constitutionnel/ ; NosParlementaires - https://nosparlementaires.fr/actualites/budget-2027-conseil-constitutionnel-impot-retroactif-indemnites"
         }
       ]
     },
@@ -30,21 +24,32 @@
       "code": "UKR",
       "items": [
         {
-          "headline": "La trêve de Noël entre la Russie et l'Ukraine est entrée en vigueur pour 48 heures",
-          "body": "Une trêve (un arrêt temporaire des combats) de 48 heures a commencé mercredi 23 décembre au soir entre la Russie et l'Ukraine, négociée sous l'égide des États-Unis. C'est la première de trois courtes trêves prévues pour Noël, le Nouvel An et le Noël orthodoxe. Elle a débuté après une journée de frappes russes qui ont fait au moins douze morts et privé d'électricité 330 000 foyers à Kiev, selon les autorités ukrainiennes. Le Kremlin menace d'une riposte « massive et immédiate » si la trêve est rompue ; Volodymyr Zelensky promet de « répondre par la pareille ».",
-          "why": "Une trêve n'est pas la paix : elle suspend les combats pour une durée limitée, sans régler le conflit. Elle sert souvent de test de confiance entre deux pays en guerre, et le pays médiateur (ici les États-Unis) engage son crédit sur son respect.",
-          "source": "France 24 - https://www.france24.com/fr/europe/20261223-ukraine-russie-debut-treve-noel-frappes-russes-massives-poutine-zelensky ; France Info - https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-treve-de-noel-entre-la-russie-et-l-ukraine-a-debute-apres-une-ultime-journee-de-bombardement_8342099.html"
+          "headline": "La trêve de Noël s'achève ce soir : Kiev veut la prolonger, Moscou dit que ce n'est pas prévu",
+          "body": "La trêve de 48 heures entre la Russie et l'Ukraine, commencée mercredi soir, doit prendre fin ce vendredi 25 décembre à 21 h 01 GMT. Volodymyr Zelensky et Vladimir Poutine estiment tous deux qu'elle a tenu dans l'ensemble, mais chaque camp accuse l'autre de violations : Moscou en compte 346 côté ukrainien pour la première nuit, Kiev dénonce aussi des tirs russes. Volodymyr Zelensky, soutenu par les Européens, propose de prolonger la pause jusqu'au Noël orthodoxe, le 7 janvier. Le porte-parole du Kremlin, Dmitri Peskov, répond que cela n'a pas été discuté et que trois trêves séparées ont été convenues.",
+          "why": "Une trêve est une pause dans les combats, pas un accord de paix : elle a une durée fixée et chaque camp surveille l'autre. La prolonger demande un nouvel accord des deux parties, ce qui montre à quel point chaque étape se négocie.",
+          "source": "Boursorama - https://www.boursorama.com/actualite-economique/actualites/dernieres-heures-de-treve-pour-noel-entre-la-russie-et-l-ukraine-1f149a9271ee91521273e0ff7f0e9d66 ; Ouest-France - https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-le-cessez-le-feu-de-noel-plutot-respecte-zelensky-souhaite-prolonger-cette-treve-le-point-sur-la-nuit-2f3db12a-0005-11f2-83ca-55352d6cd7ec ; France Info - https://franceinfo.fr/monde/europe/manifestations-en-ukraine/voldymyr-zelensky-propose-de-prolonger-la-treve-de-noel-en-ukraine-occasion-unique-pour-une-paix-plus-durable-juge-l-ue_8342582.html"
         }
       ]
     },
     {
-      "code": "SRB",
+      "code": "ESP",
       "items": [
         {
-          "headline": "Serbie : des services de renseignement occidentaux soupçonnent un sabotage russe dans une usine d'explosifs, Moscou dément",
-          "body": "Selon l'agence AP, qui cite un responsable occidental et une autre source, les services de renseignement américains et alliés soupçonnent le renseignement militaire russe (le GRU) d'avoir organisé, avec des drones, les explosions du 12 décembre dans l'usine d'explosifs Prva Iskra, près de Belgrade. Le bilan est passé à 20 morts. La Russie dément : son ministre de l'Économie parle d'une « attaque informationnelle » contre les relations russo-serbes. Les autorités serbes n'ont pas confirmé de cause et n'excluent pas le sabotage. L'usine préparait une livraison à une société tchèque qui fournit l'Ukraine.",
-          "why": "Dans ce type d'affaire, les accusations reposent sur des sources anonymes du renseignement et non sur des preuves publiques : il faut bien distinguer qui affirme quoi. La Serbie, candidate à l'Union européenne mais proche de Moscou, se retrouve prise entre les deux camps.",
-          "source": "NBC News (AP) - https://www.nbcnews.com/world/europe/russian-sabotage-suspected-deadly-blasts-serbian-explosives-plant-sour-rcna616224 ; Radio Free Europe - https://www.rferl.org/a/serbia-explosives-russia-involvement-gru-intelligence/33924187.html"
+          "headline": "Espagne : pas d'accord de gouvernement avant Noël entre la droite et Vox, l'investiture visée en janvier",
+          "body": "Un mois après les élections législatives, le Parti populaire (droite) d'Alberto Núñez Feijóo et le parti Vox (extrême droite) n'ont pas conclu avant Noël l'accord de programme espéré. Le chef de Vox, Santiago Abascal, assure que ses 52 députés voteront pour l'investiture de M. Feijóo, mais n'a pas dit si son parti entrera au gouvernement. Le roi Felipe VI devrait recevoir les partis autour des 28 et 29 décembre, et le vote d'investiture est envisagé la semaine du 11 janvier. Il faut 176 voix sur 350 au premier vote ; le Parti populaire et son allié en comptent 134.",
+          "why": "En Espagne, gagner les élections ne suffit pas pour gouverner : le roi consulte les partis, puis les députés votent pour investir le chef du gouvernement. Sans majorité à lui seul, le vainqueur doit négocier avec d'autres partis.",
+          "source": "Demócrata - https://www.democrata.es/en/politics/feijoo-investiture-schedule-to-reach-moncloa-from-january-11/ ; Arab News - https://www.arabnews.com/world/spains-far-right-vox-to-back-feijoo-as-pm-yet-to-decide-on-coalition-3017414 ; Ara - https://en.ara.cat/politics/vox-guarantees-feijoo-s-investiture-but-keeps-the-unknown-about-the-government_1_5951529.html"
+        }
+      ]
+    },
+    {
+      "code": "VAT",
+      "items": [
+        {
+          "headline": "Vatican : à la messe de Noël, le pape Léon XIV appelle à l'unité et à la fin des conflits",
+          "body": "Lors de la messe de la nuit de Noël, jeudi 24 décembre, le pape Léon XIV a décrit une époque « compliquée », qu'il a comparée aux tensions de la guerre froide, et a appelé à l'unité. Il a demandé la fin des conflits en Ukraine, en Iran et à Gaza et souhaité que la « paix de Noël » se répande dans le monde. Ce vendredi à midi, il devait prononcer depuis la basilique Saint-Pierre le message « Urbi et Orbi » (« à la ville et au monde »), le discours de Noël traditionnel du pape.",
+          "why": "Le pape est à la fois un chef religieux et le chef d'un État, le Vatican. Il n'a pas d'armée, mais sa parole est écoutée par de nombreux gouvernements : c'est ce qu'on appelle une influence morale ou diplomatique.",
+          "source": "RTÉ - https://www.rte.ie/news/world/2026/1225/1604027-pope-urbi-et-orbi/ ; US News (Reuters) - https://www.usnews.com/news/world/articles/2026-12-24/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world"
         }
       ]
     },
@@ -52,43 +57,109 @@
       "code": "USA",
       "items": [
         {
-          "headline": "Les États-Unis et la Chine prolongent de six mois leur trêve commerciale",
-          "body": "Washington a annoncé mercredi 23 décembre que la trêve commerciale avec la Chine est prolongée de six mois, jusqu'au 10 juillet 2027 ; le ministère chinois du Commerce l'a confirmé jeudi. Cet accord, conclu en Corée du Sud fin 2025, devait expirer le 10 janvier. Il maintient des droits de douane (taxes sur les produits importés) plus bas et allège des restrictions, par exemple sur les terres rares chinoises. L'annonce intervient environ une semaine après une rencontre entre Donald Trump et Xi Jinping en marge du G20. Pékin a toutefois prévenu qu'il pourrait réagir si une loi américaine limitant les ventes de puces électroniques était signée.",
-          "why": "Une « trêve commerciale » est un accord provisoire : les deux pays suspendent leurs hausses de taxes sans signer de traité définitif. Aux États-Unis, le Congrès peut aussi voter ses propres lois sur la Chine, ce qui pèse sur la négociation menée par le président.",
-          "source": "NPR - https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce ; US News (AP) - https://www.usnews.com/news/politics/articles/2026-12-23/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months"
+          "headline": "Donald Trump annonce qu'il signera la loi limitant les ventes de puces électroniques à la Chine",
+          "body": "Donald Trump a déclaré à la chaîne NBC qu'il ne mettra pas son veto à la loi sur le contrôle des exportations votée par le Congrès et qu'il la signera, tout en estimant qu'elle peut « causer beaucoup de problèmes ». Le texte a été adopté sans opposition au Sénat puis par 331 voix contre 0 à la Chambre des représentants. Il maintient pendant au moins 18 mois l'interdiction de vendre à la Chine les puces les plus puissantes du fabricant Nvidia, utilisées pour l'intelligence artificielle. À la date de ces articles, la signature n'était pas confirmée.",
+          "why": "Aux États-Unis, une loi votée par le Congrès doit être signée par le président, qui peut aussi la bloquer par un veto. Mais quand un texte est voté à la quasi-unanimité, le Congrès peut passer outre ce veto, ce qui limite la marge du président.",
+          "source": "PBS - https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china ; The Hill - https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/"
         }
       ]
     },
     {
-      "code": "CHL",
+      "code": "CHN",
       "items": [
         {
-          "headline": "Chili : les députés adoptent définitivement une réforme des marchés financiers",
-          "body": "La Chambre des députés chilienne a donné le 22 décembre son accord final à une réforme des marchés de capitaux (les marchés où les entreprises trouvent de l'argent, comme la Bourse). Le texte élargit notamment des avantages fiscaux sur certaines actions et sur des services financiers exportés, avec l'objectif d'attirer des investisseurs étrangers. L'agence Bloomberg y voit un nouveau succès législatif pour le président José Antonio Kast, en fonction depuis mars 2026.",
-          "why": "Au Chili, le président propose des réformes mais a besoin d'un vote du Congrès (députés et sénateurs) pour qu'elles deviennent des lois. Faire adopter ses textes montre qu'un président dispose d'une majorité ou sait négocier avec les autres partis.",
-          "source": "Bloomberg - https://www.bloomberg.com/news/articles/2026-12-22/kast-scores-another-win-as-chile-passes-capital-markets-overhaul"
+          "headline": "Pékin accuse Washington d'utiliser le commerce comme une arme et promet des contre-mesures",
+          "body": "Le porte-parole du ministère chinois des Affaires étrangères, Guo Jiakun, a reproché aux États-Unis de « politiser » le commerce et de s'en servir comme d'une arme, après le vote de la loi américaine sur les puces électroniques. Selon lui, ce texte s'écarte de l'entente trouvée entre les présidents Xi Jinping et Donald Trump. La Chine a prévenu qu'elle prendrait des « contre-mesures résolues » si la loi entre en vigueur. Cette réaction intervient alors que les deux pays viennent de prolonger de six mois leur trêve commerciale.",
+          "why": "Deux pays peuvent conclure une trêve commerciale tout en restant en désaccord sur des sujets sensibles comme la technologie. Une contre-mesure est une sanction prise en réponse à celle de l'autre : c'est ainsi que les tensions commerciales s'enchaînent.",
+          "source": "Al Jazeera - https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill ; The Tribune - https://www.tribuneindia.com/news/world/china-says-us-chip-bill-violates-trump-xi-understanding-warns-of-fresh-trade-retaliation"
         }
       ]
     },
     {
-      "code": "ISR",
+      "code": "VEN",
       "items": [
         {
-          "headline": "Après sa rencontre avec Donald Trump, Gadi Eisenkot dit avoir surtout parlé du nucléaire iranien",
-          "body": "De retour de son premier tête-à-tête avec Donald Trump, mardi 22 décembre en Floride, le Premier ministre israélien Gadi Eisenkot a indiqué que la discussion avait surtout porté sur la coordination face à l'Iran, en particulier son programme nucléaire, et sur le démantèlement du Hamas à Gaza. Donald Trump a déclaré de son côté ne pas avoir de « plan immédiat » d'action militaire contre l'Iran. Gadi Eisenkot, en poste depuis le 10 décembre, fait face en Israël à des manifestations de l'opposition, soutenues par son prédécesseur Benyamin Netanyahou.",
-          "why": "Les États-Unis sont le principal allié d'Israël : un nouveau Premier ministre cherche vite à s'accorder avec Washington sur la sécurité. Chaque dirigeant donne ensuite sa propre version de l'entretien, d'où l'intérêt de comparer les deux récits.",
-          "source": "The Times of Israel - https://www.timesofisrael.com/eisenkot-says-trump-meet-focused-on-iran-nukes-warns-use-of-chemical-arms-will-exact-unbearable-price/ ; Al Jazeera - https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran ; NPR - https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
+          "headline": "Venezuela : les évêques jugent la grâce de décembre insuffisante et demandent la libération de tous les prisonniers politiques",
+          "body": "La Conférence épiscopale du Venezuela (l'assemblée des évêques catholiques) a salué la grâce annoncée le 14 décembre par la présidente par intérim Delcy Rodríguez, qui concerne environ 1 000 personnes, mais la juge incomplète. Elle demande la libération de toutes les personnes détenues pour leurs opinions. D'après l'organisation Justicia, Encuentro y Perdón, au moins 103 personnes restaient emprisonnées pour des raisons politiques au 21 décembre. Le gouvernement n'a pas publié la liste des bénéficiaires et n'avait pas répondu publiquement aux évêques mercredi.",
+          "why": "Une grâce est une décision du chef de l'État qui libère des condamnés ou des détenus. Dans une transition politique, l'Église et les associations jouent souvent le rôle de contre-pouvoir : elles vérifient si les annonces sont suivies d'effets.",
+          "source": "Eastern Herald - https://easternherald.com/2026/12/23/venezuela-bishops-free-all-political-prisoners-after-pardon/ ; El Folio - https://elfolio.es/obispos-venezuela-presos-politicos"
         }
       ]
     },
     {
-      "code": "LBN",
+      "code": "NGA",
       "items": [
         {
-          "headline": "Liban : le Hezbollah suspend ses manifestations pour Noël après une journée de blocages",
-          "body": "Le Hezbollah, mouvement chiite libanais qui est à la fois un parti et une organisation armée, a annoncé suspendre les 24 et 25 décembre ses manifestations contre le gouvernement, et les reprendre après la fête. Mercredi, ses partisans avaient mené leurs blocages de routes les plus étendus, à Beyrouth et au-delà, y compris pour la première fois dans des quartiers à majorité chrétienne. Un sapin de Noël a été incendié dans le centre de Beyrouth ; le Hezbollah nie en être responsable. Le chef de la principale Église du pays s'est dit favorable au désarmement du mouvement.",
-          "why": "Au Liban, le pouvoir est partagé entre communautés religieuses (chrétiens, sunnites, chiites). Une crise politique peut donc vite devenir une tension entre communautés, ce qui explique le geste d'apaisement pendant une fête chrétienne.",
-          "source": "The Jerusalem Post - https://jpost.com/middle-east/article-919220 ; The Hill (AP) - https://thehill.com/homenews/ap/ap-international/ap-protests-in-beirut-intensify-and-israeli-strikes-kill-3-in-gaza-and-other-mideast-news/"
+          "headline": "Nigeria : à trois semaines de la présidentielle, la justice confirme l'annulation de la direction du parti de l'opposant Atiku Abubakar",
+          "body": "La Cour d'appel d'Abuja a confirmé mercredi 23 décembre un jugement qui annule la direction du parti d'opposition ADC, menée par David Mark, faute de preuve qu'elle a été élue démocratiquement. Elle maintient aussi l'interdiction faite à la commission électorale de reconnaître les candidats désignés par cette direction. Plusieurs médias en concluent que la candidature d'Atiku Abubakar à la présidentielle du 16 janvier 2027 est annulée ; le parti et son camp répondent que la cour ne s'est pas prononcée sur son cas et annoncent un recours devant la Cour suprême.",
+          "why": "Dans de nombreux pays, les tribunaux peuvent trancher les conflits internes des partis, et leurs décisions pèsent alors directement sur l'élection. Un jugement d'appel n'est pas toujours définitif : la Cour suprême peut encore le revoir.",
+          "source": "BusinessDay - https://businessday.ng/news-2/article/2027-appeal-court-nullifies-david-mark-led-adc-leadership-voids-its-decisions/ ; allAfrica - https://allafrica.com/stories/202612240180.html ; Africanews - https://www.africanews.com/2026/12/24/leadership-crisis-in-top-nigerian-opposition-party-deepens-ahead-of-january-polls/"
+        }
+      ]
+    },
+    {
+      "code": "TCD",
+      "items": [
+        {
+          "headline": "Tchad : un général, numéro deux de la force régionale contre les jihadistes, arrêté par le renseignement militaire",
+          "body": "Le général Brahim Oki Dagache, commandant en second de la Force multinationale mixte, qui combat les groupes jihadistes autour du lac Tchad, a été arrêté mardi 22 décembre par le renseignement militaire tchadien, une information confirmée par RFI. Les autorités n'ont donné aucune raison officielle. Selon des médias tchadiens, il aurait critiqué devant sa hiérarchie des bombardements dans la zone de Miski, en reprochant à l'armée de toucher des civils. Le ministre des Armées et le porte-parole du gouvernement n'ont pas répondu aux questions de RFI.",
+          "why": "Dans un pays où l'armée occupe une place centrale dans le pouvoir, l'arrestation d'un haut gradé est un événement politique. Quand les autorités ne s'expliquent pas, il faut distinguer ce qui est confirmé de ce qui est seulement rapporté par la presse.",
+          "source": "Le Nouvel Écho - https://www.lenouvelecho.fr/tchad-le-general-brahim-oki-dagache-arrete-un-haut-responsable-de-la-lutte-antijihadiste-43502/ ; Madar - https://fr.madar.mr/actualites/sahel/chad-military-intelligence-arrests-general-brahim-oki-dagache-mnjtf-deputy-commander-20261224"
+        }
+      ]
+    },
+    {
+      "code": "SAU",
+      "items": [
+        {
+          "headline": "Les Houthis du Yémen disent avoir frappé des raffineries et une centrale en Arabie saoudite",
+          "body": "Le porte-parole militaire des Houthis, Yahya Saree, a affirmé jeudi 24 décembre que le mouvement avait visé une centrale électrique et une raffinerie à Riyad, ainsi que la raffinerie de Yanbu. Il présente ces attaques comme une riposte à des frappes saoudiennes sur Sanaa et d'autres zones qu'il contrôle au Yémen. La coalition menée par l'Arabie saoudite dit avoir abattu un missile et des drones sur la même période. Au moment des articles, Riyad n'avait pas confirmé de dégâts sur ces sites.",
+          "why": "Dans un conflit, une attaque « revendiquée » par un camp n'est pas forcément confirmée par l'autre : il faut toujours regarder qui affirme quoi. Viser des installations pétrolières, c'est chercher à peser sur l'économie de l'adversaire.",
+          "source": "The Defense Post - https://thedefensepost.com/2026/12/24/houthis-strikes-saudi-refineries/ ; ANI - https://www.aninews.in/news/world/middle-east/houthis-claim-attacks-on-riyadh-power-station-2-saudi-refineries20261224111253/"
+        }
+      ]
+    },
+    {
+      "code": "SYR",
+      "items": [
+        {
+          "headline": "Syrie : une voiture piégée fait trois morts à Damas",
+          "body": "Une explosion a tué trois personnes et en a blessé sept jeudi 24 décembre dans le quartier de Mazzé, à Damas, près d'un poste de contrôle. Selon les forces de sécurité syriennes, l'engin était placé dans un taxi. Aucun groupe n'a revendiqué l'attaque ; un responsable local de la sécurité l'attribue aux « ennemis » de la Syrie, sans les nommer. Elle fait suite à une voiture piégée à Jaramana, près de Damas, le mois dernier et à un attentat dans un café de la capitale en juillet.",
+          "why": "Depuis le changement de pouvoir en Syrie, le gouvernement de transition d'Ahmed al-Charaa doit prouver qu'il peut assurer la sécurité. Chaque attentat fragilise cette promesse, à l'intérieur comme auprès des pays étrangers.",
+          "source": "Al Jazeera - https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus ; The Times of Israel - https://www.timesofisrael.com/liveblog_entry/three-dead-as-syria-security-source-reports-car-bomb-in-damascus/"
+        }
+      ]
+    },
+    {
+      "code": "PSE",
+      "items": [
+        {
+          "headline": "Gaza : une frappe israélienne tue un couple dans le sud du territoire, selon les autorités sanitaires locales",
+          "body": "Une frappe nocturne sur une maison du sud de la bande de Gaza a tué un couple marié et blessé deux autres personnes, selon les responsables sanitaires locaux, alors que commençaient les célébrations de Noël dans la région. L'armée israélienne affirme avoir visé un combattant du Hamas. Les deux versions sont rapportées par l'agence Associated Press.",
+          "why": "Dans ce conflit, les bilans viennent souvent des autorités locales et la justification vient de l'armée : les médias donnent donc les deux versions en précisant leur origine. C'est une règle de base pour lire l'actualité d'une guerre.",
+          "source": "The Hill (AP) - https://thehill.com/homenews/ap/ap-international/ap-attacks-hit-gaza-and-saudi-arabia-as-christmas-celebrations-start-and-other-mideast-news/"
+        }
+      ]
+    },
+    {
+      "code": "JPN",
+      "items": [
+        {
+          "headline": "Japon : le gouvernement adopte un projet de budget record pour 2027, avec une hausse des dépenses de défense",
+          "body": "Le gouvernement de la Première ministre Sanae Takaichi a approuvé vendredi 25 décembre un projet de budget d'environ 151 700 milliards de yens (près de 937 milliards de dollars) pour l'année qui commence en avril 2027, le plus élevé de l'histoire du pays. Les dépenses de défense atteignent un record de 13 400 milliards de yens. L'État prévoit d'emprunter 39 500 milliards de yens, et le coût de la dette atteint lui aussi un niveau record. Le texte doit encore être voté par le Parlement.",
+          "why": "Au Japon comme en France, le gouvernement prépare le budget puis le Parlement le vote. Les choix de dépenses montrent les priorités politiques : ici, la défense, dans une région où les tensions augmentent.",
+          "source": "Bloomberg - https://www.bloomberg.com/news/articles/2026-12-25/japan-s-cabinet-approves-record-937-billion-budget-for-fy2027 ; Malay Mail - https://www.malaymail.com/news/world/2026/12/25/japans-cabinet-approves-record-budget-for-2027-as-takaichi-boosts-defence-amid-regional-frictions/248441"
+        }
+      ]
+    },
+    {
+      "code": "KOR",
+      "items": [
+        {
+          "headline": "Corée du Sud : des étudiants manifestent contre la procédure de destitution du président de la Cour suprême",
+          "body": "Des étudiants ont marché mercredi 23 décembre à Séoul jusqu'à l'Assemblée nationale pour protester contre la destitution du président de la Cour suprême, Cho Hee-dae ; les organisateurs annoncent 8 500 participants. L'Assemblée a voté cette procédure le 10 décembre par 169 voix pour et 4 contre. M. Cho est suspendu de ses fonctions en attendant la décision de la Cour constitutionnelle. Ses soutiens parlent de représailles politiques ; le Parti du pouvoir au peuple demande l'arrêt de la procédure. Des lycéens annoncent un rassemblement le 27 décembre.",
+          "why": "En Corée du Sud, les députés peuvent lancer la destitution d'un haut responsable, mais c'est la Cour constitutionnelle qui décide à la fin. Ce système en deux étapes sert à éviter qu'une majorité politique écarte seule un juge ou un dirigeant.",
+          "source": "JKN - https://news.jkn.co.kr/editions/english/post/1190844 ; JKN - https://news.jkn.co.kr/editions/english/post/1193941"
         }
       ]
     },
@@ -96,65 +167,21 @@
       "code": "MYS",
       "items": [
         {
-          "headline": "Malaisie : lâché par un allié, le Premier ministre Anwar Ibrahim refuse de dissoudre le Parlement",
-          "body": "La coalition Barisan Nasional a annoncé le 21 décembre qu'elle retirait son soutien au gouvernement d'union du Premier ministre Anwar Ibrahim et que ses ministres démissionneraient. Son chef, Ahmad Zahid Hamidi, vice-Premier ministre, invoque des informations selon lesquelles Anwar Ibrahim voulait le remplacer, ce qui violerait selon lui l'accord de coalition de 2022. Anwar Ibrahim a répondu qu'il ne dissoudrait pas le Parlement avant la fin de son mandat ; le parti DAP continue de le soutenir. Le ministre de la Défense, Mohamed Khaled Nordin, quitte le gouvernement ce jeudi.",
-          "why": "Dans un régime parlementaire, le Premier ministre reste en place tant qu'une majorité de députés le soutient. Quand un parti quitte la coalition, la question est de savoir s'il lui reste assez de voix, ou s'il faut de nouvelles élections (prévues ici au plus tard début 2028).",
-          "source": "Malay Mail - https://www.malaymail.com/news/malaysia/2026/12/21/bn-pulls-plug-on-anwars-unity-government-zahid-announces-mass-cabinet-resignations/247946 ; New Straits Times - https://www.nst.com.my/newssummary/1604983"
+          "headline": "Malaisie : Anwar Ibrahim affirme garder une majorité au Parlement après le départ d'un allié",
+          "body": "Trois jours après le retrait de la coalition Barisan Nasional de son gouvernement, le Premier ministre Anwar Ibrahim affirme être soutenu par 126 des 218 députés en exercice, soit 16 de plus que la majorité simple. Des partis des États de Sabah et de Sarawak, sur l'île de Bornéo, ont promis de le maintenir au pouvoir. Il a repris lui-même le ministère de l'Intérieur après la démission des ministres de l'ancien allié. Les spécialistes cités par la presse ne s'accordent pas sur la gravité de la crise.",
+          "why": "Dans un régime parlementaire, le Premier ministre reste en place tant qu'une majorité de députés le soutient. Quand un allié s'en va, tout se joue sur le décompte des voix, et les petits partis régionaux prennent plus de poids.",
+          "source": "NewsLantern - https://newslantern.com/news/29767/2026-12-24/malaysia-s-anwar-clings-to-power-after-barisan-nasional-quits-his ; ABC News (Australie) - https://www.abc.net.au/news/2026-12-21/malaysia-governing-coalition-withdraws-anwar-ibrahim-support/107526054"
         }
       ]
     },
     {
-      "code": "PHL",
+      "code": "NZL",
       "items": [
         {
-          "headline": "Philippines : le sénateur Vicente Sotto devient vice-président après la destitution de Sara Duterte",
-          "body": "Le Congrès philippin a confirmé mercredi 23 décembre le sénateur Vicente Sotto comme vice-président ; le Sénat a approuvé sa nomination à l'unanimité. Il a prêté serment le lendemain et occupera le poste jusqu'à la fin du mandat du président Ferdinand Marcos, en juin 2028. Il remplace Sara Duterte, destituée six jours plus tôt : une cour de destitution l'a déclarée coupable d'avoir accumulé plus de 817 millions de pesos de richesse inexpliquée. Elle dit qu'elle se pliera à la décision mais estime que la vice-présidence lui a été « volée ». Deux sénateurs alliés avaient saisi la Cour suprême pour bloquer la confirmation.",
-          "why": "Aux Philippines, le vice-président est élu séparément du président et peut être son rival. Une destitution (« impeachment ») est un procès politique mené par le Parlement ; le président propose ensuite un remplaçant, que les deux chambres doivent approuver.",
-          "source": "The Korea Times (AP) - https://www.koreatimes.co.kr/world/20261223/philippine-congress-swiftly-confirms-sotto-as-new-vice-president-after-expelling-duterte ; Rappler - https://rappler.com/philippines/sotto-takes-oath-as-vice-president"
-        }
-      ]
-    },
-    {
-      "code": "BGD",
-      "items": [
-        {
-          "headline": "Bangladesh : l'ex-Première ministre Sheikh Hasina annonce son retour, le gouvernement parle de « mise en scène politique »",
-          "body": "Sheikh Hasina, ancienne Première ministre renversée en 2024 et réfugiée en Inde, a annoncé dans un discours en visioconférence à ses partisans qu'elle rentrerait au Bangladesh entre le 25 et le 27 décembre. Elle avait déjà évoqué un retour le 16 décembre, qui n'a pas eu lieu. Le gouvernement qualifie ce projet de « mise en scène politique », affirme qu'elle ne peut pas entrer illégalement dans le pays et prévient qu'elle serait arrêtée : elle a été condamnée à mort en son absence. Les autorités indiennes disent n'avoir aucune information sur un tel voyage.",
-          "why": "Un dirigeant renversé qui vit à l'étranger reste un acteur politique : l'annonce d'un retour mobilise ses partisans et met le pouvoir en place sous pression. L'affaire touche aussi les relations avec l'Inde, qui héberge l'ancienne dirigeante.",
-          "source": "The Tribune (Inde) - https://www.tribuneindia.com/news/world/bangladesh-govt-dismisses-sheikh-hasinas-return-plan-as-political-drama-warns-against-illegal-entry ; The Statesman - https://www.thestatesman.com/world/hasinas-return-announcement-sparks-arrests-more-confrontations-1503677362.html"
-        }
-      ]
-    },
-    {
-      "code": "BFA",
-      "items": [
-        {
-          "headline": "Sommet du Sahel à Ouagadougou : le Niger prend la présidence de la Confédération pour un an",
-          "body": "Les chefs d'État du Burkina Faso, du Mali et du Niger ont tenu le 23 décembre à Ouagadougou leur troisième sommet de la Confédération des États du Sahel (AES), l'alliance créée par ces trois pays dirigés par des militaires. La présidence tournante passe pour un an du Burkinabè Ibrahim Traoré au Nigérien Abdourahamane Tiani. Le sommet a adopté une feuille de route pour la troisième année, trois protocoles (coopération aux frontières, sécurité intérieure, banque commune) et un cadre de négociation avec la CEDEAO, l'organisation ouest-africaine que les trois pays ont quittée.",
-          "why": "Une confédération est une alliance d'États qui gardent chacun leur souveraineté mais décident ensemble sur certains sujets. La présidence tournante évite qu'un seul pays domine, et le dialogue avec la CEDEAO montre qu'on peut quitter une organisation tout en négociant avec elle.",
-          "source": "ActuNiger - https://www.actuniger.com/politique/sommet-de-laes-a-ouagadougou-le-niger-prend-les-commandes-de-la-confederation.html ; La Nouvelle Tribune - https://lanouvelletribune.info/2026/12/sommet-de-laes-cedeao-banque-commune-securite-les-decisions-prises-a-ouagadougou/"
-        }
-      ]
-    },
-    {
-      "code": "SSD",
-      "items": [
-        {
-          "headline": "Soudan du Sud : la Cour suprême accepte d'examiner le recours contre le report des élections",
-          "body": "Au Soudan du Sud, la Cour suprême a rejeté les objections du gouvernement et de la commission électorale, qui voulaient faire écarter un recours contre le report des élections générales. La commission a déplacé le scrutin du 22 décembre 2026 au 11 février 2027 ; une alliance de partis estime qu'elle a dépassé ses pouvoirs et demande le rétablissement de la date initiale. La Cour n'a pas encore dit si le report est conforme à la Constitution : les deux camps doivent remettre leurs arguments écrits le 30 décembre, avant l'annonce d'une date de décision.",
-          "why": "Quand un pouvoir ou une commission change les règles d'une élection, des partis peuvent saisir la justice. La Cour commence par décider si elle peut examiner l'affaire (la recevabilité), avant de trancher le fond : ce sont deux étapes distinctes.",
-          "source": "Radio Tamazuj - https://www.radiotamazuj.org/en/news/article/supreme-court-allows-challenge-to-february-election-date-to-proceed ; Eye Radio - https://eyeradio.org/supreme-court-rejects-election-postponement-case-objections/"
-        }
-      ]
-    },
-    {
-      "code": "GUY",
-      "items": [
-        {
-          "headline": "ONU : la Guyanienne Catherine Pollard désignée secrétaire générale par intérim, une première depuis 65 ans",
-          "body": "Selon CNN, l'ONU a désigné mercredi 23 décembre au soir la diplomate guyanienne Catherine Pollard pour diriger l'organisation par intérim, faute d'accord au Conseil de sécurité sur un successeur à António Guterres, dont le mandat s'achève le 31 décembre. Le Conseil l'avait recommandée pour deux mois après onze séries de consultations sans résultat. C'est la première fois en 65 ans que l'ONU nomme un dirigeant provisoire, et Catherine Pollard est la première femme à ce poste. Elle ne sera pas candidate au poste définitif.",
-          "why": "Le secrétaire général de l'ONU est nommé par l'Assemblée générale sur recommandation du Conseil de sécurité, où cinq pays ont un droit de veto. Quand ces grandes puissances ne s'entendent pas, l'organisation doit trouver une solution provisoire pour continuer à fonctionner.",
-          "source": "KESQ (CNN) - https://kesq.com/news/national-world/cnn-world/2026/12/24/un-names-caretaker-secretary-general-after-failing-to-agree-on-permanent-leader-for-first-time/ ; APA News - https://apanews.net/un-catherine-pollard-proposed-as-interim-un-secretary-general/"
+          "headline": "Nouvelle-Zélande : pas d'accord de coalition avant Noël, le gouvernement sortant reste en place",
+          "body": "Le Premier ministre Christopher Luxon a confirmé jeudi 24 décembre qu'aucun accord de gouvernement ne serait signé avant Noël, contrairement à l'objectif qu'il s'était fixé. Quarante-sept jours après les élections, son parti, le Parti national, négocie toujours avec trois autres formations : ACT, New Zealand First et Opportunity. Il parle de « réels progrès » mais de points importants encore à régler ; les discussions reprendront la semaine prochaine. En attendant, son équipe gère les affaires courantes. Sans accord, de nouvelles élections seraient nécessaires.",
+          "why": "Avec un mode de scrutin proportionnel, un parti obtient rarement la majorité seul : il doit former une coalition, c'est-à-dire une alliance de plusieurs partis. Pendant les négociations, le gouvernement sortant expédie seulement les affaires courantes.",
+          "source": "RNZ - https://www.rnz.co.nz/news/politics/3337920/real-progress-but-no-coalition-deal-before-christmas ; France 24 - https://www.france24.com/en/live-news/20261224-new-zealand-prime-minister-says-no-deal-reached-on-new-government"
         }
       ]
     }
