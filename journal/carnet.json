@@ -1,6 +1,43 @@
 {
   "jours": [
     {
+      "date": "2026-12-27",
+      "points": [
+        {
+          "category": "marchés",
+          "text": "Les Bourses rouvrent lundi 28 : le CAC 40 repart de 8 382,20 points, en hausse de 2,86 % depuis janvier ; la Fed publie son compte rendu mercredi 30."
+        },
+        {
+          "category": "économie",
+          "text": "Le BHV ferme définitivement ses deux magasins dimanche 27 décembre au soir, après 170 ans d'existence."
+        },
+        {
+          "category": "économie",
+          "text": "Renault demande aux propriétaires de 1 152 Alpine A390 de ne plus rouler, à cause d'un risque d'incendie."
+        },
+        {
+          "category": "économie",
+          "text": "La revente des cadeaux de Noël démarre fort : près de 550 000 nouvelles annonces sur eBay dès samedi 26 au matin."
+        },
+        {
+          "category": "france",
+          "text": "120 personnalités appellent à la victoire de Dominique de Villepin ; Teddy Riner tient son premier meeting en Guadeloupe."
+        },
+        {
+          "category": "géopolitique",
+          "text": "Un drone russe s'écrase samedi 26 dans le sud-est de la Pologne ; à Kiev, au moins 3 000 immeubles sont sans chauffage."
+        },
+        {
+          "category": "géopolitique",
+          "text": "Une frappe israélienne tue le chef militaire du Hezbollah, Bilal Abou Issa, au sud de Beyrouth."
+        },
+        {
+          "category": "monde",
+          "text": "Les 6,4 millions d'électeurs serbes élisent leur président ; Radomir Saicic, soutenu par les étudiants, est favori."
+        }
+      ]
+    },
+    {
       "date": "2026-12-26",
       "points": [
         {

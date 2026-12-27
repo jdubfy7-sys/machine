@@ -1,127 +1,131 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "today": {
-    "title": "26 déc. : la Russie frappe Kiev dès la fin de la trêve, Washington et Pékin prolongent leur trêve commerciale, le BHV ferme",
-    "summary": "Jeudi 24 décembre, le CAC 40 a fini une semaine sans aucune baisse, à 8 382 points, et Wall Street a encore monté. Les marchés ont apprécié la prolongation de six mois de la trêve commerciale entre les États-Unis et la Chine. Mais Donald Trump a aussi annoncé qu'il signerait la loi sur les puces d'IA, et Pékin promet de riposter. En Ukraine, la Russie a frappé Kiev une heure après la fin de la trêve de Noël. En France, l'élection présidentielle est avancée aux 11 et 25 avril, et le BHV ferme définitivement dimanche soir. Les Bourses rouvrent lundi 28.",
+    "title": "27 déc. : le BHV ferme ce soir, un drone russe s'écrase en Pologne, Israël tue le chef militaire du Hezbollah, la Serbie vote",
+    "summary": "Les Bourses sont fermées ce week-end : elles rouvrent lundi 28 pour la dernière semaine de l'année, avec la Fed au programme mercredi. En France, le BHV ferme définitivement ce dimanche à 19 heures, Renault demande à 1 152 propriétaires d'Alpine A390 de ne plus rouler, et la revente des cadeaux de Noël montre un pouvoir d'achat sous pression. Côté campagne présidentielle, 120 personnalités soutiennent Dominique de Villepin et Teddy Riner a tenu son premier meeting. À l'étranger, un drone russe s'est écrasé en Pologne, Israël a tué le chef militaire du Hezbollah près de Beyrouth, et la Serbie élit son président.",
     "items": [
       {
         "category": "marchés",
-        "headline": "Le CAC 40 finit à 8 382 points avant Noël, Wall Street gagne 1,8 % sur la semaine",
-        "body": "Jeudi 24 décembre, pour une séance arrêtée à 14h05, le CAC 40 a gagné 0,32 % et terminé à 8 382,20 points : quatre hausses en quatre séances cette semaine. Renault a pris 2,1 % et Stellantis 1,45 %. À New York, le S&P 500 a gagné 0,7 %, à 7 430,93 points, et le Dow Jones 0,9 %, à 50 539,15 points. Sur la semaine, le S&P 500 progresse de 1,8 %. Le baril de Brent reculait légèrement, à 88,25 dollars. Les Bourses étaient fermées vendredi 25 ; Paris rouvre lundi 28.",
-        "why": "Les marchés ont salué la prolongation de la trêve commerciale entre les États-Unis et la Chine. Attention : très peu d'investisseurs étaient actifs, donc ces hausses reposent sur de petits volumes d'échanges.",
-        "source": "BFM Bourse - https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-avant-la-pause-de-noel-le-cac-40-termine-en-hausse-porte-par-l-extension-de-la-treve-commerciale-entre-pekin-et-washington-1176274.html ; La Nación (AP) - https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12242026-nid24122026/"
+        "headline": "Dernière semaine de Bourse de 2026 : la Fed au programme mercredi, le bitcoin sous les 50 000 dollars",
+        "body": "Les Bourses sont fermées ce week-end et rouvrent lundi 28 décembre. Le CAC 40 repart de 8 382,20 points : il a gagné 2,79 % la semaine dernière, mais seulement 2,86 % depuis janvier, contre 8,6 % pour le S&P 500 américain. Mercredi 30, la Fed, la banque centrale américaine, publiera le compte rendu de sa réunion de décembre, où elle a relevé ses taux à 4,00-4,25 %. Le taux des emprunts d'État américains à 10 ans est monté autour de 5,03 % la semaine dernière. Le bitcoin, lui, valait environ 49 000 dollars samedi matin, soit 19 % de moins qu'un mois plus tôt.",
+        "why": "Le compte rendu de la Fed dira si de nouvelles hausses de taux sont probables en 2027. Et retiens le bilan de l'année : la Bourse de Paris fait beaucoup moins bien que les autres, à cause du luxe et de l'automobile.",
+        "source": "Boursorama (AFP) - https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-hausse-avant-de-prendre-conge-pour-noel-6ca0f8b90848085204289f673e94b0ec ; JKN (Yonhap) - https://news.jkn.co.kr/editions/english/post/1200454 ; The Cryptonomist - https://en.cryptonomist.ch/2026/12/26/bitcoin-price-s-monthly-drop-leaves-recovery-december-26-2026/"
       },
       {
         "category": "économie",
-        "headline": "Commerce : les États-Unis et la Chine prolongent leur trêve de six mois, jusqu'au 10 juillet 2027",
-        "body": "Mercredi 23 décembre, le secrétaire américain au Trésor, Scott Bessent, et le représentant au Commerce, Jamieson Greer, ont annoncé que la trêve commerciale avec la Chine, qui devait finir le 10 janvier, durerait jusqu'au 10 juillet 2027. Pékin l'a confirmé jeudi. Washington s'engage à ne pas relever ses droits de douane ; la Chine ne doit pas limiter ses ventes de minerais stratégiques et doit acheter plus de produits agricoles américains. Selon Al Jazeera, cette trêve avait ramené les droits de douane américains de 145 % à 30 %, et les droits chinois de 125 % à 10 %.",
-        "why": "Les deux premières économies du monde évitent une nouvelle guerre commerciale, ce qui rassure les entreprises et les Bourses. Mais ce n'est qu'une pause : rien n'est réglé sur le fond, surtout sur les puces.",
-        "source": "DH (AFP) - https://www.dhnet.be/dernieres-depeches/2026/12/23/malgre-les-tensions-pekin-et-washington-prolongent-leur-treve-commerciale-2RVFCNMLOJDV7G575YVNOQDIYU/ ; Euronews - https://fr.euronews.com/2026/12/24/les-etats-unis-et-la-chine-prolongent-la-treve-commerciale-jusquen-juillet-2027 ; Al Jazeera - https://aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+        "headline": "Le BHV ferme définitivement ce dimanche soir, après 170 ans d'existence",
+        "body": "Le Bazar de l'Hôtel de Ville, grand magasin parisien ouvert en 1856 rue de Rivoli, accueille ses derniers clients dimanche 27 décembre. Le magasin de Parly 2, dans les Yvelines, ferme aussi. Aucune offre de reprise ne remplissait les conditions nécessaires, et l'entreprise s'apprête à être placée en liquidation judiciaire. Les derniers articles sont vendus à moins 70 % dans des rayons presque vides. Selon franceinfo, les derniers salariés seront au chômage dès lundi.",
+        "why": "C'est la fin d'un des grands magasins les plus connus de France. Un cas concret pour comprendre les difficultés du commerce en magasin et ce que veut dire une liquidation judiciaire pour des salariés.",
+        "source": "franceinfo - https://www.franceinfo.fr/economie/commerce/reportage-c-est-la-chute-totale-on-est-tous-tristes-apres-170-ans-d-existence-le-bhv-vit-ses-dernieres-heures_8345768.html"
       },
       {
-        "category": "tech",
-        "headline": "Puces d'IA : Trump annonce qu'il signera la loi, la Chine promet de riposter",
-        "body": "Jeudi 24 décembre, Donald Trump a dit à la chaîne NBC News qu'il ne mettrait pas son veto à la loi qui durcit les exportations de puces d'IA. Il juge que le texte peut « causer beaucoup de problèmes » et qu'il n'est pas nécessaire, mais il le signera dès qu'il le recevra. Deux jours plus tôt, il hésitait encore. Le porte-parole de la diplomatie chinoise, Guo Jiakun, a répondu que la Chine prendrait des « contre-mesures fermes » si la loi s'applique. La loi vise aussi les machines qui servent à fabriquer les puces, y compris celles produites par des pays alliés.",
-        "why": "Trump prolonge la trêve commerciale avec Pékin et accepte en même temps une loi qui fâche Pékin : les deux dossiers avancent en sens contraire. Les fabricants de puces, comme Nvidia, sont en première ligne.",
-        "source": "Free Malaysia Today (AFP) - https://www.freemalaysiatoday.com/category/highlight/2026/12/25/trump-says-will-not-veto-us-chip-export-control-bill ; DH (AFP) - https://www.dhnet.be/dernieres-depeches/2026/12/23/malgre-les-tensions-pekin-et-washington-prolongent-leur-treve-commerciale-2RVFCNMLOJDV7G575YVNOQDIYU/ ; Euronews - https://fr.euronews.com/2026/12/24/les-etats-unis-et-la-chine-prolongent-la-treve-commerciale-jusquen-juillet-2027"
+        "category": "économie",
+        "headline": "Renault demande aux propriétaires de 1 152 Alpine A390 de ne plus rouler, à cause d'un risque d'incendie",
+        "body": "Renault a confirmé samedi 26 décembre avoir demandé aux propriétaires de 1 152 Alpine A390, un modèle électrique à quatre roues motrices, de ne plus conduire leur voiture. Une pièce du moteur arrière, l'onduleur, qui convertit le courant électrique, peut surchauffer : le groupe dit ne pas pouvoir exclure un début d'incendie. Les clients ont été prévenus jeudi et vendredi, notamment par une alerte dans l'application Alpine. La marque doit les contacter pour faire remorquer et contrôler les voitures. Alpine a vendu 15 000 voitures sur les onze premiers mois de 2026.",
+        "why": "Un rappel coûte cher et abîme l'image d'une marque, surtout quand elle se veut haut de gamme et qu'elle mise sur l'électrique. C'est un bon exemple de gestion de crise pour une entreprise.",
+        "source": "Sud Radio (AFP) - https://www.sudradio.fr/societe/renault-immobilise-plus-de-1-100-voitures-alpine-pour-risque-dincendie ; franceinfo - https://www.franceinfo.fr/economie/automobile/alpine-lance-un-rappel-des-modeles-a390-a-cause-d-un-risque-incendie_8344988.html"
       },
       {
-        "category": "géopolitique",
-        "headline": "Ukraine : la Russie frappe Kiev une heure après la fin de la trêve de Noël",
-        "body": "La trêve de 48 heures s'est terminée dans la nuit du vendredi 25 au samedi 26 décembre. Environ une heure plus tard, des missiles balistiques russes ont visé Kiev ; d'autres régions ont été touchées, dont Zaporijjia et Odessa. Il y a au moins deux morts, et 14 blessés à Kiev selon son maire. Une grande partie de la capitale est privée d'eau. La Russie dit avoir visé une centrale électrique. Moscou a refusé de prolonger la trêve, comme le demandaient Kiev et plusieurs pays européens. Chaque camp accuse l'autre de milliers de violations. Deux autres trêves restent prévues, du 31 décembre au 2 janvier et du 6 au 8 janvier.",
-        "why": "La pause n'a pas mené à un cessez-le-feu durable : les combats ont repris aussitôt. Les deux prochaines trêves diront si ce système de pauses courtes peut vraiment servir à négocier.",
-        "source": "franceinfo - https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html ; France 24 (AFP) - https://www.france24.com/en/live-news/20261225-ukraine-and-russia-say-christmas-truce-holds-despite-violations"
+        "category": "économie",
+        "headline": "Cadeaux de Noël : la revente en ligne démarre fort, signe d'un pouvoir d'achat sous pression",
+        "body": "Samedi 26 décembre au matin, le site eBay comptait déjà près de 550 000 nouvelles annonces depuis Noël, et il en attend plus de 3 millions d'ici au 1er janvier. Selon une étude Kantar faite pour eBay, 37 % des Français qui pensent revendre un cadeau veulent utiliser cet argent pour payer leurs factures, contre 27 % en 2025. Ils espèrent en tirer 45,30 euros en moyenne. L'Insee prévoit une inflation autour de 3 % jusqu'en février 2027, après un pic à 3,4 % en octobre.",
+        "why": "Revendre un cadeau n'est plus seulement une façon de se faire plaisir : cela sert de plus en plus à boucler le budget. C'est un indice très concret de l'effet de l'inflation sur les ménages.",
+        "source": "Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/cadeaux-de-noel-la-revente-demarre-sur-fond-de-pouvoir-d-achat-en-berne-aa0980c3d3e11fd91a2251162247892f"
       },
       {
         "category": "france",
-        "headline": "Présidentielle 2027 : l'élection est avancée d'une semaine, aux 11 et 25 avril",
-        "body": "L'Élysée a annoncé le 23 décembre, par communiqué, que l'élection présidentielle aurait lieu les 11 et 25 avril 2027. Le second tour était d'abord prévu le 2 mai. Selon franceinfo, une grande majorité de candidats le demandait. D'autres dates bougent donc aussi : les candidats auront jusqu'au 5 mars, au lieu du 12, pour réunir leurs 500 parrainages d'élus, et les électeurs doivent s'inscrire sur les listes électorales avant le 5 mars, sauf exceptions.",
-        "why": "C'est le calendrier qui va rythmer toute la vie politique des prochains mois. Si tu veux voter, retiens surtout la date limite d'inscription sur les listes : le 5 mars.",
-        "source": "franceinfo - https://www.franceinfo.fr/elections/procurations-parrainages-plafond-des-depenses-de-campagne-que-changent-les-nouvelles-dates-de-l-election-presidentielle_8341868.html"
-      },
-      {
-        "category": "économie",
-        "headline": "Le BHV ferme définitivement dimanche 27 décembre au soir",
-        "body": "La direction du BHV a annoncé jeudi 24 décembre que ses deux magasins, celui du Marais à Paris et celui de Parly 2 dans les Yvelines, fermeraient pour de bon dimanche 27 décembre à 19 heures. Aucune offre de reprise ne permettait de sauver l'entreprise, qui manque d'argent et qui est en conflit avec le propriétaire de ses murs. Placée en redressement judiciaire début novembre, elle devrait être liquidée : le tribunal doit rendre sa décision le 11 janvier 2027.",
-        "why": "Un grand magasin parisien très connu disparaît : c'est un exemple concret des difficultés du commerce physique et du chemin qui mène du redressement à la liquidation judiciaire.",
-        "source": "Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/le-bhv-fermera-definitivement-ses-portes-le-27-decembre-au-soir-annonce-la-direction-0e864a9472865a4288a699800d353a7e"
-      },
-      {
-        "category": "économie",
-        "headline": "Fromages : une loi américaine autorise les producteurs américains à utiliser des noms protégés en Europe",
-        "body": "Donald Trump a promulgué mercredi 23 décembre la « Farm Bill », la grande loi agricole américaine. Elle veut défendre le droit des producteurs américains d'utiliser au moins 53 noms d'aliments, comme camembert, brie, parmesan ou feta, dont certains sont des appellations protégées dans l'Union européenne, et de les vendre sous ces noms à l'étranger. Yohann Barbe, président de la Fédération nationale des producteurs de lait, accuse les États-Unis de vouloir « voler » ce patrimoine et demande à l'Europe de surtaxer tout de suite les produits américains. Le ministère de l'Agriculture dit étudier le texte.",
-        "why": "Un nom protégé a une vraie valeur commerciale : il garantit une origine et permet de vendre plus cher. C'est un nouveau sujet de tension commerciale entre l'Europe et les États-Unis.",
-        "source": "Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/aop-les-etats-unis-accuses-de-voler-la-france-aux-mille-fromages-appel-a-surtaxer-les-produits-americains-4bf4f76c2596ab2a3e3f204c8d7c862f"
+        "headline": "Présidentielle 2027 : 120 personnalités soutiennent Villepin, Teddy Riner tient son premier meeting",
+        "body": "Dans La Tribune Dimanche du 27 décembre, 120 personnalités, dont 63 élus et responsables politiques et 57 personnes de la société civile, appellent à la victoire de Dominique de Villepin, ancien Premier ministre et candidat du mouvement La France humaniste. Samedi 26, le judoka Teddy Riner, candidat depuis début novembre, a tenu son premier meeting en Guadeloupe, devant plus de 400 personnes. Il reste sous les 2 % d'intentions de vote dans les sondages, après plusieurs propos très critiqués.",
+        "why": "À moins de quatre mois du premier tour, le 11 avril, chaque candidat cherche des soutiens et de la visibilité. Une tribune montre des appuis, mais ne dit rien du nombre d'électeurs.",
+        "source": "Entrevue - https://entrevue.fr/presidentielle-2027/presidentielle-2027-120-personnalites-appellent-a-la-victoire-de-dominique/ ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/teddy-riner-en-guadeloupe-defend-sa-candidature-lors-de-son-premier-meeting-5ca5d344cfa4ebc8ba731bd5efbc9bf0"
       },
       {
         "category": "géopolitique",
-        "headline": "Finlande : l'engin abattu le 23 décembre était un missile de croisière russe",
-        "body": "Mercredi 23 décembre, un engin volant a été abattu au-dessus du centre de la Finlande après 35 minutes de poursuite. Les autorités ont confirmé qu'il s'agissait d'un missile de croisière russe Kh-101, tiré depuis un avion. Le président finlandais, Alexander Stubb, dit n'avoir aucune raison de croire à un tir volontaire. Le chef de l'Otan, Mark Rutte, a exprimé sa « totale solidarité » avec la Finlande. Le Kremlin a répondu vendredi que l'engin « aurait pu venir de n'importe où ».",
-        "why": "La Finlande est membre de l'Otan et partage une très longue frontière avec la Russie. Un missile russe abattu sur son sol montre que la guerre en Ukraine peut déborder, même par accident.",
-        "source": "franceinfo - https://www.franceinfo.fr/monde/russie/finlande-un-missile-de-croisiere-russe-kh-101-a-ete-abattu-en-plein-c-ur-du-pays_8345000.html"
+        "headline": "Un drone russe s'écrase en Pologne, Zelensky appelle à la « désescalade »",
+        "body": "Samedi 26 décembre à 19h24, un drone russe est entré dans l'espace aérien de la Pologne, pays membre de l'Otan. Il a volé environ deux minutes et demie, sur une vingtaine de kilomètres, avant de s'écraser dans un champ du sud-est du pays, sans faire de victime. Selon le ministre polonais de la Défense, sa trajectoire a sans doute été perturbée par l'armée ukrainienne. En Ukraine, Volodymyr Zelensky a appelé à la « désescalade » : après les frappes russes qui ont suivi la trêve de Noël, au moins 3 000 immeubles de Kiev sont privés de chauffage. Il craint une attaque de grande ampleur avant le Nouvel An.",
+        "why": "Après le missile russe abattu en Finlande le 23 décembre, c'est le deuxième pays de l'Otan touché en quelques jours. Rien n'indique une attaque volontaire, mais chaque incident fait monter la tension.",
+        "source": "Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/un-drone-russe-s-est-abattu-sur-le-territoire-polonais-selon-varsovie-e5454b7b9988f33257160d7817e3b4cd ; La Presse (AFP) - https://www.lapresse.ca/international/europe/2026-12-26/un-drone-tres-probablement-russe-s-ecrase-en-pologne.php ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/ukraine-zelensky-appelle-a-la-desescalade-des-milliers-d-immeubles-sans-chauffage-a-kiev-def026337e8856531e7b6af90e34c384"
+      },
+      {
+        "category": "géopolitique",
+        "headline": "Liban : Israël tue le chef militaire du Hezbollah près de Beyrouth",
+        "body": "Samedi 26 décembre, une frappe israélienne au sud de Beyrouth a tué Bilal Abou Issa, le chef militaire du Hezbollah ; le mouvement l'a confirmé dimanche. Les autorités libanaises parlent de trois morts. Israël n'avait pas bombardé les environs de la capitale depuis juin, et c'est la première frappe de ce type depuis l'arrivée du Premier ministre Gadi Eisenkot, le 10 décembre. D'autres frappes ont visé l'est du Liban dimanche. Le président libanais, Joseph Aoun, dénonce une « dangereuse escalade ». Il critique aussi le Hezbollah, dont les partisans ont bloqué les accès à l'aéroport de Beyrouth pendant plus de 18 heures.",
+        "why": "Le cessez-le-feu conclu en juin entre Israël et le Hezbollah, avec l'aide des États-Unis, paraît de plus en plus fragile. Une nouvelle guerre au Liban pèserait sur toute la région, et sur le prix du pétrole.",
+        "source": "Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/le-liban-denonce-une-escalade-apres-une-serie-de-frappes-israeliennes-f4f95572de5de579b98edd6f2f6c6781 ; Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/liban-le-chef-militaire-du-hezbollah-tue-par-israel-fed56cb1347ea8f26550f19d399ea8a2"
+      },
+      {
+        "category": "monde",
+        "headline": "Serbie : une élection présidentielle que le candidat des étudiants devrait gagner",
+        "body": "Les 6,4 millions d'électeurs serbes votent dimanche 27 décembre pour élire leur président ; les résultats sont attendus dans la soirée. Le favori est Radomir Saicic, un professeur de chimie de 65 ans soutenu par le mouvement étudiant, déjà majoritaire au Parlement depuis l'automne. L'élection suit la démission d'Aleksandar Vucic, dont le parti, battu après 14 ans au pouvoir, ne présente aucun candidat. La campagne a été suspendue après les explosions du 12 décembre dans une usine d'armement près de Belgrade, qui ont fait vingt morts.",
+        "why": "Après près de deux ans de manifestations contre la corruption, un mouvement né dans les universités est en passe de prendre tous les pouvoirs. La Serbie est candidate à l'entrée dans l'Union européenne.",
+        "source": "Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/en-serbie-les-etudiants-favoris-de-la-presidentielle-apres-le-choc-des-explosions-25686d21f7280ea087a14815cde77f62"
       }
     ],
     "names": [
       {
-        "name": "Donald Trump",
-        "role": "Président des États-Unis",
-        "why": "Il a annoncé jeudi 24 décembre qu'il signerait la loi sur les puces d'IA, alors que son gouvernement venait de prolonger la trêve commerciale avec la Chine. Il a aussi promulgué la loi agricole qui inquiète les producteurs européens."
+        "name": "Volodymyr Zelensky",
+        "role": "Président de l'Ukraine",
+        "why": "Il a appelé samedi 26 décembre à la « désescalade » après les frappes russes qui ont suivi la trêve de Noël, et dit craindre une attaque de grande ampleur avant le Nouvel An."
       },
       {
-        "name": "Scott Bessent",
-        "role": "Secrétaire au Trésor des États-Unis (l'équivalent du ministre des Finances)",
-        "why": "Il a annoncé le 23 décembre, avec le représentant au Commerce Jamieson Greer, la prolongation de la trêve commerciale avec la Chine jusqu'au 10 juillet 2027."
+        "name": "Wladyslaw Kosiniak-Kamysz",
+        "role": "Ministre de la Défense de la Pologne",
+        "why": "Il a annoncé qu'un drone russe s'était écrasé samedi 26 décembre dans le sud-est de son pays, sans doute dévié par l'armée ukrainienne."
       },
       {
-        "name": "Guo Jiakun",
-        "role": "Porte-parole du ministère chinois des Affaires étrangères",
-        "why": "Il a prévenu que la Chine prendrait des « contre-mesures fermes » si la loi américaine sur les puces d'IA était appliquée."
+        "name": "Joseph Aoun",
+        "role": "Président du Liban",
+        "why": "Il dénonce une « dangereuse escalade » après la frappe israélienne qui a tué le chef militaire du Hezbollah, et critique aussi le blocage de l'aéroport de Beyrouth par le Hezbollah."
       },
       {
-        "name": "Vitali Klitschko",
-        "role": "Maire de Kiev",
-        "why": "Il a annoncé l'attaque de missiles balistiques sur la capitale ukrainienne juste après la fin de la trêve, et le bilan de 14 blessés."
+        "name": "Dominique de Villepin",
+        "role": "Ancien Premier ministre, candidat à l'élection présidentielle de 2027 pour le mouvement La France humaniste",
+        "why": "120 personnalités ont signé dimanche 27 décembre un texte qui appelle à sa victoire."
       },
       {
-        "name": "Alexander Stubb",
-        "role": "Président de la Finlande",
-        "why": "Il estime que le missile russe abattu au-dessus de son pays le 23 décembre n'a sans doute pas été tiré volontairement vers la Finlande."
+        "name": "Teddy Riner",
+        "role": "Champion olympique de judo, candidat à l'élection présidentielle de 2027",
+        "why": "Il a tenu samedi 26 décembre son premier meeting en Guadeloupe, d'où sa famille est originaire, pour relancer une campagne en difficulté."
       },
       {
-        "name": "Emmanuel Macron",
-        "role": "Président de la République française",
-        "why": "L'Élysée a annoncé le 23 décembre que la présidentielle aurait lieu les 11 et 25 avril 2027. Il ne peut pas se représenter après deux mandats."
+        "name": "Radomir Saicic",
+        "role": "Professeur de chimie, candidat à la présidence de la Serbie soutenu par le mouvement étudiant",
+        "why": "Il est le grand favori de l'élection présidentielle serbe du dimanche 27 décembre."
       }
     ],
     "terms": [
       {
-        "term": "Droits de douane",
-        "definition": "Taxe payée quand un produit étranger entre dans un pays. Elle rend ce produit plus cher et protège les producteurs locaux, mais elle peut pousser l'autre pays à répondre de la même façon : c'est ce qu'on appelle une guerre commerciale."
+        "term": "Compte rendu de la Fed (« minutes »)",
+        "definition": "Résumé détaillé des discussions d'une réunion de la Fed, la banque centrale américaine, publié environ trois semaines après. Les investisseurs y cherchent des indices sur ses prochaines décisions : monter, baisser ou laisser les taux d'intérêt."
       },
       {
-        "term": "Liquidation judiciaire",
-        "definition": "Décision d'un tribunal qui met fin à une entreprise incapable de payer ses dettes et de se redresser : l'activité s'arrête et ses biens sont vendus pour rembourser ce qui peut l'être. Elle suit souvent un redressement judiciaire, période où l'on cherche encore à sauver l'entreprise ou à trouver un repreneur."
+        "term": "Taux à 10 ans",
+        "definition": "Taux d'intérêt qu'un État paie quand il emprunte de l'argent pour dix ans. Quand il monte, emprunter coûte plus cher à l'État, mais aussi, par ricochet, aux entreprises et aux ménages. C'est un repère très suivi sur les marchés."
       },
       {
-        "term": "Appellation d'origine protégée (AOP)",
-        "definition": "Label européen qui réserve un nom, comme camembert de Normandie ou feta, aux produits fabriqués dans une région précise et selon des règles précises. Personne d'autre n'a le droit d'utiliser ce nom dans l'Union européenne."
+        "term": "Rappel de véhicules",
+        "definition": "Opération par laquelle un constructeur fait revenir des voitures déjà vendues pour corriger un défaut, à ses frais. Dans les cas les plus graves, il demande aux clients de ne plus rouler en attendant la réparation."
       },
       {
-        "term": "Parrainages",
-        "definition": "Signatures d'élus, par exemple des maires ou des députés, que tout candidat à l'élection présidentielle doit réunir pour avoir le droit de se présenter. Il en faut 500."
+        "term": "Pouvoir d'achat",
+        "definition": "Ce qu'un ménage peut réellement acheter avec ses revenus. Si les prix montent plus vite que les revenus, le pouvoir d'achat baisse, même si le salaire n'a pas changé."
+      },
+      {
+        "term": "Otan",
+        "definition": "Alliance militaire qui réunit les États-Unis, le Canada et la plupart des pays d'Europe. Sa règle de base : si un membre est attaqué, les autres doivent lui venir en aide."
       }
     ]
   },
   "week": {
-    "title": "Semaine du 20 au 26 déc. : trêve commerciale prolongée, loi sur les puces, fin de la trêve de Noël en Ukraine, présidentielle avancée",
-    "summary": "Ces sept derniers jours, le CAC 40 n'a fait que monter, jusqu'à 8 382 points avant Noël. Les États-Unis et la Chine ont prolongé leur trêve commerciale jusqu'en juillet 2027, mais Donald Trump va signer la loi qui durcit les exportations de puces d'IA, et Pékin promet de riposter. L'inflation américaine reste forte. En France, les budgets 2027 sont contestés devant le Conseil constitutionnel, la présidentielle est avancée aux 11 et 25 avril et le BHV ferme. En Ukraine, la trêve de Noël a tenu 48 heures, puis la Russie a de nouveau frappé Kiev.",
+    "title": "Semaine du 21 au 27 déc. : trêve commerciale prolongée, loi sur les puces, fin de la trêve de Noël en Ukraine, le BHV ferme",
+    "summary": "Ces sept derniers jours, le CAC 40 n'a fait que monter, jusqu'à 8 382 points avant Noël. Les États-Unis et la Chine ont prolongé leur trêve commerciale jusqu'en juillet 2027, mais Donald Trump va signer la loi qui durcit les exportations de puces d'IA. En France, les budgets 2027 sont contestés devant le Conseil constitutionnel, la présidentielle est avancée aux 11 et 25 avril et le BHV ferme pour de bon. En Ukraine, la trêve de Noël a tenu 48 heures, puis la Russie a de nouveau frappé Kiev ; un drone russe est tombé en Pologne. Au Liban, Israël a tué le chef militaire du Hezbollah.",
     "items": [
       {
         "category": "marchés",
-        "headline": "Bourses : quatre hausses en quatre séances pour le CAC 40, qui finit à 8 382 points avant Noël",
-        "body": "Le CAC 40 est passé de 8 267,09 points mardi 22 décembre à 8 355,68 points mercredi 23 (+1,07 %), puis 8 382,20 points jeudi 24 (+0,32 %), aidé par la baisse du pétrole et la prolongation de la trêve commerciale entre Washington et Pékin. À Wall Street, le S&P 500 a cédé 0,4 % mardi, quand Nvidia a perdu environ 4,6 % après le vote de la loi sur les puces, avant de remonter à 7 430,93 points jeudi : il gagne 1,8 % sur la semaine. Le Dow Jones finit à 50 539,15 points. Les Bourses étaient fermées le 25 ; Paris rouvre lundi 28.",
+        "headline": "Bourses : quatre hausses en quatre séances pour le CAC 40, qui finit à 8 382 points avant la dernière semaine de l'année",
+        "body": "Le CAC 40 est passé de 8 267,09 points mardi 22 décembre à 8 355,68 points mercredi 23 (+1,07 %), puis 8 382,20 points jeudi 24 (+0,32 %), aidé par la baisse du pétrole et la prolongation de la trêve commerciale entre Washington et Pékin. À Wall Street, le S&P 500 a cédé 0,4 % mardi, quand Nvidia a perdu environ 4,6 % après le vote de la loi sur les puces, avant de remonter à 7 430,93 points jeudi : il gagne 1,8 % sur la semaine. Le Dow Jones finit à 50 539,15 points. Les Bourses rouvrent lundi 28 ; la Fed publie mercredi 30 le compte rendu de sa réunion de décembre.",
         "why": "Les marchés restent suspendus aux valeurs de l'IA, au pétrole et aux relations entre les États-Unis et la Chine. En fin d'année, les échanges sont faibles et les mouvements peuvent être amplifiés.",
-        "source": "Boursorama (AFP) - https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-finit-en-hausse-4566d6b0242ad158d790da09d819cd6b ; Boursorama (Reuters) - https://www.boursorama.com/bourse/actualites/l-europe-finit-en-nette-hausse-semaine-raccourcie-pour-noel-902f46d30c5d975a2f28e7848173412b ; BFM Bourse - https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-avant-la-pause-de-noel-le-cac-40-termine-en-hausse-porte-par-l-extension-de-la-treve-commerciale-entre-pekin-et-washington-1176274.html ; La Nación (AP) - https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12242026-nid24122026/"
+        "source": "Boursorama (AFP) - https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-finit-en-hausse-4566d6b0242ad158d790da09d819cd6b ; Boursorama (Reuters) - https://www.boursorama.com/bourse/actualites/l-europe-finit-en-nette-hausse-semaine-raccourcie-pour-noel-902f46d30c5d975a2f28e7848173412b ; La Nación (AP) - https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12242026-nid24122026/ ; Boursorama (AFP) - https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-hausse-avant-de-prendre-conge-pour-noel-6ca0f8b90848085204289f673e94b0ec ; JKN (Yonhap) - https://news.jkn.co.kr/editions/english/post/1200454"
       },
       {
         "category": "marchés",
@@ -139,10 +143,10 @@
       },
       {
         "category": "france",
-        "headline": "Présidentielle 2027 : l'élection avancée d'une semaine, aux 11 et 25 avril",
-        "body": "L'Élysée a annoncé le 23 décembre que l'élection présidentielle aurait lieu les 11 et 25 avril 2027 ; le second tour était d'abord prévu le 2 mai. Selon franceinfo, une grande majorité de candidats le demandait. Les candidats ont jusqu'au 5 mars, au lieu du 12, pour réunir leurs 500 parrainages, et les électeurs doivent s'inscrire sur les listes avant le 5 mars, sauf exceptions. Par ailleurs, Emmanuel Macron a annoncé le 24 qu'un nouveau médicament contre le cancer du pancréas, le Rasonque, pourrait être disponible en France dès janvier.",
+        "headline": "Présidentielle 2027 : l'élection avancée aux 11 et 25 avril, la campagne continue pendant les fêtes",
+        "body": "L'Élysée a annoncé le 23 décembre que l'élection présidentielle aurait lieu les 11 et 25 avril 2027 ; le second tour était d'abord prévu le 2 mai. Les candidats ont jusqu'au 5 mars, au lieu du 12, pour réunir leurs 500 parrainages, et les électeurs doivent s'inscrire sur les listes avant le 5 mars, sauf exceptions. La campagne continue pendant les fêtes : samedi 26, Teddy Riner a tenu son premier meeting en Guadeloupe, et dimanche 27, 120 personnalités ont publié dans La Tribune Dimanche un texte de soutien à Dominique de Villepin.",
         "why": "Ce calendrier va rythmer toute la vie politique des prochains mois. Si tu veux voter, retiens la date limite d'inscription sur les listes : le 5 mars.",
-        "source": "franceinfo - https://www.franceinfo.fr/elections/procurations-parrainages-plafond-des-depenses-de-campagne-que-changent-les-nouvelles-dates-de-l-election-presidentielle_8341868.html ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/medicament-contre-le-cancer-du-pancreas-sous-pression-le-laboratoire-s-engage-a-accelerer-un-acces-espere-des-janvier-4745ecdf01eec5d6f1ce239d5ec7580a"
+        "source": "franceinfo - https://www.franceinfo.fr/elections/procurations-parrainages-plafond-des-depenses-de-campagne-que-changent-les-nouvelles-dates-de-l-election-presidentielle_8341868.html ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/teddy-riner-en-guadeloupe-defend-sa-candidature-lors-de-son-premier-meeting-5ca5d344cfa4ebc8ba731bd5efbc9bf0 ; Entrevue - https://entrevue.fr/presidentielle-2027/presidentielle-2027-120-personnalites-appellent-a-la-victoire-de-dominique/"
       },
       {
         "category": "économie",
@@ -153,38 +157,38 @@
       },
       {
         "category": "économie",
-        "headline": "Entreprises : le BHV ferme, UniCredit contrôle Commerzbank, Stellantis arrête Rennes en février, le luxe inquiète",
-        "body": "Le 21 décembre, la banque allemande Commerzbank a annoncé le départ de sa dirigeante, alors que l'italien UniCredit détient désormais un peu plus de la moitié des droits de vote. Le 22, les syndicats ont indiqué que Stellantis arrêtera son usine de Rennes pendant tout le mois de février, à cause de stocks trop élevés. Le 23, la banque Jefferies a prévu un fort ralentissement des ventes du luxe ; Kering a touché son plus bas niveau en Bourse depuis dix ans. Le 24, le BHV a annoncé la fermeture définitive de ses deux magasins dimanche 27 décembre, faute de repreneur.",
-        "why": "Quatre signes de l'économie européenne : les banques se regroupent, l'automobile est en crise, le luxe ralentit et le commerce en magasin souffre.",
-        "source": "RTÉ (Reuters) - https://www.rte.ie/news/business/2026/1222/1603775-commerzbank-ceo-and-3-board-members-agree-to-step-down/ ; France 3 Bretagne - https://france3-regions.franceinfo.fr/bretagne/ille-et-vilaine/rennes/on-savait-notre-industrie-en-crise-mais-a-ce-point-c-est-catastrophique-l-usine-stellantis-de-rennes-annonce-un-mois-d-arret-complet-de-sa-production-en-fevrier-3470006.html ; Moneyvox - https://www.moneyvox.fr/bourse/actualites/111883/belle-hausse-du-cac-40-le-luxe-inquiete-le-journal-de-la-bourse-du-mercredi-23-decembre-2026 ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/le-bhv-fermera-definitivement-ses-portes-le-27-decembre-au-soir-annonce-la-direction-0e864a9472865a4288a699800d353a7e"
+        "headline": "Entreprises : le BHV ferme, UniCredit contrôle Commerzbank, Stellantis arrête Rennes en février, Alpine rappelle des voitures",
+        "body": "Le 21 décembre, la banque allemande Commerzbank a annoncé le départ de sa dirigeante, alors que l'italien UniCredit détient désormais un peu plus de la moitié des droits de vote. Le 22, les syndicats ont indiqué que Stellantis arrêtera son usine de Rennes pendant tout le mois de février, à cause de stocks trop élevés. Le 26, Renault a confirmé avoir demandé aux propriétaires de 1 152 Alpine A390 de ne plus rouler, à cause d'un risque d'incendie. Dimanche 27 au soir, le BHV ferme définitivement ses deux magasins, faute de repreneur, après 170 ans d'existence.",
+        "why": "Quatre signes de l'économie européenne : les banques se regroupent, l'automobile est en crise, même les modèles électriques haut de gamme ont leurs ratés, et le commerce en magasin souffre.",
+        "source": "RTÉ (Reuters) - https://www.rte.ie/news/business/2026/1222/1603775-commerzbank-ceo-and-3-board-members-agree-to-step-down/ ; France 3 Bretagne - https://france3-regions.franceinfo.fr/bretagne/ille-et-vilaine/rennes/on-savait-notre-industrie-en-crise-mais-a-ce-point-c-est-catastrophique-l-usine-stellantis-de-rennes-annonce-un-mois-d-arret-complet-de-sa-production-en-fevrier-3470006.html ; Sud Radio (AFP) - https://www.sudradio.fr/societe/renault-immobilise-plus-de-1-100-voitures-alpine-pour-risque-dincendie ; franceinfo - https://www.franceinfo.fr/economie/commerce/reportage-c-est-la-chute-totale-on-est-tous-tristes-apres-170-ans-d-existence-le-bhv-vit-ses-dernieres-heures_8345768.html"
       },
       {
         "category": "économie",
-        "headline": "Épargne et budgets : les Français retirent leur argent du Livret A, le Japon vote un budget record",
-        "body": "Selon les chiffres publiés le 23 décembre, les retraits du Livret A ont dépassé les dépôts de 590 millions d'euros en novembre, et de 10,13 milliards d'euros depuis janvier. Au Japon, le gouvernement de Sanae Takaichi a validé vendredi 25 décembre un budget record pour 2027 : 151 700 milliards de yens, soit plus de 875 milliards d'euros. Les dépenses de défense y atteignent elles aussi un record, à 13 400 milliards de yens, plus de 77 milliards d'euros.",
-        "why": "Quand un placement rapporte moins que l'inflation, les épargnants vont voir ailleurs. Et le Japon, déjà très endetté, dépense plus au moment même où ses taux d'intérêt remontent.",
-        "source": "Moneyvox - https://www.moneyvox.fr/livret-a/actualites/111862/la-decollecte-depasse-les-10-milliards-euros-en-2026 ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/le-japon-adopte-un-budget-record-pour-2027-tire-par-les-depenses-militaires-776192b430f46b221a541c32ac1cc730"
+        "headline": "Épargne et pouvoir d'achat : retraits du Livret A, cadeaux de Noël revendus, budget record au Japon",
+        "body": "Selon les chiffres publiés le 23 décembre, les retraits du Livret A ont dépassé les dépôts de 590 millions d'euros en novembre, et de 10,13 milliards d'euros depuis janvier. Au Japon, le gouvernement de Sanae Takaichi a validé vendredi 25 décembre un budget record pour 2027 : 151 700 milliards de yens, soit plus de 875 milliards d'euros. Les dépenses de défense y atteignent elles aussi un record, à 13 400 milliards de yens, plus de 77 milliards d'euros. En France, la revente des cadeaux de Noël a démarré fort : eBay comptait près de 550 000 nouvelles annonces samedi 26, et 37 % des vendeurs potentiels veulent ainsi payer leurs factures, contre 27 % en 2025.",
+        "why": "Quand un placement rapporte moins que l'inflation, les épargnants vont voir ailleurs, et quand les prix montent, les ménages cherchent des revenus d'appoint. Le Japon, déjà très endetté, dépense plus au moment où ses taux remontent.",
+        "source": "Moneyvox - https://www.moneyvox.fr/livret-a/actualites/111862/la-decollecte-depasse-les-10-milliards-euros-en-2026 ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/le-japon-adopte-un-budget-record-pour-2027-tire-par-les-depenses-militaires-776192b430f46b221a541c32ac1cc730 ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/cadeaux-de-noel-la-revente-demarre-sur-fond-de-pouvoir-d-achat-en-berne-aa0980c3d3e11fd91a2251162247892f"
       },
       {
         "category": "tech",
         "headline": "Puces d'IA : le Congrès américain durcit les exportations, Trump dit qu'il signera",
-        "body": "Le Sénat le 20 décembre, puis la Chambre des représentants le 21 (331 voix contre 0), ont adopté une loi qui renforce le contrôle des ventes de puces d'IA à l'étranger et vise aussi les machines servant à les fabriquer. Le 22, Nvidia a perdu environ 4,6 % en Bourse. Après avoir hésité, Donald Trump a dit le 24 à NBC News qu'il signerait le texte, même s'il le juge inutile. La Chine promet des « contre-mesures fermes », et l'Union européenne dit garder toutes les options ouvertes. Par ailleurs, Anthropic a lancé le 21 ses modèles Claude Opus 5.6 et Sonnet 5.6.",
+        "body": "Le Congrès américain a adopté définitivement le 21 décembre, par 331 voix contre 0 à la Chambre des représentants, une loi qui renforce le contrôle des ventes de puces d'IA à l'étranger et vise aussi les machines servant à les fabriquer. Le 22, Nvidia a perdu environ 4,6 % en Bourse. Après avoir hésité, Donald Trump a dit le 24 à NBC News qu'il signerait le texte, même s'il le juge inutile. La Chine promet des « contre-mesures fermes », et l'Union européenne dit garder toutes les options ouvertes. Par ailleurs, Anthropic a lancé le 21 ses modèles Claude Opus 5.6 et Sonnet 5.6.",
         "why": "Les puces sont devenues un enjeu de puissance entre les États-Unis et la Chine, et l'Europe se retrouve prise entre les deux.",
         "source": "CNBC - https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/restrictions-americaines-sur-les-puces-l-ue-dit-envisager-toutes-les-options-pour-proteger-ses-interets-d28dd64498ab68add60f420db2046de6 ; Android Authority - https://www.androidauthority.com/claude-opus-5-6-sonnet-5-6-released-3748981/ ; Free Malaysia Today (AFP) - https://www.freemalaysiatoday.com/category/highlight/2026/12/25/trump-says-will-not-veto-us-chip-export-control-bill"
       },
       {
         "category": "géopolitique",
-        "headline": "Ukraine : une trêve de Noël de 48 heures, puis des frappes russes sur Kiev dès sa fin",
-        "body": "Dans la nuit du 22 au 23 décembre, des frappes russes ont fait au moins huit morts et privé de courant plus de 330 000 foyers à Kiev. Une trêve de 48 heures, négociée avec l'aide américaine, a commencé le 23 au soir. Volodymyr Zelensky et plusieurs pays européens, dont la France, ont demandé de ne pas reprendre les combats ensuite ; le Kremlin a refusé. Environ une heure après la fin de la trêve, dans la nuit du 25 au 26, des missiles russes ont frappé Kiev et d'autres régions, faisant au moins deux morts. Deux autres trêves sont prévues, du 31 décembre au 2 janvier et du 6 au 8 janvier.",
-        "why": "Les pauses sont respectées dans l'ensemble, mais elles ne débouchent pas sur un cessez-le-feu durable. Chaque camp accuse l'autre de milliers de violations.",
-        "source": "CNews - https://www.cnews.fr/monde/2026-12-23/guerre-en-ukraine-les-frappes-russes-se-multiplient-sur-kiev-et-zaporijia-avant ; Euronews - https://fr.euronews.com/2026/12/24/lukraine-et-ses-allies-appellent-la-russie-a-prolonger-la-treve-de-noel-jusquen-janvier ; franceinfo - https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html ; France 24 (AFP) - https://www.france24.com/en/live-news/20261225-ukraine-and-russia-say-christmas-truce-holds-despite-violations"
+        "headline": "Ukraine : la trêve de Noël n'a pas duré, un drone russe tombe en Pologne après un missile en Finlande",
+        "body": "Une trêve de 48 heures, négociée avec l'aide américaine, a commencé le 23 décembre au soir. Kiev et plusieurs pays européens, dont la France, ont demandé de ne pas reprendre les combats ensuite ; le Kremlin a refusé. Moins d'une heure après la fin de la trêve, dans la nuit du 25 au 26, des missiles russes ont frappé Kiev : au moins 3 000 immeubles y sont privés de chauffage, et Volodymyr Zelensky appelle à la « désescalade ». Samedi 26 au soir, un drone russe s'est écrasé en Pologne, trois jours après un missile de croisière russe abattu en Finlande. Deux autres trêves sont prévues, du 31 décembre au 2 janvier et du 6 au 8 janvier.",
+        "why": "Les pauses ne débouchent pas sur un cessez-le-feu durable. Et deux pays de l'Otan ont été touchés en quelques jours, même si rien n'indique que c'était volontaire : la guerre peut déborder.",
+        "source": "franceinfo - https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/ukraine-zelensky-appelle-a-la-desescalade-des-milliers-d-immeubles-sans-chauffage-a-kiev-def026337e8856531e7b6af90e34c384 ; Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/un-drone-russe-s-est-abattu-sur-le-territoire-polonais-selon-varsovie-e5454b7b9988f33257160d7817e3b4cd ; franceinfo - https://www.franceinfo.fr/monde/russie/finlande-un-missile-de-croisiere-russe-kh-101-a-ete-abattu-en-plein-c-ur-du-pays_8345000.html"
       },
       {
         "category": "géopolitique",
-        "headline": "Proche-Orient et Europe du Nord : Trump temporise sur l'Iran, un missile russe abattu en Finlande",
-        "body": "Les 21 et 22 décembre, Emmanuel Macron a proposé à Beyrouth une nouvelle mission multinationale pour épauler l'armée libanaise. Le 21, trois officiers iraniens ont été tués en Irak et Téhéran a promis de se venger. Le 22, après avoir reçu le nouveau Premier ministre israélien Gadi Eisenkot, Donald Trump a dit n'avoir « aucun projet immédiat » de frappes contre l'Iran. Le 23, la Finlande a abattu au-dessus de son territoire un engin identifié ensuite comme un missile de croisière russe ; son président ne croit pas à un tir volontaire.",
-        "why": "Les tensions avec l'Iran font monter le pétrole, donc l'inflation ; quand elles retombent, les prix baissent. L'incident finlandais rappelle que la guerre en Ukraine peut toucher un pays de l'Otan.",
-        "source": "Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/macron-a-beyrouth-pour-soutenir-le-president-libanais-sous-pression-f01d5e86d25ccdd5924aea92555fb8fa ; Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/l-iran-jure-vengeance-apres-la-mort-en-irak-de-trois-de-ses-officiers-imputee-aux-usa-8adbfb6644561658fd7c9724b5b901ca ; Axios - https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes ; franceinfo - https://www.franceinfo.fr/monde/russie/finlande-un-missile-de-croisiere-russe-kh-101-a-ete-abattu-en-plein-c-ur-du-pays_8345000.html"
+        "headline": "Proche-Orient : Trump temporise sur l'Iran, Israël tue le chef militaire du Hezbollah près de Beyrouth",
+        "body": "Les 21 et 22 décembre, Emmanuel Macron a proposé à Beyrouth une nouvelle mission multinationale pour épauler l'armée libanaise. Le 21, trois officiers iraniens ont été tués en Irak et Téhéran a promis de se venger. Le 22, après avoir reçu le nouveau Premier ministre israélien Gadi Eisenkot, Donald Trump a dit n'avoir « aucun projet immédiat » de frappes contre l'Iran. Samedi 26, une frappe israélienne au sud de Beyrouth a tué le chef militaire du Hezbollah, Bilal Abou Issa ; le président libanais dénonce une « dangereuse escalade ».",
+        "why": "Les tensions dans la région font monter le pétrole, donc l'inflation ; quand elles retombent, les prix baissent. Le cessez-le-feu entre Israël et le Hezbollah paraît de plus en plus fragile.",
+        "source": "Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/macron-a-beyrouth-pour-soutenir-le-president-libanais-sous-pression-f01d5e86d25ccdd5924aea92555fb8fa ; Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/l-iran-jure-vengeance-apres-la-mort-en-irak-de-trois-de-ses-officiers-imputee-aux-usa-8adbfb6644561658fd7c9724b5b901ca ; Axios - https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/le-liban-denonce-une-escalade-apres-une-serie-de-frappes-israeliennes-f4f95572de5de579b98edd6f2f6c6781"
       }
     ],
     "names": [
@@ -211,7 +215,7 @@
       {
         "name": "Volodymyr Zelensky",
         "role": "Président de l'Ukraine",
-        "why": "Il a proposé de ne pas reprendre les combats entre les trois trêves de fin d'année. La Russie a refusé et a frappé Kiev dès la fin de la première."
+        "why": "Il a proposé de ne pas reprendre les combats entre les trois trêves de fin d'année. La Russie a refusé et a frappé Kiev dès la fin de la première ; il appelle à la « désescalade »."
       },
       {
         "name": "Vladimir Poutine",
@@ -221,12 +225,12 @@
       {
         "name": "Gadi Eisenkot",
         "role": "Nouveau Premier ministre d'Israël",
-        "why": "Il a rencontré Donald Trump pour la première fois le 22 décembre ; à la sortie, le président américain a écarté des frappes immédiates contre l'Iran."
+        "why": "Il a rencontré Donald Trump pour la première fois le 22 décembre. Le 26, l'armée israélienne a tué le chef militaire du Hezbollah près de Beyrouth, une première depuis son arrivée au pouvoir le 10 décembre."
       },
       {
         "name": "Alexander Stubb",
         "role": "Président de la Finlande",
-        "why": "Son pays, membre de l'Otan, a abattu le 23 décembre un missile de croisière russe au-dessus de son territoire ; il ne croit pas à un tir volontaire."
+        "why": "Son pays, membre de l'Otan, a abattu le 23 décembre un missile de croisière russe au-dessus de son territoire ; il ne croit pas à un tir volontaire. Trois jours plus tard, un drone russe est tombé en Pologne."
       }
     ],
     "terms": [
