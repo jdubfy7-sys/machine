@@ -1,22 +1,39 @@
 {
-  "date": "2026-12-26",
-  "title": "26 déc. : Kiev frappée après la trêve de Noël, incident aérien en Finlande, retour annoncé de Sheikh Hasina au Bangladesh, consultations royales en Espagne",
-  "summary": "La trêve de Noël entre la Russie et l'Ukraine a pris fin vendredi soir sans être prolongée, et Kiev a été frappée par des missiles environ une heure plus tard ; chaque camp accuse l'autre de l'avoir violée. La Finlande enquête sur un avion militaire russe soupçonné d'être entré dans son espace aérien. En Espagne, le roi recevra les partis lundi et mardi avant de désigner un candidat à la tête du gouvernement. Au Bangladesh, l'ex-Première ministre Sheikh Hasina annonce son retour d'exil pour le 28 décembre malgré sa condamnation à mort. En France, le budget 2027 attend toujours la décision du Conseil constitutionnel, espérée avant le 31 décembre.",
+  "date": "2026-12-27",
+  "title": "27 déc. : la Serbie élit son président, heurts à Tel-Aviv entre police et partisans de Nétanyahou, alerte maximale en Irak, tension entre États-Unis et Cuba",
+  "summary": "La Serbie vote ce dimanche pour élire son président, deux semaines après des explosions mortelles dans une usine d'explosifs ; les premiers résultats sont attendus dans la soirée. En Israël, une manifestation de partisans de Benyamin Nétanyahou contre le nouveau gouvernement a tourné à l'affrontement avec la police samedi soir à Tel-Aviv. L'Irak a placé ses forces en alerte maximale après les menaces d'une milice proche de l'Iran près de l'ambassade américaine, avant que celle-ci n'ordonne une pause à ses combattants. Un navire de guerre américain a été vu près de Cuba, alors que Donald Trump dit vouloir décider dans les prochaines semaines d'une éventuelle opération militaire. En France, la présidentielle se tiendra finalement les 11 et 25 avril 2027.",
   "pays": [
     {
       "code": "FRA",
       "items": [
         {
-          "headline": "Budget 2027 : toujours pas de décision du Conseil constitutionnel, attendue d'ici la fin de l'année",
-          "body": "Au 25 décembre, ni le budget de l'État ni celui de la Sécurité sociale, votés le 18 décembre, ne sont entrés en vigueur. Le Conseil constitutionnel, qui vérifie qu'une loi respecte la Constitution, a reçu six recours contre le premier et trois contre le second. Il n'a annoncé aucune date de décision ; sa limite légale est le 21 janvier 2027. Les années où le budget a été voté mi-décembre, il a tranché avant le 31 décembre (le 28 décembre en 2021 et 2023, le 29 en 2022), ce qui permet à la loi de s'appliquer au 1er janvier.",
-          "why": "Entre le vote d'une loi et son application, il peut y avoir une étape de contrôle. Le calendrier compte : pour s'appliquer dès le 1er janvier, le budget doit être promulgué (signé par le président) et publié au Journal officiel avant la fin de l'année.",
-          "source": "Legifiscal - https://www.legifiscal.fr/actualites-fiscales/4801-loi-finances-2027-6-saisines-conseil-constitutionnel-indemnites-rupture-premiere-ligne.html ; NosParlementaires - https://nosparlementaires.fr/actualites/budget-2027-calendrier-assemblee-cinq-semaines ; Les Experts Santé - https://lesexpertssante.fr/budget-secu-2027-conseil-constitutionnel-trois-recours/"
+          "headline": "Présidentielle 2027 : l'Élysée avance le vote d'une semaine, aux 11 et 25 avril",
+          "body": "L'Élysée a annoncé le 23 décembre que l'élection présidentielle aura lieu les dimanches 11 avril (premier tour) et 25 avril 2027 (second tour), soit une semaine plus tôt que les dates évoquées jusqu'ici (18 avril et 2 mai). Dans plusieurs territoires d'outre-mer, comme la Guadeloupe, la Martinique, la Guyane ou la Polynésie française, on votera la veille, le samedi, à cause du décalage horaire. Ces dates doivent encore être fixées officiellement par un décret de convocation des électeurs, que le gouvernement doit publier au plus tard dix semaines avant le scrutin, donc d'ici la fin janvier.",
+          "why": "En France, c'est le pouvoir exécutif qui fixe la date de la présidentielle, dans une période encadrée par la Constitution (entre 20 et 35 jours avant la fin du mandat du président en place). Tant que le décret n'est pas publié, la date reste une annonce.",
+          "source": "LCP - https://lcp.fr/actualites/presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-annonce-l-elysee ; France 24 - https://www.france24.com/fr/france/20261225-pr%C3%A9sidentielle-2027-l-%C3%A9lection-avanc%C3%A9e-d-une-semaine-projet-d-attentat-contre-lfi-le-r%C3%A9cap-hebdo"
         },
         {
-          "headline": "Présidentielle 2027 : où en est le calendrier judiciaire de Marine Le Pen, à moins de quatre mois du vote",
-          "body": "La Cour de cassation, la plus haute juridiction judiciaire, a indiqué le 10 décembre que l'examen des recours de Marine Le Pen « devrait se tenir » le 4 mars 2027, avec une décision au plus tard début avril, avant le premier tour du 18 avril. Le 16 décembre, elle a écarté sa question prioritaire de constitutionnalité (une demande de vérifier qu'une loi respecte la Constitution). En appel, le 7 juillet 2026, Marine Le Pen a été condamnée à 45 mois d'inéligibilité (interdiction d'être candidate), dont 30 avec sursis. Les juristes ne sont pas d'accord sur l'effet de son recours sur sa capacité à se présenter.",
-          "why": "Une décision de justice peut peser sur une élection : selon qu'une peine d'inéligibilité s'applique ou non, une personne peut ou ne peut pas être candidate. La Cour de cassation ne rejuge pas les faits, elle vérifie que le droit a été bien appliqué.",
-          "source": "France Info - https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/si-l-examen-du-pourvoi-en-cassation-de-marine-le-pen-se-tient-le-4-mars-2027-que-peut-il-se-passer-pour-la-candidate-du-rn-a-la-presidentielle_8325306.html ; LCP - https://lcp.fr/actualites/presidentielle-2027-la-cour-de-cassation-se-penchera-finalement-bien-sur-le-sort ; Public Sénat - https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-calendrier-judiciaire-de-marine-le-pen-laisse-au-conseil-constitutionnel-le-soin-de-trancher-la-question-de-son-ineligibilite"
+          "headline": "Budget 2027 : le gouvernement met davantage d'argent de côté dans les ministères, l'opposition proteste",
+          "body": "Une circulaire (une consigne écrite envoyée aux administrations) du ministre des Comptes publics, David Amiel, relève de 5,5 % à 6,5 % la part des crédits des ministères, hors salaires, qui est gelée en 2027, c'est-à-dire mise en réserve sans pouvoir être dépensée pour l'instant. Selon France Info, cela représente près de deux milliards d'euros gelés en plus. Le texte demande aussi de reporter après la présidentielle les grandes décisions de dépense. Le président de la commission des finances de l'Assemblée, Éric Coquerel (LFI), dénonce une « annonce en catimini » qui modifie selon lui le budget voté. Le budget lui-même attend toujours la décision du Conseil constitutionnel : aucune n'apparaît dans les sources consultées ce matin.",
+          "why": "Le Parlement vote un plafond de dépenses, mais le gouvernement garde la main sur leur exécution : il peut bloquer une partie des crédits par précaution. L'opposition y voit une façon de changer le budget sans nouveau vote ; le gouvernement, un moyen de tenir son objectif de déficit.",
+          "source": "LCP - https://lcp.fr/actualites/budget-2027-le-gouvernement-renforce-le-gel-des-credits-des-ministeres-avant-l-election ; France Info - https://www.franceinfo.fr/economie/budget/dans-son-budget-2027-le-gouvernement-impose-un-gel-de-pres-de-deux-milliards-d-euros-supplementaires-aux-ministeres_8341271.html ; Europe 1 - https://www.europe1.fr/economie/budget-2027-le-gouvernement-renforce-le-gel-de-credits-avant-la-presidentielle-1263185"
+        },
+        {
+          "headline": "Campagne présidentielle : ce qu'il faut retenir de la semaine de Noël",
+          "body": "Dans son récapitulatif publié le 25 décembre, France 24 relève plusieurs faits de campagne. La France insoumise reproche au ministre de l'Intérieur, Laurent Nuñez, de ne pas l'avoir informée d'un projet d'attentat qui aurait visé son siège, envisagé par deux jeunes hommes arrêtés en novembre ; le ministre répond que les cibles étaient nombreuses et de tous les bords politiques, et Marine Le Pen dit que des membres du RN étaient aussi visés. Édouard Philippe, en difficulté dans les sondages, assure que rien n'est joué. L'écologiste Delphine Batho dit avancer dans la collecte de ses parrainages.",
+          "why": "Pour être candidat à la présidentielle, il faut réunir 500 parrainages, c'est-à-dire les signatures de 500 élus (maires, députés, sénateurs…). La sécurité des partis et des candidats pendant la campagne relève du ministère de l'Intérieur.",
+          "source": "France 24 - https://www.france24.com/fr/france/20261225-pr%C3%A9sidentielle-2027-l-%C3%A9lection-avanc%C3%A9e-d-une-semaine-projet-d-attentat-contre-lfi-le-r%C3%A9cap-hebdo ; France 24 - https://www.france24.com/fr/france/20261221-projet-d-attentat-le-ministre-de-l-int%C3%A9rieur-nu%C3%B1ez-accus%C3%A9-par-lfi-de-minimiser-les-menaces"
+        }
+      ]
+    },
+    {
+      "code": "SRB",
+      "items": [
+        {
+          "headline": "La Serbie vote pour élire son président, deux semaines après des explosions mortelles dans une usine",
+          "body": "Plus de 6,4 millions d'électeurs sont appelés aux urnes ce dimanche 27 décembre, dans environ 8 300 bureaux de vote. Le parti au pouvoir, le SNS, ne présente pas de candidat ; Radomir Saicic, soutenu par le mouvement étudiant, est donné favori par les agences de presse. Les premiers résultats sont attendus après 21 heures. La campagne a été marquée par les explosions du 12 décembre à l'usine d'explosifs Prva Iskra, à Baric : 20 morts et plus de 1 700 blessés. Les autorités serbes n'ont pas donné de cause. Selon l'agence AP, des services de renseignement occidentaux soupçonnent un sabotage russe, ce que Moscou dément ; Donald Trump a mis ce soupçon en doute.",
+          "why": "Un événement dramatique juste avant un vote peut peser sur une campagne. Quand la cause d'une catastrophe n'est pas établie, plusieurs versions circulent : il faut distinguer ce que disent les autorités du pays, ce qu'avancent des sources anonymes et ce que répond l'État mis en cause.",
+          "source": "France 24 - https://france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign ; AP (via ABC News) - https://abcnews.com/International/wireStory/serbia-votes-presidential-election-wake-deadly-factory-blasts-139192629 ; NBC News - https://www.nbcnews.com/world/europe/-russia-trump-questions-cause-deadly-serbia-blasts-rcna616391"
         }
       ]
     },
@@ -24,21 +41,10 @@
       "code": "UKR",
       "items": [
         {
-          "headline": "Kiev frappée par des missiles une heure après la fin de la trêve de Noël",
-          "body": "La trêve de 48 heures entre la Russie et l'Ukraine a pris fin vendredi 25 décembre à 21 h 01 GMT. Environ une heure plus tard, le maire de Kiev, Vitali Klitschko, a signalé des frappes de missiles ; l'eau a été coupée dans une partie de la ville. Le bilan varie selon les sources : un mort et 13 blessés selon les secours ukrainiens cités par l'agence AP, au moins deux morts et 18 blessés selon le ministère ukrainien de l'Intérieur cité par NBC. Le ministère russe de la Défense dit avoir visé une centrale qui alimentait, selon lui, l'armée ukrainienne. Chaque camp accuse l'autre de milliers de violations de la trêve ; Moscou a refusé de la prolonger, disant n'avoir reçu aucune proposition concrète.",
-          "why": "Une trêve est un arrêt temporaire des combats, pas la paix : quand elle expire sans accord pour la prolonger, les attaques peuvent reprendre aussitôt. Les bilans et le nombre de violations sont donnés par chaque camp et ne sont pas vérifiés de façon indépendante.",
-          "source": "NBC News - https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385 ; France 24 - https://www.france24.com/en/live-news/20261225-ukraine-and-russia-say-christmas-truce-holds-despite-violations ; CBS News - https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/"
-        }
-      ]
-    },
-    {
-      "code": "FIN",
-      "items": [
-        {
-          "headline": "La Finlande soupçonne un avion militaire russe d'avoir violé son espace aérien le soir de Noël",
-          "body": "Le ministère finlandais de la Défense indique qu'un avion militaire russe est soupçonné d'être entré dans l'espace aérien du pays au-dessus du golfe de Finlande, près de Porvoo, le 25 décembre au soir. Une enquête a été ouverte. Deux jours plus tôt, des avions de chasse finlandais avaient abattu un objet entré dans cet espace ; selon le président finlandais, il s'agissait probablement d'un missile de croisière russe, et la ministre des Affaires étrangères avait convoqué l'ambassadeur de Russie. Le Kremlin avait refusé de commenter ce premier incident avant la fin de l'enquête.",
-          "why": "L'espace aérien d'un État fait partie de son territoire : y entrer sans autorisation est une violation de sa souveraineté. Convoquer un ambassadeur est la façon habituelle, pour un gouvernement, de protester officiellement auprès d'un autre pays.",
-          "source": "Euronews - https://www.euronews.com/2026/12/26/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile ; RTÉ - https://www.rte.ie/news/world/2026/1225/1604036-finland-russia/ ; UPI - https://www.upi.com/Top_News/World-News/2026/12/25/finland-suspects-Russian-military-craft-violating-airspace/3241798238255"
+          "headline": "Ukraine : missiles et 73 drones dans la nuit qui a suivi la trêve de Noël, aucune prolongation",
+          "body": "Selon l'armée de l'air ukrainienne, la Russie a lancé des missiles balistiques et 73 drones dans la nuit de vendredi à samedi, juste après la fin de la trêve de 48 heures ; 56 drones auraient été abattus. À Kiev, une personne a été tuée et 13 blessées, et une partie de la ville a été privée d'eau. Cette trêve était, selon la chaîne NBC, la première de trois pauses prévues pendant les fêtes, et l'espoir de la voir prolongée ne s'est pas réalisé. L'état-major ukrainien compte 7 383 violations russes pendant la trêve ; la Russie accuse l'Ukraine de plus de 3 000 violations. Les discussions menées par les États-Unis n'ont pas abouti à un cessez-le-feu.",
+          "why": "Une trêve courte ne règle pas les désaccords de fond, ici les territoires et les garanties de sécurité. Les chiffres de violations sont ceux de chaque armée : ils servent aussi à faire porter à l'autre la responsabilité de l'échec.",
+          "source": "NBC News - https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462 ; CBS News - https://cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks ; CBC - https://www.cbc.ca/news/world/russia-strikes-ukraine-finland-airspace-9.7474971"
         }
       ]
     },
@@ -46,10 +52,10 @@
       "code": "ESP",
       "items": [
         {
-          "headline": "Espagne : le roi recevra les partis les 28 et 29 décembre avant de désigner un candidat à la tête du gouvernement",
-          "body": "Le roi Felipe VI a convoqué les partis représentés au Parlement lundi 28 et mardi 29 décembre. C'est l'étape prévue par la Constitution avant qu'il propose un candidat au poste de chef du gouvernement ; Alberto Núñez Feijóo, chef du Parti populaire (droite), sera reçu en dernier. Santiago Abascal, chef de Vox, assure que son parti votera l'investiture de M. Feijóo, même si l'accord de gouvernement entre les deux partis n'est pas encore conclu. Cinq partis régionaux ou indépendantistes ont annoncé qu'ils n'iraient pas aux consultations. Le vote d'investiture pourrait avoir lieu en janvier.",
-          "why": "En Espagne, le roi ne choisit pas librement le chef du gouvernement : il consulte les partis puis propose le candidat qui a le plus de chances d'obtenir la confiance des députés. Voter l'investiture et entrer au gouvernement sont deux décisions distinctes pour un parti allié.",
-          "source": "Todo Alicante - https://www.todoalicante.es/english/king-felipe-launch-investiture-20261223071225-nt.html ; Demócrata - https://www.democrata.es/en/politics/abascal-guarantees-vox-s-support-for-feijoo-even-though-he-expects-consultations-with-the-king-without-a-pact/ ; El Constitucional - https://www.elconstitucional.es/en/national/the-king-sets-the-round-of-consultations-with-the-political-parties-for-december-28-and-29-with-feijoo-and-his-investiture-on-the-horizon_12863_102.html"
+          "headline": "Espagne : le roi ouvre lundi ses consultations, Alberto Núñez Feijóo sera reçu en dernier mardi",
+          "body": "Felipe VI commence lundi 28 décembre à recevoir les partis représentés au Parlement. Mardi, il verra Santiago Abascal (Vox) à 10 heures, puis Francina Armengol à 11 heures et enfin Alberto Núñez Feijóo, chef du Parti populaire (droite), à midi. Selon la presse espagnole, M. Feijóo arrive sans accord de programme conclu avec Vox, qui promet pourtant de voter pour lui. Il compterait sur 186 députés : 132 de son parti, 52 de Vox et 2 de l'alliance UPN-PP. Il situe son investiture dans la semaine du 11 janvier.",
+          "why": "Pour devenir chef du gouvernement en Espagne, il faut d'abord être proposé par le roi, puis obtenir la majorité des 350 députés, soit 176 voix au premier vote. Un parti peut apporter ses voix sans que l'accord sur le programme ou sur les ministres soit bouclé.",
+          "source": "Europa Press (via Infobae) - https://www.infobae.com/america/agencias/2026/12/27/el-rey-abre-manana-la-ronda-de-consultas-con-los-partidos-politicos-para-la-investidura-de-feijoo/ ; elDiario.es - https://www.eldiario.es/politica/felipe-vi-convoca-ronda-consultas-investidura-28-29-diciembre-acuerdo-ahora-pp-vox_1_13757336.html ; Demócrata - https://www.democrata.es/politica/felipe-vi-inicia-el-lunes-las-consultas-para-proponer-candidato-a-la-investidura/"
         }
       ]
     },
@@ -57,32 +63,21 @@
       "code": "USA",
       "items": [
         {
-          "headline": "États-Unis et Chine prolongent leur trêve commerciale jusqu'au 10 juillet 2027, la loi sur les puces attend la signature de Donald Trump",
-          "body": "Le 23 décembre, le secrétaire au Trésor Scott Bessent et le représentant au Commerce Jamieson Greer ont annoncé que la trêve commerciale conclue fin 2025 avec la Chine, qui devait expirer en janvier, est prolongée de six mois. Dans le même temps, Donald Trump a dit à la chaîne NBC qu'il signera la loi votée par le Congrès qui maintient pendant au moins 18 mois l'interdiction de vendre à la Chine les puces électroniques les plus puissantes, tout en estimant qu'elle peut « causer beaucoup de problèmes ». Pékin a dénoncé ce texte et promis des contre-mesures. Les articles consultés ne signalent pas encore de signature.",
-          "why": "Deux pays peuvent s'entendre sur un sujet (les droits de douane) et s'opposer sur un autre (la technologie) au même moment. Aux États-Unis, une loi votée par le Congrès doit être signée par le président, qui peut aussi y opposer son veto.",
-          "source": "CNBC - https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html ; PBS - https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china ; Al Jazeera - https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+          "headline": "États-Unis : Donald Trump dit qu'il signera la loi sur les puces, mais que « les détails » dépendent de lui",
+          "body": "Le Congrès a voté sans aucune voix contre (331 à 0 à la Chambre des représentants, unanimité au Sénat) une loi qui limite la vente à la Chine des puces électroniques les plus avancées, utilisées pour l'intelligence artificielle. Après plusieurs jours d'hésitation, Donald Trump a déclaré le 24 décembre qu'il la signerait, en ajoutant que beaucoup de détails de son application relèvent du président. Les articles consultés ne signalent pas encore de signature. Cette loi arrive la même semaine que la prolongation de la trêve commerciale avec Pékin jusqu'en juillet 2027.",
+          "why": "Aux États-Unis, le président a dix jours pour signer une loi votée par le Congrès ou y mettre son veto. Même une fois la loi signée, c'est son administration qui l'applique, ce qui lui laisse une marge sur la manière de le faire.",
+          "source": "The Washington Post - https://www.washingtonpost.com/politics/2026/12/24/trump-says-hell-sign-chip-export-bill-suggests-hell-limit-it/ ; NPR - https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips ; The Hill - https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/"
         }
       ]
     },
     {
-      "code": "VEN",
+      "code": "CUB",
       "items": [
         {
-          "headline": "Venezuela : un an après la chute de Nicolás Maduro, toujours aucune date d'élection",
-          "body": "Dans un bilan publié le 25 décembre, France 24 relève que le Venezuela termine l'année sans calendrier électoral. La présidente par intérim, Delcy Rodríguez, met en avant le redressement de l'économie et ne fixe pas de date. L'opposition, dont María Corina Machado, réclame une élection présidentielle en 2027. Les États-Unis, qui ont négocié avec Mme Rodríguez, envoient selon le média des signaux contradictoires sur le calendrier.",
-          "why": "Un dirigeant « par intérim » occupe le poste de façon provisoire, en principe jusqu'à une élection. Tant qu'aucune date n'est fixée, la durée de cette période de transition reste un sujet de désaccord entre le pouvoir et l'opposition.",
-          "source": "France 24 - https://www.france24.com/es/am%C3%A9rica-latina/20261225-un-a%C3%B1o-sin-maduro-y-sin-elecciones-en-venezuela-ir%C3%A1-a-las-urnas-el-pa%C3%ADs-en-2027 ; Proceso - https://www.proceso.com.mx/internacional/2026/12/25/un-ano-sin-maduro-y-sin-elecciones-venezuela-ira-a-las-urnas-en-2027-386103.html"
-        }
-      ]
-    },
-    {
-      "code": "NGA",
-      "items": [
-        {
-          "headline": "Nigeria : pause de Noël dans la campagne, à trois semaines de la présidentielle du 16 janvier",
-          "body": "Le parti d'opposition ADC, dont le candidat est Atiku Abubakar, a suspendu sa campagne pendant trois jours pour les fêtes de Noël et annoncé une date de reprise. L'élection présidentielle est fixée au 16 janvier 2027. Le 21 décembre, lors d'un meeting à Abuja, le président sortant Bola Tinubu (parti APC) a affirmé qu'il serait réélu ; son équipe de campagne estime que ses adversaires n'ont aucune chance, tandis qu'Atiku Abubakar appelle les électeurs à le battre.",
-          "why": "Dans une campagne électorale, chaque camp affirme qu'il va gagner : ce sont des déclarations politiques, pas des résultats. Le calendrier (date du vote, pauses, meetings) est fixé par la commission électorale et par les partis.",
-          "source": "Legit.ng - https://www.legit.ng/politics/1748566-2027-election-adc-suspends-campaign-reason/ ; AllAfrica - https://allafrica.com/stories/202612220070.html ; AllAfrica - https://allafrica.com/stories/202612210119.html"
+          "headline": "Cuba : un navire de guerre américain aperçu près de l'île, Donald Trump dit vouloir trancher « dans les prochaines semaines »",
+          "body": "Un navire de la marine américaine, l'USS Hershel « Woody » Williams, a été filmé jeudi au large de la pointe est de Cuba. Le Pentagone parle d'« exercices d'entraînement » dans les Caraïbes. Donald Trump a déclaré qu'il déciderait dans les deux prochaines semaines environ si une opération militaire contre Cuba est nécessaire ; il affirme que l'île ne peut pas détenir d'armes offensives menaçant les États-Unis. Des analystes cités par Al Jazeera jugent le risque d'une action « très réel », d'autres y voient une démonstration de force. Trinité-et-Tobago a annoncé le retrait de ses diplomates de La Havane, une décision que Cuba qualifie d'injustifiée. Cuba dit avoir renforcé ses préparatifs de défense.",
+          "why": "Déplacer des navires près d'un pays est un moyen de pression classique entre États : cela peut préparer une attaque ou seulement chercher à impressionner. Le retrait de diplomates est, lui, un signal de dégradation des relations entre deux pays.",
+          "source": "Al Jazeera - https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow ; Al Jazeera - https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios ; ABC News - https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986 ; 1News - https://www.1news.co.nz/2026/12/27/fears-grow-of-us-strike-on-cuba-as-warship-seen-planes-sent-to-florida/"
         }
       ]
     },
@@ -90,10 +85,21 @@
       "code": "ISR",
       "items": [
         {
-          "headline": "Israël : Benyamin Nétanyahou accuse son successeur d'avoir annulé une frappe contre l'Iran, le parti du Premier ministre dément",
-          "body": "Passé dans l'opposition depuis le 10 décembre, l'ancien Premier ministre Benyamin Nétanyahou affirme avoir ordonné à l'armée, la veille de son départ, de préparer une frappe contre l'Iran. Il accuse le nouveau Premier ministre, Gadi Eisenkot, et le ministre de la Défense, Avigdor Liberman, de l'avoir annulée, et a répété ces accusations sur la chaîne américaine Fox News. Le parti de M. Eisenkot, Yashar, répond qu'aucune opération n'était prévue ni n'a été annulée. Un responsable américain a déclaré au Times of Israel que la Maison-Blanche « ne prête pas attention » à ces affirmations.",
-          "why": "Après une alternance, l'ancien chef du gouvernement devient chef de l'opposition et critique publiquement son successeur, y compris sur la défense. Quand deux versions s'opposent sur des décisions militaires secrètes, il faut noter qui affirme quoi, faute de preuve publique.",
-          "source": "Jewish Telegraphic Agency - https://www.jta.org/2026/12/21/israel/netanyahu-accuses-eisenkot-and-liberman-of-nixing-iran-strike ; Times of Israel - https://www.timesofisrael.com/white-house-not-paying-attention-to-netanyahu-claims-about-iran-attack-plan-us-official-to-toi/ ; Jerusalem Post - https://www.jpost.com/israel-news/politics-and-diplomacy/article-919001"
+          "headline": "Israël : une manifestation de partisans de Benyamin Nétanyahou tourne à l'affrontement avec la police à Tel-Aviv",
+          "body": "Samedi 26 décembre, des partisans de l'ancien Premier ministre ont forcé des barrières et bloqué l'autoroute Ayalon, à Tel-Aviv, où des feux ont été allumés et des objets lancés sur les policiers. Plus de 2 000 agents étaient déployés. La police fait état d'au moins 31 policiers blessés et d'une centaine d'arrestations ; d'autres médias donnent des bilans différents. Benyamin Nétanyahou a dit à la foule que les manifestations continueront jusqu'à la chute du gouvernement, tout en demandant de ne pas s'en prendre aux policiers. Le Premier ministre Gadi Eisenkot a condamné les violences et promis une réponse ferme ; le ministre de la Sécurité publique, Yair Golan, accuse M. Nétanyahou de les encourager.",
+          "why": "Dans une démocratie, l'opposition peut contester le gouvernement dans la rue, mais la violence est interdite. Un gouvernement qui ne dispose que d'une courte majorité au Parlement est plus exposé à ce type de pression.",
+          "source": "Reuters (via CNBC) - https://www.cnbc.com/2026/12/27/pro-netanyahu-protesters-clash-with-israeli-police-set-fires.html ; AP (via PBS) - https://www.pbs.org/newshour/world/israels-prime-minister-condemns-anti-government-protest-that-turned-violent ; Times of Israel - https://timesofisrael.com/liveblog-december-27-2026"
+        }
+      ]
+    },
+    {
+      "code": "PSE",
+      "items": [
+        {
+          "headline": "Gaza : huit morts dans des frappes israéliennes samedi, selon la Défense civile",
+          "body": "La Défense civile de Gaza, un service de secours placé sous l'autorité du Hamas, rapporte que des frappes israéliennes ont tué huit personnes samedi 26 décembre, dont un enfant ; d'autres médias parlent de neuf morts, et le Hamas dit qu'un de ses responsables a été tué. L'armée israélienne confirme avoir visé des combattants. Ces chiffres n'ont pas été vérifiés de façon indépendante. Chaque camp accuse l'autre de violer le cessez-le-feu d'octobre 2025. Le « Conseil de la paix », l'instance internationale chargée de l'après-guerre, lie le retrait israélien et la reconstruction au désarmement du Hamas ; le Hamas lui reproche de ne parler que des armes et pas des frappes.",
+          "why": "Un cessez-le-feu peut rester officiellement en vigueur alors que des frappes continuent : tout dépend de qui est chargé de le faire respecter et de ce que chaque camp considère comme une violation.",
+          "source": "CBC - https://www.cbc.ca/news/world/israeli-strikes-gaza-9.7475012 ; The New Arab - https://www.newarab.com/news/israeli-strikes-gaza-kill-eight-people ; Arab News - https://www.arabnews.com/middle-east/israeli-strikes-in-gaza-kill-nine-including-child-hamas-says-official-killed-3017848"
         }
       ]
     },
@@ -101,32 +107,54 @@
       "code": "LBN",
       "items": [
         {
-          "headline": "Liban : des partisans du Hezbollah manifestent contre l'interdiction des activités militaires du mouvement",
-          "body": "Depuis le dimanche 20 décembre, des manifestations ont lieu à Beyrouth pour demander au gouvernement de revenir sur sa décision d'interdire les activités militaires du Hezbollah, mouvement chiite armé qui est aussi un parti politique. Selon Al Jazeera, des milliers de personnes se sont rassemblées le premier jour et un homme a été tué par des tirs. Les manifestants reprochent au Premier ministre Nawaf Salam et au président Joseph Aoun leurs discussions directes avec Israël. Un sapin de Noël incendié à Beyrouth a été remplacé ; le Hezbollah nie que des manifestants en soient responsables.",
-          "why": "Un État cherche en principe à être le seul à disposer d'une force armée sur son territoire. Au Liban, cette question oppose le gouvernement à un mouvement qui a à la fois des députés et des combattants, et elle se joue aussi dans la rue.",
-          "source": "Al Jazeera - https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm ; AP (via WANE) - https://www.wane.com/news/national-world/ap-international/ap-attacks-hit-gaza-and-saudi-arabia-as-christmas-celebrations-start-and-other-mideast-news/"
+          "headline": "Liban : frappes israéliennes dans la Bekaa au lendemain de la mort d'un chef militaire du Hezbollah",
+          "body": "Dimanche 27 décembre, deux frappes aériennes israéliennes ont touché un immeuble à Nabi Chit, dans la plaine de la Bekaa (est du pays), selon trois sources de sécurité citées par l'agence Reuters. L'armée israélienne, qui dit que le bâtiment servait au Hezbollah, avait demandé aux habitants de s'éloigner d'au moins 300 mètres. La veille, Israël avait tué un haut commandant militaire du Hezbollah au sud de Beyrouth. Le président libanais, Joseph Aoun, dénonce une « escalade dangereuse » et une violation de la souveraineté du Liban, malgré le cessez-le-feu conclu en juin. À Beyrouth, des partisans du Hezbollah ont repris samedi leurs manifestations contre le gouvernement en bloquant des routes menant à l'aéroport.",
+          "why": "Le gouvernement libanais est pris entre deux pressions : les frappes d'Israël, qu'il conteste par la voie diplomatique, et la contestation du Hezbollah dans la rue. Protester contre une violation de souveraineté est le premier recours d'un État qui ne veut pas répondre par les armes.",
+          "source": "Reuters (via US News) - https://www.usnews.com/news/world/articles/2026-12-27/israeli-airstrikes-hit-lebanons-eastern-bekaa-valley-security-sources-say ; Cyprus Mail - https://cyprus-mail.com/2026/12/27/israeli-airstrikes-hit-hezbollah-stronghold-in-lebanon ; Daily Sabah - https://www.dailysabah.com/world/mid-east/israel-strikes-bekaa-valley-day-after-killing-hezbollah-commander"
         }
       ]
     },
     {
-      "code": "PAK",
+      "code": "IRQ",
       "items": [
         {
-          "headline": "Pakistan : un attentat-suicide lors de funérailles fait au moins 27 morts dans le nord-ouest",
-          "body": "Jeudi 24 décembre, un kamikaze a fait exploser sa charge pendant une prière funéraire dans le village de Qambar Khel, dans le district de Khyber, près de la frontière afghane. Les autorités de la province de Khyber Pakhtunkhwa font état d'au moins 27 morts et de dizaines de blessés. La police met en cause des groupes armés, dont les talibans pakistanais ; aucune organisation n'a revendiqué l'attaque. Elle est survenue au lendemain de frappes aériennes pakistanaises en Afghanistan.",
-          "why": "Le Pakistan accuse des groupes armés installés de l'autre côté de la frontière afghane de mener des attaques sur son sol. Cette question de sécurité pèse sur ses relations avec le gouvernement taliban de Kaboul.",
-          "source": "Al Jazeera - https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan ; PBS - https://pbs.org/newshour/show/news-wrap-suicide-bomber-kills-27-at-funeral-in-pakistan ; Anadolu - https://aa.com.tr/en/asia-pacific/explosion-at-funeral-in-northwestern-pakistan-kills-at-least-27/4169551"
+          "headline": "Irak : forces en alerte maximale après les menaces d'une milice près de l'ambassade américaine",
+          "body": "Samedi 26 décembre, la milice Kataëb Hezbollah, soutenue par l'Iran, a demandé aux habitants de s'éloigner de l'ambassade des États-Unis à Bagdad et a menacé des partenaires d'affaires du Premier ministre, Ali al-Zaidi. Le gouvernement a placé l'armée et la police en alerte maximale et déployé des forces dans la capitale ; une source de sécurité évoque des arrestations de responsables de la milice. La veille, celle-ci avait dit avoir visé une base américaine au Koweït. Dimanche, selon le journal The National, Kataëb Hezbollah a ordonné à ses combattants de suspendre leurs actions pendant qu'une médiation est en cours.",
+          "why": "En Irak, des groupes armés liés à l'Iran existent à côté de l'armée officielle. L'État doit à la fois protéger les ambassades étrangères, comme le droit international l'y oblige, et éviter un affrontement direct avec ces milices.",
+          "source": "CBC - https://www.cbc.ca/news/world/iraq-hezbollah-threat-us-embassy-9.7475004 ; The National - https://www.thenationalnews.com/news/mena/2026/12/27/kataib-hezbollah-orders-fighters-to-stand-down-as-mediation-efforts-under-way-after-us-embassy-threat/ ; The Spokesman-Review - https://www.spokesman.com/stories/2026/dec/26/iraq-puts-security-forces-on-highest-alert-after-m/"
         }
       ]
     },
     {
-      "code": "AFG",
+      "code": "IRN",
       "items": [
         {
-          "headline": "Afghanistan : après les frappes pakistanaises dans l'est, Kaboul et Islamabad donnent deux bilans opposés",
-          "body": "Le 23 décembre, l'aviation pakistanaise a frappé deux sites du district de Barmal, dans la province de Paktika. Le ministre pakistanais de l'Information, Attaullah Tarar, affirme que des camps des talibans pakistanais (TTP) ont été visés et que 19 combattants ont été tués. Les autorités talibanes afghanes disent que 12 personnes sont mortes, en majorité des femmes et des enfants. La mission de l'ONU en Afghanistan compte au moins huit civils tués. Aucun de ces chiffres n'a pu être vérifié de façon indépendante.",
-          "why": "Frapper le territoire d'un pays voisin est un acte grave entre États : celui qui frappe parle de lutte contre le terrorisme, celui qui est frappé d'atteinte à sa souveraineté et de victimes civiles. Les chiffres de l'ONU servent souvent de troisième repère.",
-          "source": "The Defense Post - https://thedefensepost.com/2026/12/24/pakistan-militant-hideouts-paktika/ ; AP (via Washington Times) - https://www.washingtontimes.com/news/2026/dec/23/pakistan-carries-airstrikes-eastern-afghanistan-causing-multiple/"
+          "headline": "Iran : le chef du nucléaire promet de poursuivre le programme « plus fort qu'avant »",
+          "body": "Mohammad Eslami, qui dirige l'Organisation iranienne de l'énergie atomique, a déclaré aux médias d'État que les activités nucléaires du pays se poursuivront « plus fort qu'avant », sans ralentissement de leur rythme ni de leur ampleur. Il ajoute que les inspecteurs de l'AIEA, l'agence de l'ONU qui contrôle les installations nucléaires, ne pourront retourner sur les sites bombardés par les États-Unis et Israël qu'une fois des règles d'inspection convenues et la sécurité des lieux garantie. Il reproche à la direction de l'agence sa réaction à ces frappes.",
+          "why": "Le contrôle du nucléaire repose sur des inspections acceptées par l'État concerné. Quand un pays en limite l'accès, les autres États ne peuvent plus vérifier ce qu'il fait, ce qui nourrit la méfiance des deux côtés.",
+          "source": "Arab News - https://www.arabnews.com/middle-east/iran-to-continue-nuclear-activities-stronger-than-before-nuclear-chief-says-3017909 ; Jerusalem Post - https://www.jpost.com/middle-east/iran-news/article-919469 ; Press TV - https://www.presstv.co.uk/Detail/2026/12/27/784183/iaea-inspections-of-bombed-nuclear-sites-require-agreed-protocols-iran-nuclear-chief"
+        }
+      ]
+    },
+    {
+      "code": "SDN",
+      "items": [
+        {
+          "headline": "Soudan : Khartoum accuse l'Éthiopie d'« agression » après une attaque venue de la frontière, Addis-Abeba dément",
+          "body": "L'armée soudanaise affirme que des combattants des Forces de soutien rapide (FSR), le groupe paramilitaire qu'elle combat depuis 2023, ont attaqué ses positions dans l'État de Gedaref en venant du territoire éthiopien, avant d'être repoussés. Le poste-frontière de Gallabat a été fermé. Le 26 décembre, le ministère soudanais des Affaires étrangères a parlé d'une « déclaration de guerre » et exigé que l'Éthiopie cesse tout soutien aux FSR. L'Éthiopie nie être impliquée. Son Premier ministre, Abiy Ahmed, dit avoir averti les FSR de rester loin de la frontière, propose d'accueillir des pourparlers de paix et affirme soutenir l'unité du Soudan.",
+          "why": "Une guerre civile peut déborder sur les pays voisins quand un camp est accusé d'utiliser leur territoire. Accuser un État d'« agression » fait passer le conflit du plan intérieur au plan international.",
+          "source": "Al Jazeera - https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of ; Al Jazeera - https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia ; Sudan Tribune - https://sudantribune.com/article/322720 ; Addis Standard - https://addisstandard.com/breaking-pm-abiy-tells-rsf-to-stay-clear-of-ethiopia-as-sudan-border-tensions-escalate/"
+        }
+      ]
+    },
+    {
+      "code": "NGA",
+      "items": [
+        {
+          "headline": "Nigeria : à trois semaines de la présidentielle, la candidature d'Atiku Abubakar suspendue à une bataille judiciaire",
+          "body": "Le 23 décembre, la cour d'appel d'Abuja a confirmé l'annulation de la direction du parti d'opposition ADC conduite par David Mark, celle qui a investi Atiku Abubakar. Les médias nigérians ne s'accordent pas sur la portée de l'arrêt : certains écrivent qu'il annule sa candidature, d'autres que les juges ne se sont pas prononcés sur ce point. La commission électorale (INEC) dit ne pas avoir reçu la copie certifiée du jugement et n'avoir rien décidé ; le nom de M. Abubakar figure toujours sur son site. L'ADC annonce un recours devant la Cour suprême. Le vote est prévu le 16 janvier 2027.",
+          "why": "Un candidat est présenté par un parti : si la direction qui l'a désigné est jugée illégitime, sa candidature peut être contestée. Les tribunaux et la commission électorale ont alors un rôle décisif avant même le vote.",
+          "source": "Channels Television - https://www.channelstv.com/2026/12/25/adc-ruling-leaves-atikus-ballot-status-unresolved/ ; Vanguard - https://www.vanguardngr.com/2026/12/breaking-appeal-court-upholds-nullification-of-atikus-candidacy/ ; Naija News - https://www.naijanews.com/2026/12/27/no-decision-atikus-candidacy-inec/"
         }
       ]
     },
@@ -134,21 +162,10 @@
       "code": "BGD",
       "items": [
         {
-          "headline": "Bangladesh : l'ex-Première ministre Sheikh Hasina annonce son retour d'exil malgré sa condamnation à mort",
-          "body": "Sheikh Hasina, chassée du pouvoir en 2024 et réfugiée en Inde, a annoncé qu'elle rentrerait au Bangladesh. Son parti, la Ligue Awami, indique qu'elle arrivera lundi 28 décembre au matin par le poste-frontière terrestre de Benapole. Elle affirme que la peine de mort prononcée contre elle en son absence ne l'arrête pas et promet une lutte « pacifique et démocratique ». Le ministre bangladais de l'Information parle d'un « bluff politique ». La sécurité a été renforcée près de la frontière ; l'Inde dit examiner la demande du Bangladesh la concernant dans un cadre juridique.",
-          "why": "Un dirigeant renversé peut rester un acteur politique depuis l'étranger. Son retour pose à la fois une question de justice (une condamnation prononcée en son absence) et une question diplomatique pour le pays qui l'accueille.",
-          "source": "Business Standard - https://www.business-standard.com/world-news/sheikh-hasina-vows-to-return-to-bangladesh-awami-league-126122600463_1.html ; Deccan Herald - https://www.deccanherald.com/world/asia/sheikh-hasina-announces-return-to-bangladesh-says-death-warrant-does-not-frighten-her-4268238 ; Free Press Journal - https://www.freepressjournal.in/world/sheikh-hasina-says-she-will-return-to-bangladesh-on-dec-28-through-the-benapole-land-port-defies-death-warrant"
-        }
-      ]
-    },
-    {
-      "code": "MMR",
-      "items": [
-        {
-          "headline": "Birmanie : la pause de 36 heures des offensives de l'armée s'est achevée ce samedi matin",
-          "body": "Le président Min Aung Hlaing avait annoncé le 23 décembre, à la télévision, une suspension des offensives de l'armée du 24 décembre à 18 heures au 26 décembre à 6 heures, les soldats gardant le droit de se défendre. Le Gouvernement d'unité nationale, principale structure de l'opposition, a jugé cette annonce « pas digne de confiance », et aucun grand groupe armé n'a dit s'y associer. Plusieurs médias ont rapporté que des frappes aériennes se poursuivaient dans plusieurs régions. Le pouvoir prévoit une conférence de paix du 5 au 9 février.",
-          "why": "Une trêve décidée par un seul camp (on dit « unilatérale ») n'engage pas l'adversaire. Sa portée dépend de la confiance entre les parties, ici très faible après des années de guerre civile.",
-          "source": "Social News XYZ - https://www.socialnews.xyz/2026/12/24/myanmar-military-declares-36-hour-christmas-ceasefire-as-opposition-dismisses-it-as-untrustworthy ; Clash Report - https://clashreport.com/world/articles/myanmar-military-declares-christmas-truce-as-opposition-rejects-move-1725g500mdc"
+          "headline": "Bangladesh : Sheikh Hasina sera « arrêtée immédiatement » si elle rentre lundi, prévient le procureur en chef",
+          "body": "À la veille du retour annoncé de l'ex-Première ministre, prévu lundi 28 décembre par le poste-frontière de Benapole, le procureur en chef Aminul Islam a déclaré dimanche que la loi oblige les autorités à l'arrêter dès son arrivée. Sheikh Hasina a été condamnée à mort en son absence pour crimes contre l'humanité ; elle rejette ce procès. Son parti, la Ligue Awami, appelle ses partisans à se rassembler à Jashore ; la police a compté 15 000 manifestants samedi dans le district de Faridpur. Des journalistes de l'AFP ont vu des véhicules militaires sur les routes menant à la frontière. L'Inde dit que la demande d'extradition du Bangladesh est en cours d'examen juridique.",
+          "why": "Une condamnation prononcée en l'absence de l'accusé (on dit « par contumace ») s'applique dès que la personne revient dans le pays. L'extradition, elle, est la remise d'une personne par un État à un autre : le pays d'accueil peut l'accepter ou la refuser.",
+          "source": "AFP (via Yahoo News) - https://www.yahoo.com/news/world/articles/ousted-pm-hasina-arrested-immediately-064644219.html ; Arab News - https://www.arabnews.com/world/hasina-will-be-arrested-immediately-if-she-returns-bangladesh-chief-prosecutor-3017896 ; Al Jazeera - https://aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence"
         }
       ]
     },
@@ -156,10 +173,32 @@
       "code": "MYS",
       "items": [
         {
-          "headline": "Malaisie : le roi demande aux ministres démissionnaires de rester en poste",
-          "body": "Après le retrait, le 21 décembre, de la coalition Barisan Nasional qui soutenait le gouvernement d'Anwar Ibrahim, le roi, le sultan Ibrahim, a ordonné aux ministres et vice-ministres qui voulaient démissionner de rester en fonction, au nom de la stabilité et de la continuité de l'administration, selon le South China Morning Post. Le ministre du Commerce, Johari Abdul Ghani, a dit qu'il se conformerait à cette consigne. D'après la presse, le camp du Premier ministre passe de 149 à 119 députés sur 222, ce qui reste au-dessus de la majorité.",
-          "why": "Dans une monarchie parlementaire, le roi ne gouverne pas, mais il peut jouer un rôle d'arbitre en période de crise. Le gouvernement, lui, tient tant qu'il garde le soutien de plus de la moitié des députés.",
-          "source": "South China Morning Post - https://www.scmp.com/week-asia/politics/article/3379318/malaysia-2026-how-anwars-allies-turned-rivals-and-put-his-government-test ; Gulf News - https://gulfnews.com/world/asia/malaysias-barisan-nasional-withdraws-support-for-anwars-unity-government-1.500790903"
+          "headline": "Malaisie : après une audience chez le roi, Zahid Hamidi annonce son retour au poste de vice-Premier ministre",
+          "body": "Une semaine après avoir retiré le soutien de sa coalition, le Barisan Nasional, au gouvernement d'Anwar Ibrahim, Ahmad Zahid Hamidi a déclaré dimanche, à l'issue d'une audience avec le roi, que tous les ministres de son camp reprendront leurs fonctions, lui compris comme vice-Premier ministre. Il affirme aussi que des élections législatives auront lieu d'ici juin 2027, soit plusieurs mois avant l'échéance prévue de février 2028, selon le média The Edge. Ces annonces viennent de M. Zahid ; les articles consultés ne citent pas de confirmation du Premier ministre.",
+          "why": "Dans une monarchie parlementaire, le roi peut servir de médiateur quand la coalition au pouvoir se déchire. Avancer la date des élections est une façon de sortir d'une crise en redonnant la parole aux électeurs.",
+          "source": "The Edge Malaysia - https://theedgemalaysia.com/node/831074 ; Media Selangor - https://mediaselangor.com/en/2026/12/414091"
+        }
+      ]
+    },
+    {
+      "code": "MMR",
+      "items": [
+        {
+          "headline": "Birmanie : Min Aung Hlaing en Chine du 27 au 29 décembre, avant sa conférence de paix de février",
+          "body": "Le président birman, soutenu par l'armée, se rend en Chine de dimanche à mardi pour le sommet de la coopération Lancang-Mékong, à Guilin, coprésidé par le Premier ministre chinois Li Qiang et son homologue thaïlandais Anutin Charnvirakul. C'est sa deuxième visite en Chine depuis qu'il est devenu président cette année. Elle intervient juste après la pause de 36 heures des offensives de l'armée et avant la conférence de paix que le pouvoir veut organiser à Naypyidaw du 5 au 9 février. Aucun grand groupe d'opposition armée n'a annoncé y participer, d'après les articles consultés.",
+          "why": "La Chine, voisine et principal partenaire de la Birmanie, pèse sur le conflit birman. Pour un pouvoir contesté, être reçu à un sommet régional est aussi une manière de montrer qu'il est reconnu par d'autres États.",
+          "source": "Bangkok Post - https://www.bangkokpost.com/world/3378823/myanmar-leader-to-visit-china-ahead-of-peace-conference ; DVB - https://english.dvb.no/myanmar-regime-leader-to-visit-china-ahead-of-planned-peace-conference/ ; Reuters (via US News) - https://www.usnews.com/news/world/articles/2026-12-25/myanmars-military-backed-leader-to-visit-china-ahead-of-peace-conference"
+        }
+      ]
+    },
+    {
+      "code": "JPN",
+      "items": [
+        {
+          "headline": "Japon : Tokyo accepte de payer un montant record pour l'accueil des troupes américaines",
+          "body": "Le gouvernement de la Première ministre Sanae Takaichi a annoncé vendredi 25 décembre un accord avec Washington : le Japon versera 1 660 milliards de yens (environ 10 milliards de dollars) sur cinq ans, de 2027 à 2031, pour contribuer aux frais des quelque 55 000 soldats américains stationnés sur son sol. C'est plus de 50 % de plus que pour la période en cours (1 055 milliards de yens). Selon l'agence Jiji, l'administration Trump demandait environ 3 000 milliards. L'accord doit encore être signé et approuvé par le Parlement japonais.",
+          "why": "Une alliance militaire a un coût, et les alliés négocient qui paie quoi. Au Japon, un tel accord international doit être approuvé par le Parlement, et la dépense inscrite dans le budget.",
+          "source": "Japan Today - https://japantoday.com/category/politics/Japan-agrees-to-record-%C2%A51.66-trillion-in-U.S.-troop-hosting-payment ; Nippon.com (Jiji) - https://www.nippon.com/en/articles/-/59484"
         }
       ]
     }
