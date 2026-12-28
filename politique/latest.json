@@ -1,72 +1,28 @@
 {
-  "date": "2026-12-27",
-  "title": "27 déc. : la Serbie élit son président, heurts à Tel-Aviv entre police et partisans de Nétanyahou, alerte maximale en Irak, tension entre États-Unis et Cuba",
-  "summary": "La Serbie vote ce dimanche pour élire son président, deux semaines après des explosions mortelles dans une usine d'explosifs ; les premiers résultats sont attendus dans la soirée. En Israël, une manifestation de partisans de Benyamin Nétanyahou contre le nouveau gouvernement a tourné à l'affrontement avec la police samedi soir à Tel-Aviv. L'Irak a placé ses forces en alerte maximale après les menaces d'une milice proche de l'Iran près de l'ambassade américaine, avant que celle-ci n'ordonne une pause à ses combattants. Un navire de guerre américain a été vu près de Cuba, alors que Donald Trump dit vouloir décider dans les prochaines semaines d'une éventuelle opération militaire. En France, la présidentielle se tiendra finalement les 11 et 25 avril 2027.",
+  "date": "2026-12-28",
+  "title": "28 déc. : les États-Unis frappent Cuba, qui rompt avec Washington ; la Serbie élit le candidat des étudiants ; Sheikh Hasina bloquée à la frontière",
+  "summary": "Les États-Unis ont frappé dans la nuit des installations militaires dans le port de La Havane ; Donald Trump parle d'une « frappe de précision » contre des drones et des missiles, Cuba d'un « faux prétexte », et La Havane a annoncé rompre ses relations diplomatiques avec Washington. De nombreux pays, dont la France, la Chine, la Russie, le Brésil et le Mexique, ont critiqué l'opération, et des élus américains des deux partis reprochent au président de ne pas avoir demandé l'accord du Congrès. En Serbie, Radomir Saičić, soutenu par le mouvement étudiant, a remporté la présidentielle avec près de 85 % des voix, mais avec une participation d'environ un tiers. En Espagne, le roi a commencé à recevoir les partis avant de désigner un candidat pour diriger le gouvernement. Au Bangladesh, l'ancienne Première ministre Sheikh Hasina s'est présentée à la frontière sans pouvoir entrer dans le pays.",
   "pays": [
     {
       "code": "FRA",
       "items": [
         {
-          "headline": "Présidentielle 2027 : l'Élysée avance le vote d'une semaine, aux 11 et 25 avril",
-          "body": "L'Élysée a annoncé le 23 décembre que l'élection présidentielle aura lieu les dimanches 11 avril (premier tour) et 25 avril 2027 (second tour), soit une semaine plus tôt que les dates évoquées jusqu'ici (18 avril et 2 mai). Dans plusieurs territoires d'outre-mer, comme la Guadeloupe, la Martinique, la Guyane ou la Polynésie française, on votera la veille, le samedi, à cause du décalage horaire. Ces dates doivent encore être fixées officiellement par un décret de convocation des électeurs, que le gouvernement doit publier au plus tard dix semaines avant le scrutin, donc d'ici la fin janvier.",
-          "why": "En France, c'est le pouvoir exécutif qui fixe la date de la présidentielle, dans une période encadrée par la Constitution (entre 20 et 35 jours avant la fin du mandat du président en place). Tant que le décret n'est pas publié, la date reste une annonce.",
-          "source": "LCP - https://lcp.fr/actualites/presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-annonce-l-elysee ; France 24 - https://www.france24.com/fr/france/20261225-pr%C3%A9sidentielle-2027-l-%C3%A9lection-avanc%C3%A9e-d-une-semaine-projet-d-attentat-contre-lfi-le-r%C3%A9cap-hebdo"
+          "headline": "Frappe américaine à Cuba : Emmanuel Macron parle d'une « violation du droit international » et appelle à la retenue",
+          "body": "Emmanuel Macron a réagi lundi sur le réseau X à la frappe américaine contre Cuba : selon lui, l'action a été menée en violation du droit international, et il dit espérer que les États-Unis feront preuve de retenue. Il a aussi appelé les autorités de La Havane à répondre aux aspirations des Cubains en matière de liberté. Le ministère des Affaires étrangères a exprimé sa « grave préoccupation » et dit que la priorité est la désescalade, c'est-à-dire faire baisser la tension.",
+          "why": "En France, la politique étrangère est d'abord l'affaire du président de la République. Tu vois aussi comment un pays peut critiquer un allié : Paris conteste la méthode de Washington sans pour autant soutenir le gouvernement cubain.",
+          "source": "Europe 1 - https://www.europe1.fr/politique/frappes-americaines-a-cuba-macron-deplore-une-action-menee-en-violation-du-droit-international-1264579 ; Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/principales-reactions-aux-frappes-americaines-sur-cuba-fc98fa8f0e81db2ae1b5a26e6f0ce87e"
         },
         {
-          "headline": "Budget 2027 : le gouvernement met davantage d'argent de côté dans les ministères, l'opposition proteste",
-          "body": "Une circulaire (une consigne écrite envoyée aux administrations) du ministre des Comptes publics, David Amiel, relève de 5,5 % à 6,5 % la part des crédits des ministères, hors salaires, qui est gelée en 2027, c'est-à-dire mise en réserve sans pouvoir être dépensée pour l'instant. Selon France Info, cela représente près de deux milliards d'euros gelés en plus. Le texte demande aussi de reporter après la présidentielle les grandes décisions de dépense. Le président de la commission des finances de l'Assemblée, Éric Coquerel (LFI), dénonce une « annonce en catimini » qui modifie selon lui le budget voté. Le budget lui-même attend toujours la décision du Conseil constitutionnel : aucune n'apparaît dans les sources consultées ce matin.",
-          "why": "Le Parlement vote un plafond de dépenses, mais le gouvernement garde la main sur leur exécution : il peut bloquer une partie des crédits par précaution. L'opposition y voit une façon de changer le budget sans nouveau vote ; le gouvernement, un moyen de tenir son objectif de déficit.",
-          "source": "LCP - https://lcp.fr/actualites/budget-2027-le-gouvernement-renforce-le-gel-des-credits-des-ministeres-avant-l-election ; France Info - https://www.franceinfo.fr/economie/budget/dans-son-budget-2027-le-gouvernement-impose-un-gel-de-pres-de-deux-milliards-d-euros-supplementaires-aux-ministeres_8341271.html ; Europe 1 - https://www.europe1.fr/economie/budget-2027-le-gouvernement-renforce-le-gel-de-credits-avant-la-presidentielle-1263185"
+          "headline": "Cuba s'invite dans la campagne présidentielle : plusieurs candidats demandent à Paris d'agir à l'ONU",
+          "body": "Plusieurs candidats à la présidentielle de 2027 ont réagi à la frappe américaine, dont Raphaël Glucksmann, Édouard Philippe, Jean-Luc Mélenchon et Marine Le Pen. Édouard Philippe a demandé que la France saisisse le Conseil de sécurité de l'ONU, l'organe chargé de la paix dans le monde, où la France a un siège permanent. Marine Le Pen a estimé que la France devait condamner les frappes, tout en ajoutant que cela n'excuse pas le régime cubain. Le Parti communiste a lui aussi demandé à Emmanuel Macron de saisir le Conseil de sécurité.",
+          "why": "À moins de quatre mois du vote, un événement international oblige chaque candidat à dire quelle diplomatie il mènerait. Ici, des camps opposés sur presque tout critiquent la même opération, mais avec des arguments différents.",
+          "source": "Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/principales-reactions-aux-frappes-americaines-sur-cuba-fc98fa8f0e81db2ae1b5a26e6f0ce87e ; Europe 1 - https://www.europe1.fr/international/en-direct-frappes-americaines-cuba-annonce-rompre-ses-relations-diplomatiques-avec-les-etats-unis-1264447"
         },
         {
-          "headline": "Campagne présidentielle : ce qu'il faut retenir de la semaine de Noël",
-          "body": "Dans son récapitulatif publié le 25 décembre, France 24 relève plusieurs faits de campagne. La France insoumise reproche au ministre de l'Intérieur, Laurent Nuñez, de ne pas l'avoir informée d'un projet d'attentat qui aurait visé son siège, envisagé par deux jeunes hommes arrêtés en novembre ; le ministre répond que les cibles étaient nombreuses et de tous les bords politiques, et Marine Le Pen dit que des membres du RN étaient aussi visés. Édouard Philippe, en difficulté dans les sondages, assure que rien n'est joué. L'écologiste Delphine Batho dit avancer dans la collecte de ses parrainages.",
-          "why": "Pour être candidat à la présidentielle, il faut réunir 500 parrainages, c'est-à-dire les signatures de 500 élus (maires, députés, sénateurs…). La sécurité des partis et des candidats pendant la campagne relève du ministère de l'Intérieur.",
-          "source": "France 24 - https://www.france24.com/fr/france/20261225-pr%C3%A9sidentielle-2027-l-%C3%A9lection-avanc%C3%A9e-d-une-semaine-projet-d-attentat-contre-lfi-le-r%C3%A9cap-hebdo ; France 24 - https://www.france24.com/fr/france/20261221-projet-d-attentat-le-ministre-de-l-int%C3%A9rieur-nu%C3%B1ez-accus%C3%A9-par-lfi-de-minimiser-les-menaces"
-        }
-      ]
-    },
-    {
-      "code": "SRB",
-      "items": [
-        {
-          "headline": "La Serbie vote pour élire son président, deux semaines après des explosions mortelles dans une usine",
-          "body": "Plus de 6,4 millions d'électeurs sont appelés aux urnes ce dimanche 27 décembre, dans environ 8 300 bureaux de vote. Le parti au pouvoir, le SNS, ne présente pas de candidat ; Radomir Saicic, soutenu par le mouvement étudiant, est donné favori par les agences de presse. Les premiers résultats sont attendus après 21 heures. La campagne a été marquée par les explosions du 12 décembre à l'usine d'explosifs Prva Iskra, à Baric : 20 morts et plus de 1 700 blessés. Les autorités serbes n'ont pas donné de cause. Selon l'agence AP, des services de renseignement occidentaux soupçonnent un sabotage russe, ce que Moscou dément ; Donald Trump a mis ce soupçon en doute.",
-          "why": "Un événement dramatique juste avant un vote peut peser sur une campagne. Quand la cause d'une catastrophe n'est pas établie, plusieurs versions circulent : il faut distinguer ce que disent les autorités du pays, ce qu'avancent des sources anonymes et ce que répond l'État mis en cause.",
-          "source": "France 24 - https://france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign ; AP (via ABC News) - https://abcnews.com/International/wireStory/serbia-votes-presidential-election-wake-deadly-factory-blasts-139192629 ; NBC News - https://www.nbcnews.com/world/europe/-russia-trump-questions-cause-deadly-serbia-blasts-rcna616391"
-        }
-      ]
-    },
-    {
-      "code": "UKR",
-      "items": [
-        {
-          "headline": "Ukraine : missiles et 73 drones dans la nuit qui a suivi la trêve de Noël, aucune prolongation",
-          "body": "Selon l'armée de l'air ukrainienne, la Russie a lancé des missiles balistiques et 73 drones dans la nuit de vendredi à samedi, juste après la fin de la trêve de 48 heures ; 56 drones auraient été abattus. À Kiev, une personne a été tuée et 13 blessées, et une partie de la ville a été privée d'eau. Cette trêve était, selon la chaîne NBC, la première de trois pauses prévues pendant les fêtes, et l'espoir de la voir prolongée ne s'est pas réalisé. L'état-major ukrainien compte 7 383 violations russes pendant la trêve ; la Russie accuse l'Ukraine de plus de 3 000 violations. Les discussions menées par les États-Unis n'ont pas abouti à un cessez-le-feu.",
-          "why": "Une trêve courte ne règle pas les désaccords de fond, ici les territoires et les garanties de sécurité. Les chiffres de violations sont ceux de chaque armée : ils servent aussi à faire porter à l'autre la responsabilité de l'échec.",
-          "source": "NBC News - https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462 ; CBS News - https://cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks ; CBC - https://www.cbc.ca/news/world/russia-strikes-ukraine-finland-airspace-9.7474971"
-        }
-      ]
-    },
-    {
-      "code": "ESP",
-      "items": [
-        {
-          "headline": "Espagne : le roi ouvre lundi ses consultations, Alberto Núñez Feijóo sera reçu en dernier mardi",
-          "body": "Felipe VI commence lundi 28 décembre à recevoir les partis représentés au Parlement. Mardi, il verra Santiago Abascal (Vox) à 10 heures, puis Francina Armengol à 11 heures et enfin Alberto Núñez Feijóo, chef du Parti populaire (droite), à midi. Selon la presse espagnole, M. Feijóo arrive sans accord de programme conclu avec Vox, qui promet pourtant de voter pour lui. Il compterait sur 186 députés : 132 de son parti, 52 de Vox et 2 de l'alliance UPN-PP. Il situe son investiture dans la semaine du 11 janvier.",
-          "why": "Pour devenir chef du gouvernement en Espagne, il faut d'abord être proposé par le roi, puis obtenir la majorité des 350 députés, soit 176 voix au premier vote. Un parti peut apporter ses voix sans que l'accord sur le programme ou sur les ministres soit bouclé.",
-          "source": "Europa Press (via Infobae) - https://www.infobae.com/america/agencias/2026/12/27/el-rey-abre-manana-la-ronda-de-consultas-con-los-partidos-politicos-para-la-investidura-de-feijoo/ ; elDiario.es - https://www.eldiario.es/politica/felipe-vi-convoca-ronda-consultas-investidura-28-29-diciembre-acuerdo-ahora-pp-vox_1_13757336.html ; Demócrata - https://www.democrata.es/politica/felipe-vi-inicia-el-lunes-las-consultas-para-proponer-candidato-a-la-investidura/"
-        }
-      ]
-    },
-    {
-      "code": "USA",
-      "items": [
-        {
-          "headline": "États-Unis : Donald Trump dit qu'il signera la loi sur les puces, mais que « les détails » dépendent de lui",
-          "body": "Le Congrès a voté sans aucune voix contre (331 à 0 à la Chambre des représentants, unanimité au Sénat) une loi qui limite la vente à la Chine des puces électroniques les plus avancées, utilisées pour l'intelligence artificielle. Après plusieurs jours d'hésitation, Donald Trump a déclaré le 24 décembre qu'il la signerait, en ajoutant que beaucoup de détails de son application relèvent du président. Les articles consultés ne signalent pas encore de signature. Cette loi arrive la même semaine que la prolongation de la trêve commerciale avec Pékin jusqu'en juillet 2027.",
-          "why": "Aux États-Unis, le président a dix jours pour signer une loi votée par le Congrès ou y mettre son veto. Même une fois la loi signée, c'est son administration qui l'applique, ce qui lui laisse une marge sur la manière de le faire.",
-          "source": "The Washington Post - https://www.washingtonpost.com/politics/2026/12/24/trump-says-hell-sign-chip-export-bill-suggests-hell-limit-it/ ; NPR - https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips ; The Hill - https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/"
+          "headline": "Gouvernement : Sébastien Lecornu sonderait ses ministres en vue d'un remaniement, « rien n'est arrêté » selon Matignon",
+          "body": "Selon le Journal du dimanche du 27 décembre, le Premier ministre Sébastien Lecornu appelle ses ministres un par un pour connaître leurs intentions, avec l'idée d'un gouvernement plus petit pour les derniers mois du mandat. Les ministres qui veulent rejoindre une campagne présidentielle pourraient partir. Matignon, les services du Premier ministre, répond que « rien n'est arrêté ». Par ailleurs, Sébastien Lecornu passera le réveillon du 31 décembre en Guyane, auprès des militaires qui luttent contre l'orpaillage illégal (la recherche d'or sans autorisation).",
+          "why": "Un remaniement, c'est un changement de ministres sans changer de Premier ministre. Il est décidé par le président sur proposition du Premier ministre, et il sert souvent à adapter l'équipe à une nouvelle période politique, ici la campagne.",
+          "source": "Entrevue (d'après le JDD) - https://entrevue.fr/politique/lecornu-sonderait-ses-ministres-avant-un-remaniement-matignon-affirme/ ; France 24 (AFP) - https://france24.com/fr/info-en-continu/20261227-lecornu-en-guyane-le-31-d%C3%A9cembre-aupr%C3%A8s-des-militaires-qui-luttent-contre-l-orpaillage-ill%C3%A9gal"
         }
       ]
     },
@@ -74,10 +30,82 @@
       "code": "CUB",
       "items": [
         {
-          "headline": "Cuba : un navire de guerre américain aperçu près de l'île, Donald Trump dit vouloir trancher « dans les prochaines semaines »",
-          "body": "Un navire de la marine américaine, l'USS Hershel « Woody » Williams, a été filmé jeudi au large de la pointe est de Cuba. Le Pentagone parle d'« exercices d'entraînement » dans les Caraïbes. Donald Trump a déclaré qu'il déciderait dans les deux prochaines semaines environ si une opération militaire contre Cuba est nécessaire ; il affirme que l'île ne peut pas détenir d'armes offensives menaçant les États-Unis. Des analystes cités par Al Jazeera jugent le risque d'une action « très réel », d'autres y voient une démonstration de force. Trinité-et-Tobago a annoncé le retrait de ses diplomates de La Havane, une décision que Cuba qualifie d'injustifiée. Cuba dit avoir renforcé ses préparatifs de défense.",
-          "why": "Déplacer des navires près d'un pays est un moyen de pression classique entre États : cela peut préparer une attaque ou seulement chercher à impressionner. Le retrait de diplomates est, lui, un signal de dégradation des relations entre deux pays.",
-          "source": "Al Jazeera - https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow ; Al Jazeera - https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios ; ABC News - https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986 ; 1News - https://www.1news.co.nz/2026/12/27/fears-grow-of-us-strike-on-cuba-as-warship-seen-planes-sent-to-florida/"
+          "headline": "Les États-Unis frappent des installations militaires dans le port de La Havane",
+          "body": "Dans la nuit de dimanche à lundi, les États-Unis ont frappé une installation militaire et un chantier naval dans le port de La Havane. Donald Trump a parlé d'une « frappe de précision » destinée à détruire un programme cubain de drones et de missiles, et a prévenu qu'une riposte de Cuba entraînerait une attaque « beaucoup plus puissante ». Le président cubain Miguel Díaz-Canel a répondu que son pays n'a pas d'armes offensives, a dénoncé un « faux prétexte » et a fait état d'un blessé et d'un petit incendie. Il dit vouloir éviter l'escalade tout en se réservant le droit de se défendre.",
+          "why": "Les deux gouvernements donnent deux récits opposés du même événement : menace à éliminer pour Washington, agression injustifiée pour La Havane. En droit international, l'usage de la force contre un autre État n'est permis qu'en cas de légitime défense ou avec l'accord du Conseil de sécurité de l'ONU.",
+          "source": "Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/principales-reactions-aux-frappes-americaines-sur-cuba-fc98fa8f0e81db2ae1b5a26e6f0ce87e ; NBC News - https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710 ; Al Jazeera - https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba"
+        },
+        {
+          "headline": "Cuba annonce rompre ses relations diplomatiques avec les États-Unis",
+          "body": "Le ministre cubain des Affaires étrangères, Bruno Rodríguez, a annoncé lundi à La Havane que Cuba rompt ses relations diplomatiques avec les États-Unis. Le gouvernement cubain dément aussi tout contact avec Washington « avant, pendant et après » l'attaque, alors que la partie américaine affirme le contraire. L'ambassade des États-Unis a demandé à ses ressortissants sur l'île de se mettre à l'abri.",
+          "why": "Rompre les relations diplomatiques, c'est fermer les ambassades et cesser les échanges officiels directs entre deux États. C'est l'un des gestes les plus forts qu'un pays puisse faire sans recourir aux armes.",
+          "source": "France Info - https://www.franceinfo.fr/monde/cuba/les-etats-unis-ont-lance-une-frappe-de-precision-contre-cuba-annonce-donald-trump_8346746.html ; L'Avenir - https://www.lavenir.net/actu/monde/2026/12/28/cuba-annonce-rompre-ses-relations-diplomatiques-avec-les-etats-unis-apres-lattaque-americaine-du-cote-de-la-havane-MVRABDLOQVGMHGYLHVBWH5FCFQ/"
+        }
+      ]
+    },
+    {
+      "code": "USA",
+      "items": [
+        {
+          "headline": "Frappe sur Cuba : des élus des deux partis reprochent à Donald Trump de ne pas avoir demandé l'accord du Congrès",
+          "body": "Au Congrès, le Parlement américain, la frappe divise. Côté démocrate, le sénateur Chuck Schumer et l'élue Pramila Jayapal contestent sa légalité, et d'autres demandent un vote pour limiter les pouvoirs de guerre du président. Côté républicain, les sénateurs Mike Lee et Bill Cassidy demandent des explications ou estiment qu'une attaque préventive doit être approuvée par le Congrès, tandis que l'élu Carlos Gimenez, né à Cuba, défend l'opération. Donald Trump affirme que son gouvernement a prévenu le Congrès juste avant la frappe. Les démocrates prendront le contrôle des deux chambres dans moins d'une semaine.",
+          "why": "Aux États-Unis, la Constitution donne au Congrès le pouvoir de déclarer la guerre, mais le président commande l'armée. Une loi de 1973 sur les pouvoirs de guerre permet aux parlementaires de voter pour faire cesser une opération : c'est ce bras de fer qui s'ouvre.",
+          "source": "Axios - https://www.axios.com/2026/12/28/trump-cuba-strikes-congress-reactions ; NBC News - https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709"
+        }
+      ]
+    },
+    {
+      "code": "SRB",
+      "items": [
+        {
+          "headline": "Serbie : Radomir Saičić, candidat soutenu par le mouvement étudiant, élu président avec près de 85 % des voix",
+          "body": "Radomir Saičić, professeur de chimie de 65 ans soutenu par la liste issue du mouvement étudiant, a remporté dimanche l'élection présidentielle. Selon la commission électorale, il obtient 84,75 % des voix sur près de 98 % des bureaux dépouillés, loin devant le socialiste Ivica Dačić (8,5 %). La participation est faible, autour de 33 %, car le parti de l'ancien président Aleksandar Vučić avait appelé à ne pas participer. Radomir Saičić n'a pas encore pris ses fonctions : en attendant, c'est le président du Parlement qui assure l'intérim.",
+          "why": "En Serbie, le président a peu de pouvoirs : c'est le gouvernement, dirigé par le Premier ministre, qui décide. Un score très élevé avec une faible participation se lit donc avec prudence : quand un grand parti boycotte, ses électeurs ne sont pas comptés.",
+          "source": "RTÉ - https://www.rte.ie/news/world/2026/1228/1604147-serbian-presidential-election/ ; Al Jazeera - https://www.aljazeera.com/news/2026/12/28/who-is-radomir-saicic-serbias-new-president ; Le Temps - https://www.letemps.ch/en/world/europe/in-serbia-radomir-saicic-wins-a-landslide-in-a-presidential-election-marked-by-low-turnout"
+        }
+      ]
+    },
+    {
+      "code": "ESP",
+      "items": [
+        {
+          "headline": "Espagne : le roi commence ses consultations, cinq partis refusent de s'y rendre",
+          "body": "Le roi Felipe VI a commencé lundi à recevoir les partis représentés au Parlement, après les élections du 29 novembre. Les entretiens se terminent mardi avec Santiago Abascal (Vox, droite radicale), Francina Armengol (PSOE, socialistes) puis Alberto Núñez Feijóo (PP, droite). Cinq partis indépendantistes ou régionalistes, dont ERC, Junts et EH Bildu, ont refusé de venir. Alberto Núñez Feijóo dit pouvoir compter sur 186 députés (133 PP, 52 Vox, 1 UPN), soit dix de plus que la majorité absolue, mais le PP et Vox n'ont pas encore d'accord de programme. Le PP espère un vote d'investiture la semaine du 11 janvier.",
+          "why": "En Espagne, le roi ne choisit pas librement le chef du gouvernement : il consulte les partis puis propose le candidat qui a le plus de chances d'obtenir la confiance des députés. C'est le vote d'investiture au Congrès qui décide.",
+          "source": "Euronews - https://es.euronews.com/2026/12/28/felipe-vi-inicia-la-ronda-de-consultas-para-la-investidura-de-feijoo"
+        }
+      ]
+    },
+    {
+      "code": "DEU",
+      "items": [
+        {
+          "headline": "Allemagne : Berlin dit ne pas avoir vu de preuves suffisantes pour justifier la frappe américaine sur Cuba",
+          "body": "Le porte-parole du gouvernement allemand, Stefan Kornelius, a déclaré lundi que l'Allemagne n'a pas vu, à ce stade, d'éléments suffisants pour justifier la frappe américaine au regard du droit international. Berlin attend des explications de Washington.",
+          "why": "Tu vois ici le langage diplomatique entre alliés : l'Allemagne ne condamne pas directement les États-Unis, mais elle leur demande de prouver que leur action était légale.",
+          "source": "Al Jazeera - https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba"
+        }
+      ]
+    },
+    {
+      "code": "UKR",
+      "items": [
+        {
+          "headline": "Ukraine : Kiev dit avoir frappé une usine de missiles en Russie avec ses propres missiles balistiques",
+          "body": "Volodymyr Zelensky a annoncé dimanche que l'Ukraine a frappé l'usine Elektrodetal, à Briansk en Russie, qui fabrique selon lui des pièces de missiles, en utilisant pour la première fois uniquement des missiles balistiques ukrainiens. Samedi, des attaques russes ont fait plusieurs morts dans le pays selon les autorités régionales, et privé de chauffage au moins 3 000 immeubles à Kiev selon le président ukrainien. Il s'attend à une attaque « massive » avant le Nouvel An. Deux autres courtes trêves sont prévues autour du Nouvel An et du Noël orthodoxe ; Moscou a refusé de prolonger la première.",
+          "why": "Fabriquer ses propres missiles permet à l'Ukraine de frapper en Russie sans dépendre de l'autorisation des pays qui lui fournissent des armes. Les trêves courtes, elles, montrent qu'un arrêt limité des combats ne vaut pas accord de paix.",
+          "source": "Yahoo Actualités (The Independent) - https://uk.news.yahoo.com/ukraine-russia-war-latest-zelensky-064717579.html"
+        }
+      ]
+    },
+    {
+      "code": "RUS",
+      "items": [
+        {
+          "headline": "Russie : Sergueï Lavrov refuse un cessez-le-feu permanent en Ukraine ; Moscou qualifie la frappe sur Cuba d'« acte d'agression »",
+          "body": "Dans un entretien de fin d'année à l'agence russe TASS publié lundi, le ministre des Affaires étrangères Sergueï Lavrov a dit que la Russie n'acceptera pas un cessez-le-feu sans limite de durée en Ukraine, et qu'une paix aux conditions de Moscou serait « fatale » pour le pouvoir de Volodymyr Zelensky. Par ailleurs, Iouri Ouchakov, conseiller diplomatique de Vladimir Poutine, a qualifié la frappe américaine sur Cuba d'« acte d'agression » qui pourrait peser « dans une certaine mesure » sur les relations entre Moscou et Washington.",
+          "why": "Un cessez-le-feu arrête les combats sans régler le fond du conflit. La Russie dit vouloir d'abord un accord sur ses conditions, alors que l'Ukraine et ses alliés demandent d'abord l'arrêt des combats : c'est l'un des blocages des négociations.",
+          "source": "The Tribune (ANI) - https://www.tribuneindia.com/news/kyiv-peace-agreement/solid-peace-would-be-fatal-for-zelenskyy-lavrov-says-as-moscow-rejects-permanent-ceasefire ; Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/principales-reactions-aux-frappes-americaines-sur-cuba-fc98fa8f0e81db2ae1b5a26e6f0ce87e"
         }
       ]
     },
@@ -85,10 +113,10 @@
       "code": "ISR",
       "items": [
         {
-          "headline": "Israël : une manifestation de partisans de Benyamin Nétanyahou tourne à l'affrontement avec la police à Tel-Aviv",
-          "body": "Samedi 26 décembre, des partisans de l'ancien Premier ministre ont forcé des barrières et bloqué l'autoroute Ayalon, à Tel-Aviv, où des feux ont été allumés et des objets lancés sur les policiers. Plus de 2 000 agents étaient déployés. La police fait état d'au moins 31 policiers blessés et d'une centaine d'arrestations ; d'autres médias donnent des bilans différents. Benyamin Nétanyahou a dit à la foule que les manifestations continueront jusqu'à la chute du gouvernement, tout en demandant de ne pas s'en prendre aux policiers. Le Premier ministre Gadi Eisenkot a condamné les violences et promis une réponse ferme ; le ministre de la Sécurité publique, Yair Golan, accuse M. Nétanyahou de les encourager.",
-          "why": "Dans une démocratie, l'opposition peut contester le gouvernement dans la rue, mais la violence est interdite. Un gouvernement qui ne dispose que d'une courte majorité au Parlement est plus exposé à ce type de pression.",
-          "source": "Reuters (via CNBC) - https://www.cnbc.com/2026/12/27/pro-netanyahu-protesters-clash-with-israeli-police-set-fires.html ; AP (via PBS) - https://www.pbs.org/newshour/world/israels-prime-minister-condemns-anti-government-protest-that-turned-violent ; Times of Israel - https://timesofisrael.com/liveblog-december-27-2026"
+          "headline": "Israël : après les heurts de Tel-Aviv, le Premier ministre Gadi Eisenkot promet une « main ferme »",
+          "body": "Samedi soir à Tel-Aviv, des dizaines de milliers de partisans de l'ancien Premier ministre Benyamin Nétanyahou, qui les avait appelés à descendre dans la rue contre le nouveau gouvernement, ont bloqué pendant des heures la principale autoroute. La police dit avoir arrêté plus de 100 personnes et fait état de jets de pierres et d'une voiture de police incendiée ; les secours ont pris en charge plus de 70 blessés, dont 23 policiers. Le Premier ministre Gadi Eisenkot a promis de répondre avec une « main ferme » aux violences.",
+          "why": "Dans une démocratie, perdre le pouvoir ne retire pas le droit de manifester contre le nouveau gouvernement. La question posée ici est celle de la limite entre manifestation et violence, et de la réponse que l'État y apporte.",
+          "source": "PBS NewsHour (AP) - https://www.pbs.org/newshour/world/eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-middle-east-news"
         }
       ]
     },
@@ -96,10 +124,10 @@
       "code": "PSE",
       "items": [
         {
-          "headline": "Gaza : huit morts dans des frappes israéliennes samedi, selon la Défense civile",
-          "body": "La Défense civile de Gaza, un service de secours placé sous l'autorité du Hamas, rapporte que des frappes israéliennes ont tué huit personnes samedi 26 décembre, dont un enfant ; d'autres médias parlent de neuf morts, et le Hamas dit qu'un de ses responsables a été tué. L'armée israélienne confirme avoir visé des combattants. Ces chiffres n'ont pas été vérifiés de façon indépendante. Chaque camp accuse l'autre de violer le cessez-le-feu d'octobre 2025. Le « Conseil de la paix », l'instance internationale chargée de l'après-guerre, lie le retrait israélien et la reconstruction au désarmement du Hamas ; le Hamas lui reproche de ne parler que des armes et pas des frappes.",
-          "why": "Un cessez-le-feu peut rester officiellement en vigueur alors que des frappes continuent : tout dépend de qui est chargé de le faire respecter et de ce que chaque camp considère comme une violation.",
-          "source": "CBC - https://www.cbc.ca/news/world/israeli-strikes-gaza-9.7475012 ; The New Arab - https://www.newarab.com/news/israeli-strikes-gaza-kill-eight-people ; Arab News - https://www.arabnews.com/middle-east/israeli-strikes-in-gaza-kill-nine-including-child-hamas-says-official-killed-3017848"
+          "headline": "Gaza : de nouvelles frappes israéliennes malgré le cessez-le-feu, 1 844 morts depuis octobre 2025 selon le ministère de la Santé",
+          "body": "L'armée israélienne a indiqué que ses frappes dans la bande de Gaza ont tué neuf Palestiniens, dont un enfant ; le ministre de la Défense Avigdor Liberman parle d'une trentaine de « terroristes » tués. Le ministère de la Santé de Gaza compte 1 844 morts depuis le cessez-le-feu d'octobre 2025, dont au moins 80 depuis l'arrivée de Gadi Eisenkot au pouvoir. Le personnel d'un hôpital du centre de Gaza rapporte qu'une fillette a été tuée par balle ; l'armée israélienne dit ne pas avoir connaissance de ce fait.",
+          "why": "Chaque camp publie ses propres chiffres et sa propre description des victimes. Retiens qui affirme quoi : c'est la seule façon de lire correctement les bilans d'un conflit.",
+          "source": "ABC News (Australie) - https://www.abc.net.au/news/2026-12-28/israel-launches-fresh-wave-of-strikes-on-lebanon/107539456 ; PBS NewsHour (AP) - https://www.pbs.org/newshour/world/eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-middle-east-news"
         }
       ]
     },
@@ -107,21 +135,10 @@
       "code": "LBN",
       "items": [
         {
-          "headline": "Liban : frappes israéliennes dans la Bekaa au lendemain de la mort d'un chef militaire du Hezbollah",
-          "body": "Dimanche 27 décembre, deux frappes aériennes israéliennes ont touché un immeuble à Nabi Chit, dans la plaine de la Bekaa (est du pays), selon trois sources de sécurité citées par l'agence Reuters. L'armée israélienne, qui dit que le bâtiment servait au Hezbollah, avait demandé aux habitants de s'éloigner d'au moins 300 mètres. La veille, Israël avait tué un haut commandant militaire du Hezbollah au sud de Beyrouth. Le président libanais, Joseph Aoun, dénonce une « escalade dangereuse » et une violation de la souveraineté du Liban, malgré le cessez-le-feu conclu en juin. À Beyrouth, des partisans du Hezbollah ont repris samedi leurs manifestations contre le gouvernement en bloquant des routes menant à l'aéroport.",
-          "why": "Le gouvernement libanais est pris entre deux pressions : les frappes d'Israël, qu'il conteste par la voie diplomatique, et la contestation du Hezbollah dans la rue. Protester contre une violation de souveraineté est le premier recours d'un État qui ne veut pas répondre par les armes.",
-          "source": "Reuters (via US News) - https://www.usnews.com/news/world/articles/2026-12-27/israeli-airstrikes-hit-lebanons-eastern-bekaa-valley-security-sources-say ; Cyprus Mail - https://cyprus-mail.com/2026/12/27/israeli-airstrikes-hit-hezbollah-stronghold-in-lebanon ; Daily Sabah - https://www.dailysabah.com/world/mid-east/israel-strikes-bekaa-valley-day-after-killing-hezbollah-commander"
-        }
-      ]
-    },
-    {
-      "code": "IRQ",
-      "items": [
-        {
-          "headline": "Irak : forces en alerte maximale après les menaces d'une milice près de l'ambassade américaine",
-          "body": "Samedi 26 décembre, la milice Kataëb Hezbollah, soutenue par l'Iran, a demandé aux habitants de s'éloigner de l'ambassade des États-Unis à Bagdad et a menacé des partenaires d'affaires du Premier ministre, Ali al-Zaidi. Le gouvernement a placé l'armée et la police en alerte maximale et déployé des forces dans la capitale ; une source de sécurité évoque des arrestations de responsables de la milice. La veille, celle-ci avait dit avoir visé une base américaine au Koweït. Dimanche, selon le journal The National, Kataëb Hezbollah a ordonné à ses combattants de suspendre leurs actions pendant qu'une médiation est en cours.",
-          "why": "En Irak, des groupes armés liés à l'Iran existent à côté de l'armée officielle. L'État doit à la fois protéger les ambassades étrangères, comme le droit international l'y oblige, et éviter un affrontement direct avec ces milices.",
-          "source": "CBC - https://www.cbc.ca/news/world/iraq-hezbollah-threat-us-embassy-9.7475004 ; The National - https://www.thenationalnews.com/news/mena/2026/12/27/kataib-hezbollah-orders-fighters-to-stand-down-as-mediation-efforts-under-way-after-us-embassy-threat/ ; The Spokesman-Review - https://www.spokesman.com/stories/2026/dec/26/iraq-puts-security-forces-on-highest-alert-after-m/"
+          "headline": "Liban : nouvelle vague de frappes israéliennes dans l'est, le président Joseph Aoun dénonce une « escalade dangereuse »",
+          "body": "Après avoir tué samedi le chef militaire du Hezbollah près de Beyrouth, Israël a mené de nouvelles frappes dans l'est du Liban, notamment sur deux immeubles à Nabi Chit, dans la plaine de la Bekaa, après un ordre d'évacuation. La défense civile libanaise fait état de deux secouristes blessés. Le président libanais Joseph Aoun a dénoncé une « escalade dangereuse » et une violation de la souveraineté du Liban. Côté israélien, le ministre de la Défense Avigdor Liberman a déclaré que l'époque où Israël attendait que l'ennemi frappe en premier est terminée.",
+          "why": "Le Hezbollah est à la fois un parti politique libanais et un groupe armé soutenu par l'Iran. L'État libanais, qui a interdit ses activités militaires, se retrouve à protester contre des frappes visant un groupe qu'il ne contrôle pas.",
+          "source": "ABC News (Australie) - https://www.abc.net.au/news/2026-12-28/israel-launches-fresh-wave-of-strikes-on-lebanon/107539456 ; France 24 - https://www.france24.com/en/middle-east/20261228-live-explosions-in-south-beirut-caused-by-factory-chemical-reaction-hezbollah-says"
         }
       ]
     },
@@ -129,10 +146,10 @@
       "code": "IRN",
       "items": [
         {
-          "headline": "Iran : le chef du nucléaire promet de poursuivre le programme « plus fort qu'avant »",
-          "body": "Mohammad Eslami, qui dirige l'Organisation iranienne de l'énergie atomique, a déclaré aux médias d'État que les activités nucléaires du pays se poursuivront « plus fort qu'avant », sans ralentissement de leur rythme ni de leur ampleur. Il ajoute que les inspecteurs de l'AIEA, l'agence de l'ONU qui contrôle les installations nucléaires, ne pourront retourner sur les sites bombardés par les États-Unis et Israël qu'une fois des règles d'inspection convenues et la sécurité des lieux garantie. Il reproche à la direction de l'agence sa réaction à ces frappes.",
-          "why": "Le contrôle du nucléaire repose sur des inspections acceptées par l'État concerné. Quand un pays en limite l'accès, les autres États ne peuvent plus vérifier ce qu'il fait, ce qui nourrit la méfiance des deux côtés.",
-          "source": "Arab News - https://www.arabnews.com/middle-east/iran-to-continue-nuclear-activities-stronger-than-before-nuclear-chief-says-3017909 ; Jerusalem Post - https://www.jpost.com/middle-east/iran-news/article-919469 ; Press TV - https://www.presstv.co.uk/Detail/2026/12/27/784183/iaea-inspections-of-bombed-nuclear-sites-require-agreed-protocols-iran-nuclear-chief"
+          "headline": "Iran : Téhéran dit ne pas négocier le transfert de son uranium enrichi à l'étranger",
+          "body": "Le chef de l'Organisation iranienne de l'énergie atomique, Mohammad Eslami, a déclaré dimanche que l'Iran n'a réduit ni le rythme ni l'ampleur de ses activités nucléaires et ne négocie pas l'envoi à l'étranger de son stock d'uranium enrichi. Le ministre des Affaires étrangères Abbas Araghchi a assuré que l'Iran reste engagé dans le traité de non-prolifération. Lundi, le porte-parole de la diplomatie iranienne, Esmaeil Baghaei, a vu dans la frappe américaine sur Cuba une preuve d'une approche américaine « hors la loi ».",
+          "why": "L'uranium enrichi peut servir à produire de l'électricité ou, à un niveau très élevé, une bombe. Le traité de non-prolifération autorise le nucléaire civil mais interdit l'arme : tout le désaccord porte sur la confiance et le contrôle.",
+          "source": "Iran International - https://www.iranintl.com/en/202612279874 ; 1news.az - https://1news.az/en/news/20261227090018440-Abbas-Araghchi-Iran-is-committed-to-the-peaceful-use-of-nuclear-energy-and-compliance-with-the-NPT ; Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/principales-reactions-aux-frappes-americaines-sur-cuba-fc98fa8f0e81db2ae1b5a26e6f0ce87e"
         }
       ]
     },
@@ -140,21 +157,10 @@
       "code": "SDN",
       "items": [
         {
-          "headline": "Soudan : Khartoum accuse l'Éthiopie d'« agression » après une attaque venue de la frontière, Addis-Abeba dément",
-          "body": "L'armée soudanaise affirme que des combattants des Forces de soutien rapide (FSR), le groupe paramilitaire qu'elle combat depuis 2023, ont attaqué ses positions dans l'État de Gedaref en venant du territoire éthiopien, avant d'être repoussés. Le poste-frontière de Gallabat a été fermé. Le 26 décembre, le ministère soudanais des Affaires étrangères a parlé d'une « déclaration de guerre » et exigé que l'Éthiopie cesse tout soutien aux FSR. L'Éthiopie nie être impliquée. Son Premier ministre, Abiy Ahmed, dit avoir averti les FSR de rester loin de la frontière, propose d'accueillir des pourparlers de paix et affirme soutenir l'unité du Soudan.",
-          "why": "Une guerre civile peut déborder sur les pays voisins quand un camp est accusé d'utiliser leur territoire. Accuser un État d'« agression » fait passer le conflit du plan intérieur au plan international.",
-          "source": "Al Jazeera - https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of ; Al Jazeera - https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia ; Sudan Tribune - https://sudantribune.com/article/322720 ; Addis Standard - https://addisstandard.com/breaking-pm-abiy-tells-rsf-to-stay-clear-of-ethiopia-as-sudan-border-tensions-escalate/"
-        }
-      ]
-    },
-    {
-      "code": "NGA",
-      "items": [
-        {
-          "headline": "Nigeria : à trois semaines de la présidentielle, la candidature d'Atiku Abubakar suspendue à une bataille judiciaire",
-          "body": "Le 23 décembre, la cour d'appel d'Abuja a confirmé l'annulation de la direction du parti d'opposition ADC conduite par David Mark, celle qui a investi Atiku Abubakar. Les médias nigérians ne s'accordent pas sur la portée de l'arrêt : certains écrivent qu'il annule sa candidature, d'autres que les juges ne se sont pas prononcés sur ce point. La commission électorale (INEC) dit ne pas avoir reçu la copie certifiée du jugement et n'avoir rien décidé ; le nom de M. Abubakar figure toujours sur son site. L'ADC annonce un recours devant la Cour suprême. Le vote est prévu le 16 janvier 2027.",
-          "why": "Un candidat est présenté par un parti : si la direction qui l'a désigné est jugée illégitime, sa candidature peut être contestée. Les tribunaux et la commission électorale ont alors un rôle décisif avant même le vote.",
-          "source": "Channels Television - https://www.channelstv.com/2026/12/25/adc-ruling-leaves-atikus-ballot-status-unresolved/ ; Vanguard - https://www.vanguardngr.com/2026/12/breaking-appeal-court-upholds-nullification-of-atikus-candidacy/ ; Naija News - https://www.naijanews.com/2026/12/27/no-decision-atikus-candidacy-inec/"
+          "headline": "Soudan : des milliers de civils fuient les combats près de l'Éthiopie, Khartoum rappelle son ambassadeur",
+          "body": "Des combats ont éclaté vendredi près de la ville frontalière de Gallabat, dans l'État de Gedaref. Selon l'armée soudanaise, des combattants des Forces de soutien rapide (FSR, le groupe paramilitaire qu'elle affronte depuis 2023) ont franchi la frontière depuis l'Éthiopie. Khartoum a qualifié l'Éthiopie d'« État agresseur », rappelé son ambassadeur à Addis-Abeba « pour consultation » et fermé le poste-frontière. L'Éthiopie rejette ces accusations et assure qu'elle empêchera toute attaque menée depuis son territoire. Des milliers de civils ont fui la zone.",
+          "why": "Rappeler son ambassadeur « pour consultation » est un signal de mécontentement fort, mais moins grave qu'une rupture des relations. Une guerre civile peut ainsi dégrader les rapports avec un pays voisin accusé d'aider l'un des camps.",
+          "source": "Boursorama (AFP) - https://boursorama.com/actualite-economique/actualites/soudan-des-milliers-de-personnes-fuient-les-combats-addis-abeba-a-nouveau-accuse-d-ingerence-59adeb4afacca126b9abcaefe32053a2 ; La Presse (AFP) - https://www.lapresse.ca/international/afrique/2026-12-27/soudan/des-milliers-de-personnes-fuient-les-combats-l-ethiopie-a-nouveau-accusee-d-ingerence.php"
         }
       ]
     },
@@ -162,10 +168,10 @@
       "code": "BGD",
       "items": [
         {
-          "headline": "Bangladesh : Sheikh Hasina sera « arrêtée immédiatement » si elle rentre lundi, prévient le procureur en chef",
-          "body": "À la veille du retour annoncé de l'ex-Première ministre, prévu lundi 28 décembre par le poste-frontière de Benapole, le procureur en chef Aminul Islam a déclaré dimanche que la loi oblige les autorités à l'arrêter dès son arrivée. Sheikh Hasina a été condamnée à mort en son absence pour crimes contre l'humanité ; elle rejette ce procès. Son parti, la Ligue Awami, appelle ses partisans à se rassembler à Jashore ; la police a compté 15 000 manifestants samedi dans le district de Faridpur. Des journalistes de l'AFP ont vu des véhicules militaires sur les routes menant à la frontière. L'Inde dit que la demande d'extradition du Bangladesh est en cours d'examen juridique.",
-          "why": "Une condamnation prononcée en l'absence de l'accusé (on dit « par contumace ») s'applique dès que la personne revient dans le pays. L'extradition, elle, est la remise d'une personne par un État à un autre : le pays d'accueil peut l'accepter ou la refuser.",
-          "source": "AFP (via Yahoo News) - https://www.yahoo.com/news/world/articles/ousted-pm-hasina-arrested-immediately-064644219.html ; Arab News - https://www.arabnews.com/world/hasina-will-be-arrested-immediately-if-she-returns-bangladesh-chief-prosecutor-3017896 ; Al Jazeera - https://aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence"
+          "headline": "Bangladesh : Sheikh Hasina se présente à la frontière indienne mais ne peut pas entrer dans le pays",
+          "body": "L'ancienne Première ministre Sheikh Hasina, 79 ans, en exil en Inde depuis 2024, est arrivée lundi au poste-frontière indien de Petrapole mais n'a pas pu passer côté bangladais, à Benapole. Elle affirme que le portail a été verrouillé et bloqué par des camions, et promet d'essayer « encore et encore ». Des jets de pierres ont été signalés côté bangladais. Elle a été condamnée à mort en son absence en novembre 2025 pour crimes contre l'humanité, une condamnation qu'elle rejette ; le procureur en chef Aminul Islam avait prévenu dimanche qu'elle serait arrêtée immédiatement. Le Premier ministre Tarique Rahman a réuni en urgence les partis.",
+          "why": "Une condamnation « par contumace » est prononcée en l'absence de l'accusé. Le retour d'une ancienne dirigeante condamnée pose une question à la fois judiciaire et politique : appliquer la décision de justice sans provoquer de violences entre partisans.",
+          "source": "Clash Report - https://clashreport.com/world/articles/sheikh-hasina-reaches-bangladesh-border-but-fails-to-cross-vows-new-bid-5zuv4u459hf ; Dawn (AFP) - https://www.dawn.com/news/2054130"
         }
       ]
     },
@@ -173,32 +179,54 @@
       "code": "MYS",
       "items": [
         {
-          "headline": "Malaisie : après une audience chez le roi, Zahid Hamidi annonce son retour au poste de vice-Premier ministre",
-          "body": "Une semaine après avoir retiré le soutien de sa coalition, le Barisan Nasional, au gouvernement d'Anwar Ibrahim, Ahmad Zahid Hamidi a déclaré dimanche, à l'issue d'une audience avec le roi, que tous les ministres de son camp reprendront leurs fonctions, lui compris comme vice-Premier ministre. Il affirme aussi que des élections législatives auront lieu d'ici juin 2027, soit plusieurs mois avant l'échéance prévue de février 2028, selon le média The Edge. Ces annonces viennent de M. Zahid ; les articles consultés ne citent pas de confirmation du Premier ministre.",
-          "why": "Dans une monarchie parlementaire, le roi peut servir de médiateur quand la coalition au pouvoir se déchire. Avancer la date des élections est une façon de sortir d'une crise en redonnant la parole aux électeurs.",
-          "source": "The Edge Malaysia - https://theedgemalaysia.com/node/831074 ; Media Selangor - https://mediaselangor.com/en/2026/12/414091"
+          "headline": "Malaisie : qui peut dissoudre le Parlement ? Le palais rappelle que c'est au Premier ministre de le demander",
+          "body": "Dimanche, le chef du parti Umno, Ahmad Zahid Hamidi, a affirmé que le roi avait décidé que les prochaines élections générales se tiendraient au plus tard en juin. Lundi, le Premier ministre Anwar Ibrahim a été reçu près de deux heures par le roi. Le palais a ensuite indiqué que le gouvernement reste en place tant que le Premier ministre n'a pas conseillé au roi de dissoudre le Parlement. Anthony Loke, dirigeant du parti DAP, membre de la coalition au pouvoir, a rappelé que seul le Premier ministre peut donner ce conseil.",
+          "why": "La Malaisie est une monarchie parlementaire : le roi signe la dissolution du Parlement, mais sur le conseil du Premier ministre. Cette règle protège le chef du gouvernement contre des alliés qui voudraient imposer la date des élections.",
+          "source": "Malay Mail - https://www.malaymail.com/news/malaysia/2026/12/28/only-pm-can-advise-king-on-dissolving-parliament-says-loke-after-zahids-ge16-remarks/248748"
         }
       ]
     },
     {
-      "code": "MMR",
+      "code": "CHN",
       "items": [
         {
-          "headline": "Birmanie : Min Aung Hlaing en Chine du 27 au 29 décembre, avant sa conférence de paix de février",
-          "body": "Le président birman, soutenu par l'armée, se rend en Chine de dimanche à mardi pour le sommet de la coopération Lancang-Mékong, à Guilin, coprésidé par le Premier ministre chinois Li Qiang et son homologue thaïlandais Anutin Charnvirakul. C'est sa deuxième visite en Chine depuis qu'il est devenu président cette année. Elle intervient juste après la pause de 36 heures des offensives de l'armée et avant la conférence de paix que le pouvoir veut organiser à Naypyidaw du 5 au 9 février. Aucun grand groupe d'opposition armée n'a annoncé y participer, d'après les articles consultés.",
-          "why": "La Chine, voisine et principal partenaire de la Birmanie, pèse sur le conflit birman. Pour un pouvoir contesté, être reçu à un sommet régional est aussi une manière de montrer qu'il est reconnu par d'autres États.",
-          "source": "Bangkok Post - https://www.bangkokpost.com/world/3378823/myanmar-leader-to-visit-china-ahead-of-peace-conference ; DVB - https://english.dvb.no/myanmar-regime-leader-to-visit-china-ahead-of-planned-peace-conference/ ; Reuters (via US News) - https://www.usnews.com/news/world/articles/2026-12-25/myanmars-military-backed-leader-to-visit-china-ahead-of-peace-conference"
+          "headline": "Chine : Pékin condamne la frappe sur Cuba et demande la fin du blocus",
+          "body": "La porte-parole du ministère chinois des Affaires étrangères, Mao Ning, a qualifié la frappe américaine de « grave violation du droit international » et de la souveraineté de Cuba. Pékin demande l'arrêt des opérations militaires et la fin du blocus imposé à l'île.",
+          "why": "La Chine s'appuie ici sur la Charte de l'ONU, le texte qui interdit en principe l'usage de la force entre États. Invoquer ce texte lui permet de critiquer Washington au nom de règles communes, et pas seulement de ses propres intérêts.",
+          "source": "Al Jazeera - https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba ; L'Avenir - https://www.lavenir.net/actu/monde/2026/12/28/lattaque-des-etats-unis-viole-le-droit-international-denonce-le-gouvernement-cubain-XOQENVJ4NVCBBJBWJ7F24Z2BRM/"
         }
       ]
     },
     {
-      "code": "JPN",
+      "code": "MEX",
       "items": [
         {
-          "headline": "Japon : Tokyo accepte de payer un montant record pour l'accueil des troupes américaines",
-          "body": "Le gouvernement de la Première ministre Sanae Takaichi a annoncé vendredi 25 décembre un accord avec Washington : le Japon versera 1 660 milliards de yens (environ 10 milliards de dollars) sur cinq ans, de 2027 à 2031, pour contribuer aux frais des quelque 55 000 soldats américains stationnés sur son sol. C'est plus de 50 % de plus que pour la période en cours (1 055 milliards de yens). Selon l'agence Jiji, l'administration Trump demandait environ 3 000 milliards. L'accord doit encore être signé et approuvé par le Parlement japonais.",
-          "why": "Une alliance militaire a un coût, et les alliés négocient qui paie quoi. Au Japon, un tel accord international doit être approuvé par le Parlement, et la dépense inscrite dans le budget.",
-          "source": "Japan Today - https://japantoday.com/category/politics/Japan-agrees-to-record-%C2%A51.66-trillion-in-U.S.-troop-hosting-payment ; Nippon.com (Jiji) - https://www.nippon.com/en/articles/-/59484"
+          "headline": "Mexique : Claudia Sheinbaum exige un « respect inconditionnel » de la souveraineté de Cuba",
+          "body": "La présidente mexicaine Claudia Sheinbaum a demandé lundi, sur le réseau X, un « respect inconditionnel » de la souveraineté de Cuba. La semaine précédente, elle s'était déjà opposée à toute intervention militaire américaine sur l'île et avait appelé au dialogue.",
+          "why": "La souveraineté, c'est le droit d'un État à décider seul de ce qui se passe sur son territoire. Le Mexique, voisin et grand partenaire des États-Unis, défend ce principe de longue date dans sa diplomatie.",
+          "source": "Al Jazeera - https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba ; CBS News - https://www.cbsnews.com/news/mexico-claudia-sheinbaum-warns-military-intervention-cuba-us-pressure/"
+        }
+      ]
+    },
+    {
+      "code": "BRA",
+      "items": [
+        {
+          "headline": "Brésil : le gouvernement condamne la frappe américaine sur Cuba « dans les termes les plus fermes »",
+          "body": "Le ministère brésilien des Affaires étrangères a condamné lundi la frappe américaine « dans les termes les plus fermes » et demandé l'arrêt immédiat des hostilités. Le Brésil rejette aussi toute tentative d'ingérence, c'est-à-dire d'intervention d'un État dans les affaires d'un autre.",
+          "why": "Plusieurs grands pays d'Amérique latine réagissent ensemble contre une action militaire des États-Unis dans la région. Cela te montre que la proximité géographique pèse lourd dans les prises de position diplomatiques.",
+          "source": "Al Jazeera - https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba ; Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/principales-reactions-aux-frappes-americaines-sur-cuba-fc98fa8f0e81db2ae1b5a26e6f0ce87e"
+        }
+      ]
+    },
+    {
+      "code": "NZL",
+      "items": [
+        {
+          "headline": "Nouvelle-Zélande : sept semaines après les élections, les discussions pour former un gouvernement devaient reprendre après Noël",
+          "body": "Depuis les élections du 7 novembre, la Nouvelle-Zélande n'a pas de nouveau gouvernement. Le Parti national du Premier ministre sortant Christopher Luxon et ses alliés ACT et New Zealand First totalisent 65 sièges sur 130, un de moins que la majorité : ils ont besoin du parti Opportunity (7 sièges). Christopher Luxon avait annoncé avant Noël qu'aucun accord n'était trouvé et que les discussions reprendraient le 27 décembre. En attendant, il reste en poste pour gérer les affaires courantes. Le Parlement doit siéger au plus tard le 14 janvier.",
+          "why": "Avec un mode de scrutin proportionnel, un seul parti a rarement la majorité : il faut négocier une coalition, ce qui peut prendre des semaines. Pendant ce temps, le gouvernement sortant ne prend pas de grande décision.",
+          "source": "US News (Reuters) - https://www.usnews.com/news/world/articles/2026-12-23/new-zealands-christopher-luxon-says-coalition-talks-will-resume-after-christmas ; RNZ - https://www.rnz.co.nz/news/politics/3337920/real-progress-but-no-coalition-deal-before-christmas"
         }
       ]
     }
