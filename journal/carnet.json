@@ -1,6 +1,43 @@
 {
   "jours": [
     {
+      "date": "2026-12-28",
+      "points": [
+        {
+          "category": "géopolitique",
+          "text": "Les États-Unis bombardent des installations militaires dans le port de La Havane ; Cuba fait état d'un blessé et promet de répondre à toute nouvelle attaque."
+        },
+        {
+          "category": "marchés",
+          "text": "Le CAC 40 est presque stable à la mi-journée, à 8 390 points (+0,09 %) ; Wall Street est attendue en baisse à cause des puces."
+        },
+        {
+          "category": "tech",
+          "text": "Trump annonce qu'il ne signera pas la loi sur les exportations de puces d'IA, qui entrera quand même en vigueur le 2 janvier."
+        },
+        {
+          "category": "tech",
+          "text": "Mistral reconnaît une intrusion informatique survenue en novembre, contenue en quelques heures selon l'entreprise."
+        },
+        {
+          "category": "économie",
+          "text": "Plesio (ex-Casino) bondit de 47 % en Bourse après un accord qui réduit sa dette de 1,14 milliard d'euros."
+        },
+        {
+          "category": "france",
+          "text": "La gauche demande au gouvernement de réagir aux menaces américaines contre Cuba ; après les frappes, Paris exprime sa « grave préoccupation »."
+        },
+        {
+          "category": "monde",
+          "text": "En Serbie, Radomir Saicic, candidat des étudiants, est élu président dès le premier tour avec 84,75 % des voix."
+        },
+        {
+          "category": "géopolitique",
+          "text": "De fortes explosions secouent un fief du Hezbollah à Beyrouth ; l'armée libanaise évoque un incendie, Israël dément toute frappe."
+        }
+      ]
+    },
+    {
       "date": "2026-12-27",
       "points": [
         {

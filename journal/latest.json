@@ -1,129 +1,129 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "today": {
-    "title": "27 déc. : le BHV ferme ce soir, un drone russe s'écrase en Pologne, Israël tue le chef militaire du Hezbollah, la Serbie vote",
-    "summary": "Les Bourses sont fermées ce week-end : elles rouvrent lundi 28 pour la dernière semaine de l'année, avec la Fed au programme mercredi. En France, le BHV ferme définitivement ce dimanche à 19 heures, Renault demande à 1 152 propriétaires d'Alpine A390 de ne plus rouler, et la revente des cadeaux de Noël montre un pouvoir d'achat sous pression. Côté campagne présidentielle, 120 personnalités soutiennent Dominique de Villepin et Teddy Riner a tenu son premier meeting. À l'étranger, un drone russe s'est écrasé en Pologne, Israël a tué le chef militaire du Hezbollah près de Beyrouth, et la Serbie élit son président.",
+    "title": "28 déc. : les États-Unis frappent Cuba, Trump laisse passer la loi sur les puces sans la signer, la Serbie élit Saicic, l'ex-Casino bondit en Bourse",
+    "summary": "Dans la nuit de dimanche à lundi, les États-Unis ont bombardé des installations militaires dans le port de La Havane, à Cuba ; Donald Trump dit ne pas prévoir d'autres frappes. Les Bourses réagissent peu : le CAC 40 est presque stable autour de 8 390 points, mais les valeurs des puces reculent, car la loi américaine qui limite leurs exportations entrera en vigueur le 2 janvier, sans la signature de Trump. En France, la gauche demandait dès ce week-end une réaction du gouvernement sur Cuba, et l'ex-Casino, devenu Plesio, s'envole en Bourse après un accord sur sa dette. En Serbie, le candidat des étudiants est élu président avec près de 85 % des voix.",
     "items": [
       {
+        "category": "géopolitique",
+        "headline": "Les États-Unis bombardent des installations militaires à La Havane, Cuba promet de répondre à toute nouvelle attaque",
+        "body": "Lundi 28 décembre vers 3 heures du matin à Cuba, des avions américains F-35 ont frappé des installations militaires et un chantier naval dans le port de La Havane. Donald Trump dit avoir détruit un programme de drones d'attaque et affirme qu'aucune autre frappe n'est prévue, sauf si Cuba riposte. Le président cubain, Miguel Diaz-Canel, parle d'une frappe « limitée » qui a fait un blessé et dit vouloir éviter l'escalade, mais son gouvernement promet de répondre « avec force » à une nouvelle attaque. La Russie, la Chine et l'Iran condamnent ; Paris exprime sa « grave préoccupation ». Les États-Unis et l'Union européenne ont interdit à leurs compagnies aériennes de survoler l'île.",
+        "why": "C'est une attaque directe des États-Unis contre un pays voisin, après la capture du président vénézuélien en janvier. Elle montre une politique américaine de plus en plus interventionniste en Amérique latine.",
+        "source": "Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/l-armee-americaine-a-attaque-des-cibles-militaires-a-cuba-88b5d473404e9f66c39775fae4c974d1 ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/washington-frappe-la-havane-qui-dit-vouloir-repondre-a-toute-nouvelle-attaque-1a71bb08933fea7382cffe283b1d6758"
+      },
+      {
         "category": "marchés",
-        "headline": "Dernière semaine de Bourse de 2026 : la Fed au programme mercredi, le bitcoin sous les 50 000 dollars",
-        "body": "Les Bourses sont fermées ce week-end et rouvrent lundi 28 décembre. Le CAC 40 repart de 8 382,20 points : il a gagné 2,79 % la semaine dernière, mais seulement 2,86 % depuis janvier, contre 8,6 % pour le S&P 500 américain. Mercredi 30, la Fed, la banque centrale américaine, publiera le compte rendu de sa réunion de décembre, où elle a relevé ses taux à 4,00-4,25 %. Le taux des emprunts d'État américains à 10 ans est monté autour de 5,03 % la semaine dernière. Le bitcoin, lui, valait environ 49 000 dollars samedi matin, soit 19 % de moins qu'un mois plus tôt.",
-        "why": "Le compte rendu de la Fed dira si de nouvelles hausses de taux sont probables en 2027. Et retiens le bilan de l'année : la Bourse de Paris fait beaucoup moins bien que les autres, à cause du luxe et de l'automobile.",
-        "source": "Boursorama (AFP) - https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-hausse-avant-de-prendre-conge-pour-noel-6ca0f8b90848085204289f673e94b0ec ; JKN (Yonhap) - https://news.jkn.co.kr/editions/english/post/1200454 ; The Cryptonomist - https://en.cryptonomist.ch/2026/12/26/bitcoin-price-s-monthly-drop-leaves-recovery-december-26-2026/"
+        "headline": "Bourses : le CAC 40 presque stable vers 8 390 points, Wall Street attendue en baisse à cause des puces",
+        "body": "Pour la première séance de la dernière semaine de l'année, le CAC 40 gagnait 0,09 % à 8 390,03 points lundi à la mi-journée, après 8 382,20 points jeudi. Les frappes à Cuba ont peu d'effet : l'île ne produit pas de pétrole. Ce sont les puces qui pèsent : STMicroelectronics perdait 1,73 % en fin de matinée, et les contrats à terme annonçaient une ouverture en baisse de 0,55 % pour le S&P 500 et de 1,02 % pour le Nasdaq. Le taux des emprunts d'État américains à 10 ans reste autour de 5,03 %, celui de la France à 4,73 %. La Bourse de Londres est fermée ce lundi.",
+        "why": "Les marchés ne réagissent pas à tous les conflits de la même façon : ils regardent d'abord l'effet sur le pétrole et sur les entreprises. Prochain rendez-vous : le compte rendu de la Fed, mercredi 30.",
+        "source": "Boursorama (Reuters) - https://www.boursorama.com/bourse/actualites/wall-street-vue-en-baisse-avec-la-tech-prudence-en-europe-71b0cab66c8374c2e322f378af500f39 ; Boursorama (AFP) - https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-attentiste-apres-les-frappes-a-cuba-b87c591bdc329d4f31ba39cc17c7c624"
+      },
+      {
+        "category": "tech",
+        "headline": "Puces d'IA : Trump ne signera pas la loi qui durcit les exportations, mais elle s'appliquera le 2 janvier",
+        "body": "Dimanche 27 décembre, Donald Trump a annoncé qu'il ne signerait pas la loi votée par le Congrès pour limiter davantage les ventes de puces à la Chine. Il la juge « extrêmement néfaste et dangereuse », mais il ne la bloque pas : aux États-Unis, un texte peut entrer en vigueur sans la signature du président, et celui-ci doit s'appliquer le 2 janvier. Trump craint une riposte de Pékin, notamment sur ses achats de produits agricoles américains. Lundi, à Singapour, la société Megaspeed, soupçonnée d'avoir aidé des entreprises chinoises à contourner les restrictions sur les puces Nvidia, a été inculpée d'infractions financières.",
+        "why": "La semaine dernière, Trump disait qu'il signerait ce texte : il s'en désolidarise sans l'arrêter. Les puces restent le grand sujet de tension entre les États-Unis et la Chine, et les marchés y sont très sensibles.",
+        "source": "Boursorama (AFP) - https://www.boursorama.com/bourse/actualites/donald-trump-juge-la-loi-de-restriction-des-exportations-de-puces-extremement-dangereuse-08915895d688174c3ed07f03081d4079 ; Boursorama - https://www.boursorama.com/bourse/actualites/affaire-nvidia-megaspeed-inculpee-a-singapour-trois-autres-societes-sous-enquete-d499c7c7e78c2ea6ea11b48b371bdb85"
+      },
+      {
+        "category": "tech",
+        "headline": "Mistral, la société française d'IA, reconnaît avoir subi une intrusion informatique en novembre",
+        "body": "Mistral a confirmé dimanche 27 décembre avoir été victime d'un « incident de sécurité » en novembre. Des tiers ont eu accès sans autorisation à un nombre limité d'espaces de travail temporaires, créés les 3 et 4 novembre, où des agents d'IA travaillent pour des clients. Selon l'entreprise, l'accès a été coupé en quelques heures, les identifiants volés ont été annulés et les clients concernés ont été prévenus. L'information avait d'abord été révélée par l'observatoire cyberattaque.org.",
+        "why": "Mistral se présente comme l'alternative européenne aux géants américains et chinois, et travaille avec l'État français. Pour une entreprise qui vend de la confiance, la sécurité est un argument commercial central.",
+        "source": "Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme-d87a16b34522f3825b7afd6c3e2ce07c"
       },
       {
         "category": "économie",
-        "headline": "Le BHV ferme définitivement ce dimanche soir, après 170 ans d'existence",
-        "body": "Le Bazar de l'Hôtel de Ville, grand magasin parisien ouvert en 1856 rue de Rivoli, accueille ses derniers clients dimanche 27 décembre. Le magasin de Parly 2, dans les Yvelines, ferme aussi. Aucune offre de reprise ne remplissait les conditions nécessaires, et l'entreprise s'apprête à être placée en liquidation judiciaire. Les derniers articles sont vendus à moins 70 % dans des rayons presque vides. Selon franceinfo, les derniers salariés seront au chômage dès lundi.",
-        "why": "C'est la fin d'un des grands magasins les plus connus de France. Un cas concret pour comprendre les difficultés du commerce en magasin et ce que veut dire une liquidation judiciaire pour des salariés.",
-        "source": "franceinfo - https://www.franceinfo.fr/economie/commerce/reportage-c-est-la-chute-totale-on-est-tous-tristes-apres-170-ans-d-existence-le-bhv-vit-ses-dernieres-heures_8345768.html"
-      },
-      {
-        "category": "économie",
-        "headline": "Renault demande aux propriétaires de 1 152 Alpine A390 de ne plus rouler, à cause d'un risque d'incendie",
-        "body": "Renault a confirmé samedi 26 décembre avoir demandé aux propriétaires de 1 152 Alpine A390, un modèle électrique à quatre roues motrices, de ne plus conduire leur voiture. Une pièce du moteur arrière, l'onduleur, qui convertit le courant électrique, peut surchauffer : le groupe dit ne pas pouvoir exclure un début d'incendie. Les clients ont été prévenus jeudi et vendredi, notamment par une alerte dans l'application Alpine. La marque doit les contacter pour faire remorquer et contrôler les voitures. Alpine a vendu 15 000 voitures sur les onze premiers mois de 2026.",
-        "why": "Un rappel coûte cher et abîme l'image d'une marque, surtout quand elle se veut haut de gamme et qu'elle mise sur l'électrique. C'est un bon exemple de gestion de crise pour une entreprise.",
-        "source": "Sud Radio (AFP) - https://www.sudradio.fr/societe/renault-immobilise-plus-de-1-100-voitures-alpine-pour-risque-dincendie ; franceinfo - https://www.franceinfo.fr/economie/automobile/alpine-lance-un-rappel-des-modeles-a390-a-cause-d-un-risque-incendie_8344988.html"
-      },
-      {
-        "category": "économie",
-        "headline": "Cadeaux de Noël : la revente en ligne démarre fort, signe d'un pouvoir d'achat sous pression",
-        "body": "Samedi 26 décembre au matin, le site eBay comptait déjà près de 550 000 nouvelles annonces depuis Noël, et il en attend plus de 3 millions d'ici au 1er janvier. Selon une étude Kantar faite pour eBay, 37 % des Français qui pensent revendre un cadeau veulent utiliser cet argent pour payer leurs factures, contre 27 % en 2025. Ils espèrent en tirer 45,30 euros en moyenne. L'Insee prévoit une inflation autour de 3 % jusqu'en février 2027, après un pic à 3,4 % en octobre.",
-        "why": "Revendre un cadeau n'est plus seulement une façon de se faire plaisir : cela sert de plus en plus à boucler le budget. C'est un indice très concret de l'effet de l'inflation sur les ménages.",
-        "source": "Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/cadeaux-de-noel-la-revente-demarre-sur-fond-de-pouvoir-d-achat-en-berne-aa0980c3d3e11fd91a2251162247892f"
+        "headline": "Plesio, l'ex-Casino, bondit en Bourse : sa dette va baisser de 1,14 milliard d'euros et le groupe devrait quitter la cote",
+        "body": "L'action Plesio, le nouveau nom du groupe de supermarchés Casino, gagnait 47 % lundi à la mi-journée. Le groupe a signé le soir de Noël un accord avec ses créanciers : sa dette nette doit baisser d'environ 1,14 milliard d'euros, en partie parce que des prêteurs acceptent d'échanger leurs créances contre des actions. France Retail Holdings, la société du milliardaire tchèque Daniel Kretinsky, apporte 390 millions d'euros d'argent frais et détiendra plus de 90 % du capital. Elle compte ensuite racheter les actions restantes pour retirer Plesio de la Bourse. L'opération doit être bouclée d'ici fin mars 2027.",
+        "why": "C'est un cas d'école de restructuration : quand une entreprise ne peut plus rembourser, ses créanciers deviennent actionnaires. Et un contraste avec le BHV, qui a fermé dimanche faute de repreneur.",
+        "source": "Boursorama (Zonebourse) - https://www.boursorama.com/bourse/actualites/plesio-s-envole-1-14-milliard-d-euros-de-dette-en-moins-sortie-de-la-cote-en-vue-07ddb525488d98851397935f4bb34701 ; Boursorama (Reuters) - https://www.boursorama.com/bourse/actualites/wall-street-vue-en-baisse-avec-la-tech-prudence-en-europe-71b0cab66c8374c2e322f378af500f39"
       },
       {
         "category": "france",
-        "headline": "Présidentielle 2027 : 120 personnalités soutiennent Villepin, Teddy Riner tient son premier meeting",
-        "body": "Dans La Tribune Dimanche du 27 décembre, 120 personnalités, dont 63 élus et responsables politiques et 57 personnes de la société civile, appellent à la victoire de Dominique de Villepin, ancien Premier ministre et candidat du mouvement La France humaniste. Samedi 26, le judoka Teddy Riner, candidat depuis début novembre, a tenu son premier meeting en Guadeloupe, devant plus de 400 personnes. Il reste sous les 2 % d'intentions de vote dans les sondages, après plusieurs propos très critiqués.",
-        "why": "À moins de quatre mois du premier tour, le 11 avril, chaque candidat cherche des soutiens et de la visibilité. Une tribune montre des appuis, mais ne dit rien du nombre d'électeurs.",
-        "source": "Entrevue - https://entrevue.fr/presidentielle-2027/presidentielle-2027-120-personnalites-appellent-a-la-victoire-de-dominique/ ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/teddy-riner-en-guadeloupe-defend-sa-candidature-lors-de-son-premier-meeting-5ca5d344cfa4ebc8ba731bd5efbc9bf0"
-      },
-      {
-        "category": "géopolitique",
-        "headline": "Un drone russe s'écrase en Pologne, Zelensky appelle à la « désescalade »",
-        "body": "Samedi 26 décembre à 19h24, un drone russe est entré dans l'espace aérien de la Pologne, pays membre de l'Otan. Il a volé environ deux minutes et demie, sur une vingtaine de kilomètres, avant de s'écraser dans un champ du sud-est du pays, sans faire de victime. Selon le ministre polonais de la Défense, sa trajectoire a sans doute été perturbée par l'armée ukrainienne. En Ukraine, Volodymyr Zelensky a appelé à la « désescalade » : après les frappes russes qui ont suivi la trêve de Noël, au moins 3 000 immeubles de Kiev sont privés de chauffage. Il craint une attaque de grande ampleur avant le Nouvel An.",
-        "why": "Après le missile russe abattu en Finlande le 23 décembre, c'est le deuxième pays de l'Otan touché en quelques jours. Rien n'indique une attaque volontaire, mais chaque incident fait monter la tension.",
-        "source": "Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/un-drone-russe-s-est-abattu-sur-le-territoire-polonais-selon-varsovie-e5454b7b9988f33257160d7817e3b4cd ; La Presse (AFP) - https://www.lapresse.ca/international/europe/2026-12-26/un-drone-tres-probablement-russe-s-ecrase-en-pologne.php ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/ukraine-zelensky-appelle-a-la-desescalade-des-milliers-d-immeubles-sans-chauffage-a-kiev-def026337e8856531e7b6af90e34c384"
-      },
-      {
-        "category": "géopolitique",
-        "headline": "Liban : Israël tue le chef militaire du Hezbollah près de Beyrouth",
-        "body": "Samedi 26 décembre, une frappe israélienne au sud de Beyrouth a tué Bilal Abou Issa, le chef militaire du Hezbollah ; le mouvement l'a confirmé dimanche. Les autorités libanaises parlent de trois morts. Israël n'avait pas bombardé les environs de la capitale depuis juin, et c'est la première frappe de ce type depuis l'arrivée du Premier ministre Gadi Eisenkot, le 10 décembre. D'autres frappes ont visé l'est du Liban dimanche. Le président libanais, Joseph Aoun, dénonce une « dangereuse escalade ». Il critique aussi le Hezbollah, dont les partisans ont bloqué les accès à l'aéroport de Beyrouth pendant plus de 18 heures.",
-        "why": "Le cessez-le-feu conclu en juin entre Israël et le Hezbollah, avec l'aide des États-Unis, paraît de plus en plus fragile. Une nouvelle guerre au Liban pèserait sur toute la région, et sur le prix du pétrole.",
-        "source": "Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/le-liban-denonce-une-escalade-apres-une-serie-de-frappes-israeliennes-f4f95572de5de579b98edd6f2f6c6781 ; Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/liban-le-chef-militaire-du-hezbollah-tue-par-israel-fed56cb1347ea8f26550f19d399ea8a2"
+        "headline": "Cuba : la gauche française demande au gouvernement de réagir, Paris exprime sa « grave préoccupation »",
+        "body": "Dès ce week-end, avant les frappes, plusieurs responsables de gauche avaient dénoncé les menaces américaines contre Cuba. Jean-Luc Mélenchon, candidat de La France insoumise à la présidentielle, a accusé les États-Unis de préparer une invasion. Le communiste Fabien Roussel a demandé si la France attendrait des morts pour réagir. Les Écologistes veulent une réunion d'urgence du Conseil de sécurité de l'ONU, tout en rappelant la répression menée par le régime cubain. Le chef des députés socialistes, Boris Vallaud, juge ces menaces « graves et inquiétantes ». Lundi, après les frappes, Paris a exprimé sa « grave préoccupation ».",
+        "why": "À moins de quatre mois de la présidentielle, la politique étrangère entre dans la campagne. La France, membre permanent du Conseil de sécurité de l'ONU, est attendue sur sa réponse à son allié américain.",
+        "source": "Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/menace-americaine-contre-cuba-la-gauche-appelle-la-france-a-reagir-89f3dbc9037ab31cd0a928328204f2e2 ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/washington-frappe-la-havane-qui-dit-vouloir-repondre-a-toute-nouvelle-attaque-1a71bb08933fea7382cffe283b1d6758"
       },
       {
         "category": "monde",
-        "headline": "Serbie : une élection présidentielle que le candidat des étudiants devrait gagner",
-        "body": "Les 6,4 millions d'électeurs serbes votent dimanche 27 décembre pour élire leur président ; les résultats sont attendus dans la soirée. Le favori est Radomir Saicic, un professeur de chimie de 65 ans soutenu par le mouvement étudiant, déjà majoritaire au Parlement depuis l'automne. L'élection suit la démission d'Aleksandar Vucic, dont le parti, battu après 14 ans au pouvoir, ne présente aucun candidat. La campagne a été suspendue après les explosions du 12 décembre dans une usine d'armement près de Belgrade, qui ont fait vingt morts.",
-        "why": "Après près de deux ans de manifestations contre la corruption, un mouvement né dans les universités est en passe de prendre tous les pouvoirs. La Serbie est candidate à l'entrée dans l'Union européenne.",
-        "source": "Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/en-serbie-les-etudiants-favoris-de-la-presidentielle-apres-le-choc-des-explosions-25686d21f7280ea087a14815cde77f62"
+        "headline": "Serbie : Radomir Saicic, le candidat des étudiants, élu président dès le premier tour avec près de 85 % des voix",
+        "body": "Dimanche 27 décembre, Radomir Saicic, professeur de chimie de 65 ans et novice en politique, a remporté l'élection présidentielle serbe avec 84,75 % des voix, selon des résultats portant sur près de 98 % des bureaux de vote. La participation est restée faible, autour de 33 %. Le parti de l'ancien président Aleksandar Vucic ne présentait pas de candidat. La présidente de la Commission européenne, Ursula von der Leyen, l'a félicité. En Serbie, le président a surtout un rôle de représentation, mais il dirige l'armée et pèse sur la diplomatie.",
+        "why": "Le mouvement né des manifestations étudiantes contre la corruption tient maintenant le Parlement et la présidence. À suivre : ses rapports avec l'Union européenne, à laquelle la Serbie est candidate, et avec la Russie.",
+        "source": "Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/en-serbie-le-candidat-des-etudiants-radomir-saicic-elu-president-25686d21f7280ea087a14815cde77f62"
+      },
+      {
+        "category": "géopolitique",
+        "headline": "Liban : de fortes explosions dans un fief du Hezbollah à Beyrouth, Israël dément toute frappe",
+        "body": "Tôt lundi 28 décembre, trois fortes explosions ont secoué la banlieue sud de Beyrouth, où le Hezbollah est très implanté. Selon l'armée libanaise, un incendie dans un immeuble les a provoquées, et une enquête doit en établir la cause. Le Hezbollah parle d'un accident dans une usine de chaussures ; l'armée israélienne dément avoir frappé. Aucun blessé n'a été signalé. Dimanche, aux funérailles de son chef militaire, tué la veille par Israël, le mouvement avait promis de poursuivre son bras de fer avec le gouvernement libanais, qui veut le désarmer.",
+        "why": "Deux jours après la frappe israélienne, la tension est telle que chaque explosion fait craindre une reprise de la guerre. Le cessez-le-feu de juin reste fragile.",
+        "source": "Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/a-beyrouth-un-incendie-provoque-de-puissantes-explosions-dans-un-fief-du-hezbollah-0dd29f408c924d003db60b6e683e7c4e ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/au-liban-le-hezbollah-jure-de-poursuivre-le-combat-apres-la-mort-de-son-commandant-f4f95572de5de579b98edd6f2f6c6781"
       }
     ],
     "names": [
       {
-        "name": "Volodymyr Zelensky",
-        "role": "Président de l'Ukraine",
-        "why": "Il a appelé samedi 26 décembre à la « désescalade » après les frappes russes qui ont suivi la trêve de Noël, et dit craindre une attaque de grande ampleur avant le Nouvel An."
+        "name": "Donald Trump",
+        "role": "Président des États-Unis",
+        "why": "Il a ordonné les frappes du 28 décembre contre Cuba et annoncé la veille qu'il laisserait la loi sur les puces entrer en vigueur sans la signer."
       },
       {
-        "name": "Wladyslaw Kosiniak-Kamysz",
-        "role": "Ministre de la Défense de la Pologne",
-        "why": "Il a annoncé qu'un drone russe s'était écrasé samedi 26 décembre dans le sud-est de son pays, sans doute dévié par l'armée ukrainienne."
+        "name": "Miguel Diaz-Canel",
+        "role": "Président de Cuba",
+        "why": "Il parle d'une frappe américaine « limitée » qui a fait un blessé, et dit vouloir éviter une escalade militaire."
       },
       {
-        "name": "Joseph Aoun",
-        "role": "Président du Liban",
-        "why": "Il dénonce une « dangereuse escalade » après la frappe israélienne qui a tué le chef militaire du Hezbollah, et critique aussi le blocage de l'aéroport de Beyrouth par le Hezbollah."
-      },
-      {
-        "name": "Dominique de Villepin",
-        "role": "Ancien Premier ministre, candidat à l'élection présidentielle de 2027 pour le mouvement La France humaniste",
-        "why": "120 personnalités ont signé dimanche 27 décembre un texte qui appelle à sa victoire."
-      },
-      {
-        "name": "Teddy Riner",
-        "role": "Champion olympique de judo, candidat à l'élection présidentielle de 2027",
-        "why": "Il a tenu samedi 26 décembre son premier meeting en Guadeloupe, d'où sa famille est originaire, pour relancer une campagne en difficulté."
+        "name": "Marco Rubio",
+        "role": "Secrétaire d'État des États-Unis (l'équivalent du ministre des Affaires étrangères)",
+        "why": "Il était en contact avec des responsables cubains au sujet de l'opération et défend l'idée que le peuple cubain mérite un autre régime."
       },
       {
         "name": "Radomir Saicic",
-        "role": "Professeur de chimie, candidat à la présidence de la Serbie soutenu par le mouvement étudiant",
-        "why": "Il est le grand favori de l'élection présidentielle serbe du dimanche 27 décembre."
+        "role": "Président élu de la Serbie, professeur de chimie soutenu par le mouvement étudiant",
+        "why": "Il a été élu dimanche 27 décembre dès le premier tour, avec 84,75 % des voix."
+      },
+      {
+        "name": "Daniel Kretinsky",
+        "role": "Milliardaire tchèque, actionnaire principal de Plesio (ex-Casino) à travers sa société France Retail Holdings",
+        "why": "Sa société apporte 390 millions d'euros à Plesio et va détenir plus de 90 % du capital, avant de retirer le groupe de la Bourse."
+      },
+      {
+        "name": "Arthur Mensch",
+        "role": "Cofondateur et directeur général de Mistral AI",
+        "why": "Son entreprise, principal acteur français de l'intelligence artificielle, a reconnu une intrusion informatique survenue en novembre."
       }
     ],
     "terms": [
       {
-        "term": "Compte rendu de la Fed (« minutes »)",
-        "definition": "Résumé détaillé des discussions d'une réunion de la Fed, la banque centrale américaine, publié environ trois semaines après. Les investisseurs y cherchent des indices sur ses prochaines décisions : monter, baisser ou laisser les taux d'intérêt."
+        "term": "Contrats à terme (« futures ») sur indices",
+        "definition": "Contrats qui s'échangent avant l'ouverture de la Bourse et qui parient sur le niveau futur d'un indice comme le S&P 500. Leur évolution donne une idée du sens dans lequel la Bourse va ouvrir."
       },
       {
-        "term": "Taux à 10 ans",
-        "definition": "Taux d'intérêt qu'un État paie quand il emprunte de l'argent pour dix ans. Quand il monte, emprunter coûte plus cher à l'État, mais aussi, par ricochet, aux entreprises et aux ménages. C'est un repère très suivi sur les marchés."
+        "term": "Restructuration de dette",
+        "definition": "Accord entre une entreprise en difficulté et ceux qui lui ont prêté de l'argent pour alléger sa dette : délais plus longs, montants réduits, ou échange d'une partie de la dette contre des actions de l'entreprise."
       },
       {
-        "term": "Rappel de véhicules",
-        "definition": "Opération par laquelle un constructeur fait revenir des voitures déjà vendues pour corriger un défaut, à ses frais. Dans les cas les plus graves, il demande aux clients de ne plus rouler en attendant la réparation."
+        "term": "Retrait de la cote",
+        "definition": "Opération par laquelle une entreprise quitte la Bourse. Un actionnaire qui détient au moins 90 % du capital peut racheter les actions restantes, même si leurs propriétaires ne veulent pas vendre : c'est le retrait obligatoire."
       },
       {
-        "term": "Pouvoir d'achat",
-        "definition": "Ce qu'un ménage peut réellement acheter avec ses revenus. Si les prix montent plus vite que les revenus, le pouvoir d'achat baisse, même si le salaire n'a pas changé."
+        "term": "Loi qui entre en vigueur sans signature",
+        "definition": "Aux États-Unis, quand le Congrès vote une loi, le président a dix jours, hors dimanches, pour la signer ou la refuser (c'est le veto). S'il ne fait rien pendant que le Congrès siège, la loi s'applique quand même."
       },
       {
-        "term": "Otan",
-        "definition": "Alliance militaire qui réunit les États-Unis, le Canada et la plupart des pays d'Europe. Sa règle de base : si un membre est attaqué, les autres doivent lui venir en aide."
+        "term": "Conseil de sécurité de l'ONU",
+        "definition": "Organe des Nations unies chargé de la paix dans le monde. Il compte quinze pays, dont cinq membres permanents (États-Unis, Russie, Chine, France, Royaume-Uni) qui peuvent chacun bloquer une décision."
       }
     ]
   },
   "week": {
-    "title": "Semaine du 21 au 27 déc. : trêve commerciale prolongée, loi sur les puces, fin de la trêve de Noël en Ukraine, le BHV ferme",
-    "summary": "Ces sept derniers jours, le CAC 40 n'a fait que monter, jusqu'à 8 382 points avant Noël. Les États-Unis et la Chine ont prolongé leur trêve commerciale jusqu'en juillet 2027, mais Donald Trump va signer la loi qui durcit les exportations de puces d'IA. En France, les budgets 2027 sont contestés devant le Conseil constitutionnel, la présidentielle est avancée aux 11 et 25 avril et le BHV ferme pour de bon. En Ukraine, la trêve de Noël a tenu 48 heures, puis la Russie a de nouveau frappé Kiev ; un drone russe est tombé en Pologne. Au Liban, Israël a tué le chef militaire du Hezbollah.",
+    "title": "Semaine du 21 au 27 déc. : trêve commerciale prolongée, loi sur les puces, trêve de Noël rompue en Ukraine, le BHV ferme, la Serbie élit Saicic",
+    "summary": "La semaine dernière, le CAC 40 n'a fait que monter, jusqu'à 8 382 points avant Noël. Les États-Unis et la Chine ont prolongé leur trêve commerciale jusqu'en juillet 2027, mais la loi américaine qui durcit les exportations de puces d'IA va s'appliquer, sans la signature de Donald Trump. En France, les budgets 2027 sont contestés devant le Conseil constitutionnel, la présidentielle est avancée aux 11 et 25 avril et le BHV a fermé pour de bon. En Ukraine, la trêve de Noël a tenu 48 heures. Au Liban, Israël a tué le chef militaire du Hezbollah. Dimanche, la Serbie a élu président le candidat des étudiants.",
     "items": [
       {
         "category": "marchés",
-        "headline": "Bourses : quatre hausses en quatre séances pour le CAC 40, qui finit à 8 382 points avant la dernière semaine de l'année",
-        "body": "Le CAC 40 est passé de 8 267,09 points mardi 22 décembre à 8 355,68 points mercredi 23 (+1,07 %), puis 8 382,20 points jeudi 24 (+0,32 %), aidé par la baisse du pétrole et la prolongation de la trêve commerciale entre Washington et Pékin. À Wall Street, le S&P 500 a cédé 0,4 % mardi, quand Nvidia a perdu environ 4,6 % après le vote de la loi sur les puces, avant de remonter à 7 430,93 points jeudi : il gagne 1,8 % sur la semaine. Le Dow Jones finit à 50 539,15 points. Les Bourses rouvrent lundi 28 ; la Fed publie mercredi 30 le compte rendu de sa réunion de décembre.",
+        "headline": "Bourses : quatre hausses en quatre séances pour le CAC 40, qui finit la semaine de Noël à 8 382 points",
+        "body": "Le CAC 40 est passé de 8 267,09 points mardi 22 décembre à 8 355,68 points mercredi 23 (+1,07 %), puis 8 382,20 points jeudi 24 (+0,32 %), aidé par la baisse du pétrole et la prolongation de la trêve commerciale entre Washington et Pékin. À Wall Street, le S&P 500 a cédé 0,4 % mardi, quand Nvidia a perdu environ 4,6 % après le vote de la loi sur les puces, avant de remonter à 7 430,93 points jeudi : il gagne 1,8 % sur la semaine. Le Dow Jones finit à 50 539,15 points. Les Bourses ont ensuite fermé pour Noël.",
         "why": "Les marchés restent suspendus aux valeurs de l'IA, au pétrole et aux relations entre les États-Unis et la Chine. En fin d'année, les échanges sont faibles et les mouvements peuvent être amplifiés.",
         "source": "Boursorama (AFP) - https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-finit-en-hausse-4566d6b0242ad158d790da09d819cd6b ; Boursorama (Reuters) - https://www.boursorama.com/bourse/actualites/l-europe-finit-en-nette-hausse-semaine-raccourcie-pour-noel-902f46d30c5d975a2f28e7848173412b ; La Nación (AP) - https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12242026-nid24122026/ ; Boursorama (AFP) - https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-hausse-avant-de-prendre-conge-pour-noel-6ca0f8b90848085204289f673e94b0ec ; JKN (Yonhap) - https://news.jkn.co.kr/editions/english/post/1200454"
       },
@@ -157,24 +157,24 @@
       },
       {
         "category": "économie",
-        "headline": "Entreprises : le BHV ferme, UniCredit contrôle Commerzbank, Stellantis arrête Rennes en février, Alpine rappelle des voitures",
-        "body": "Le 21 décembre, la banque allemande Commerzbank a annoncé le départ de sa dirigeante, alors que l'italien UniCredit détient désormais un peu plus de la moitié des droits de vote. Le 22, les syndicats ont indiqué que Stellantis arrêtera son usine de Rennes pendant tout le mois de février, à cause de stocks trop élevés. Le 26, Renault a confirmé avoir demandé aux propriétaires de 1 152 Alpine A390 de ne plus rouler, à cause d'un risque d'incendie. Dimanche 27 au soir, le BHV ferme définitivement ses deux magasins, faute de repreneur, après 170 ans d'existence.",
+        "headline": "Entreprises : le BHV a fermé, UniCredit contrôle Commerzbank, Stellantis arrête Rennes en février, Alpine rappelle des voitures",
+        "body": "Le 21 décembre, la banque allemande Commerzbank a annoncé le départ de sa dirigeante, alors que l'italien UniCredit détient désormais un peu plus de la moitié des droits de vote. Le 22, les syndicats ont indiqué que Stellantis arrêtera son usine de Rennes pendant tout le mois de février, à cause de stocks trop élevés. Le 26, Renault a confirmé avoir demandé aux propriétaires de 1 152 Alpine A390 de ne plus rouler, à cause d'un risque d'incendie. Dimanche 27 au soir, le BHV a fermé définitivement ses deux magasins, faute de repreneur, après 170 ans d'existence.",
         "why": "Quatre signes de l'économie européenne : les banques se regroupent, l'automobile est en crise, même les modèles électriques haut de gamme ont leurs ratés, et le commerce en magasin souffre.",
         "source": "RTÉ (Reuters) - https://www.rte.ie/news/business/2026/1222/1603775-commerzbank-ceo-and-3-board-members-agree-to-step-down/ ; France 3 Bretagne - https://france3-regions.franceinfo.fr/bretagne/ille-et-vilaine/rennes/on-savait-notre-industrie-en-crise-mais-a-ce-point-c-est-catastrophique-l-usine-stellantis-de-rennes-annonce-un-mois-d-arret-complet-de-sa-production-en-fevrier-3470006.html ; Sud Radio (AFP) - https://www.sudradio.fr/societe/renault-immobilise-plus-de-1-100-voitures-alpine-pour-risque-dincendie ; franceinfo - https://www.franceinfo.fr/economie/commerce/reportage-c-est-la-chute-totale-on-est-tous-tristes-apres-170-ans-d-existence-le-bhv-vit-ses-dernieres-heures_8345768.html"
       },
       {
-        "category": "économie",
-        "headline": "Épargne et pouvoir d'achat : retraits du Livret A, cadeaux de Noël revendus, budget record au Japon",
-        "body": "Selon les chiffres publiés le 23 décembre, les retraits du Livret A ont dépassé les dépôts de 590 millions d'euros en novembre, et de 10,13 milliards d'euros depuis janvier. Au Japon, le gouvernement de Sanae Takaichi a validé vendredi 25 décembre un budget record pour 2027 : 151 700 milliards de yens, soit plus de 875 milliards d'euros. Les dépenses de défense y atteignent elles aussi un record, à 13 400 milliards de yens, plus de 77 milliards d'euros. En France, la revente des cadeaux de Noël a démarré fort : eBay comptait près de 550 000 nouvelles annonces samedi 26, et 37 % des vendeurs potentiels veulent ainsi payer leurs factures, contre 27 % en 2025.",
-        "why": "Quand un placement rapporte moins que l'inflation, les épargnants vont voir ailleurs, et quand les prix montent, les ménages cherchent des revenus d'appoint. Le Japon, déjà très endetté, dépense plus au moment où ses taux remontent.",
-        "source": "Moneyvox - https://www.moneyvox.fr/livret-a/actualites/111862/la-decollecte-depasse-les-10-milliards-euros-en-2026 ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/le-japon-adopte-un-budget-record-pour-2027-tire-par-les-depenses-militaires-776192b430f46b221a541c32ac1cc730 ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/cadeaux-de-noel-la-revente-demarre-sur-fond-de-pouvoir-d-achat-en-berne-aa0980c3d3e11fd91a2251162247892f"
+        "category": "monde",
+        "headline": "Serbie : le candidat des étudiants, Radomir Saicic, élu président avec près de 85 % des voix",
+        "body": "Dimanche 27 décembre, les Serbes ont élu président Radomir Saicic, professeur de chimie de 65 ans soutenu par le mouvement étudiant, déjà majoritaire au Parlement depuis l'automne. Il obtient 84,75 % des voix dès le premier tour, mais la participation n'a atteint qu'environ 33 %. Le parti de l'ancien président Aleksandar Vucic, battu après 14 ans au pouvoir, ne présentait pas de candidat. La campagne avait été suspendue après les explosions du 12 décembre dans une usine d'armement près de Belgrade, qui ont fait 20 morts.",
+        "why": "Après près de deux ans de manifestations contre la corruption, un mouvement né dans les universités tient tous les pouvoirs. La Serbie est candidate à l'entrée dans l'Union européenne.",
+        "source": "Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/en-serbie-le-candidat-des-etudiants-radomir-saicic-elu-president-25686d21f7280ea087a14815cde77f62"
       },
       {
         "category": "tech",
-        "headline": "Puces d'IA : le Congrès américain durcit les exportations, Trump dit qu'il signera",
-        "body": "Le Congrès américain a adopté définitivement le 21 décembre, par 331 voix contre 0 à la Chambre des représentants, une loi qui renforce le contrôle des ventes de puces d'IA à l'étranger et vise aussi les machines servant à les fabriquer. Le 22, Nvidia a perdu environ 4,6 % en Bourse. Après avoir hésité, Donald Trump a dit le 24 à NBC News qu'il signerait le texte, même s'il le juge inutile. La Chine promet des « contre-mesures fermes », et l'Union européenne dit garder toutes les options ouvertes. Par ailleurs, Anthropic a lancé le 21 ses modèles Claude Opus 5.6 et Sonnet 5.6.",
+        "headline": "Puces d'IA : le Congrès américain durcit les exportations, la loi s'appliquera sans la signature de Trump",
+        "body": "Le Congrès américain a adopté définitivement le 21 décembre, par 331 voix contre 0 à la Chambre des représentants, une loi qui renforce le contrôle des ventes de puces d'IA à l'étranger et vise aussi les machines servant à les fabriquer. Le 22, Nvidia a perdu environ 4,6 % en Bourse. Donald Trump a dit le 24 qu'il signerait le texte, puis a annoncé le 27 qu'il ne le signerait pas, tout en le laissant entrer en vigueur le 2 janvier : il le juge « dangereux » pour les relations avec la Chine, qui promet une riposte. L'Union européenne dit garder toutes les options ouvertes. Par ailleurs, Anthropic a lancé le 21 ses modèles Claude Opus 5.6 et Sonnet 5.6.",
         "why": "Les puces sont devenues un enjeu de puissance entre les États-Unis et la Chine, et l'Europe se retrouve prise entre les deux.",
-        "source": "CNBC - https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/restrictions-americaines-sur-les-puces-l-ue-dit-envisager-toutes-les-options-pour-proteger-ses-interets-d28dd64498ab68add60f420db2046de6 ; Android Authority - https://www.androidauthority.com/claude-opus-5-6-sonnet-5-6-released-3748981/ ; Free Malaysia Today (AFP) - https://www.freemalaysiatoday.com/category/highlight/2026/12/25/trump-says-will-not-veto-us-chip-export-control-bill"
+        "source": "CNBC - https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/restrictions-americaines-sur-les-puces-l-ue-dit-envisager-toutes-les-options-pour-proteger-ses-interets-d28dd64498ab68add60f420db2046de6 ; Android Authority - https://www.androidauthority.com/claude-opus-5-6-sonnet-5-6-released-3748981/ ; Free Malaysia Today (AFP) - https://www.freemalaysiatoday.com/category/highlight/2026/12/25/trump-says-will-not-veto-us-chip-export-control-bill ; Boursorama (AFP) - https://www.boursorama.com/bourse/actualites/donald-trump-juge-la-loi-de-restriction-des-exportations-de-puces-extremement-dangereuse-08915895d688174c3ed07f03081d4079"
       },
       {
         "category": "géopolitique",
@@ -186,16 +186,16 @@
       {
         "category": "géopolitique",
         "headline": "Proche-Orient : Trump temporise sur l'Iran, Israël tue le chef militaire du Hezbollah près de Beyrouth",
-        "body": "Les 21 et 22 décembre, Emmanuel Macron a proposé à Beyrouth une nouvelle mission multinationale pour épauler l'armée libanaise. Le 21, trois officiers iraniens ont été tués en Irak et Téhéran a promis de se venger. Le 22, après avoir reçu le nouveau Premier ministre israélien Gadi Eisenkot, Donald Trump a dit n'avoir « aucun projet immédiat » de frappes contre l'Iran. Samedi 26, une frappe israélienne au sud de Beyrouth a tué le chef militaire du Hezbollah, Bilal Abou Issa ; le président libanais dénonce une « dangereuse escalade ».",
+        "body": "Les 21 et 22 décembre, Emmanuel Macron a proposé à Beyrouth une nouvelle mission multinationale pour épauler l'armée libanaise. Le 21, trois officiers iraniens ont été tués en Irak et Téhéran a promis de se venger. Le 22, après avoir reçu le nouveau Premier ministre israélien Gadi Eisenkot, Donald Trump a dit n'avoir « aucun projet immédiat » de frappes contre l'Iran. Samedi 26, une frappe israélienne au sud de Beyrouth a tué le chef militaire du Hezbollah, Mohammad Ali Sharaf, dit Abou Issa ; le président libanais dénonce une « dangereuse escalade ».",
         "why": "Les tensions dans la région font monter le pétrole, donc l'inflation ; quand elles retombent, les prix baissent. Le cessez-le-feu entre Israël et le Hezbollah paraît de plus en plus fragile.",
-        "source": "Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/macron-a-beyrouth-pour-soutenir-le-president-libanais-sous-pression-f01d5e86d25ccdd5924aea92555fb8fa ; Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/l-iran-jure-vengeance-apres-la-mort-en-irak-de-trois-de-ses-officiers-imputee-aux-usa-8adbfb6644561658fd7c9724b5b901ca ; Axios - https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/le-liban-denonce-une-escalade-apres-une-serie-de-frappes-israeliennes-f4f95572de5de579b98edd6f2f6c6781"
+        "source": "Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/macron-a-beyrouth-pour-soutenir-le-president-libanais-sous-pression-f01d5e86d25ccdd5924aea92555fb8fa ; Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/l-iran-jure-vengeance-apres-la-mort-en-irak-de-trois-de-ses-officiers-imputee-aux-usa-8adbfb6644561658fd7c9724b5b901ca ; Axios - https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/au-liban-le-hezbollah-jure-de-poursuivre-le-combat-apres-la-mort-de-son-commandant-f4f95572de5de579b98edd6f2f6c6781"
       }
     ],
     "names": [
       {
         "name": "Donald Trump",
         "role": "Président des États-Unis",
-        "why": "Il a écarté des frappes immédiates contre l'Iran, aidé à négocier les trêves en Ukraine, prolongé la trêve commerciale avec la Chine et annoncé qu'il signerait la loi sur les puces d'IA."
+        "why": "Il a écarté des frappes immédiates contre l'Iran, aidé à négocier les trêves en Ukraine, prolongé la trêve commerciale avec la Chine et laissé passer la loi sur les puces d'IA sans la signer."
       },
       {
         "name": "Sébastien Lecornu",
@@ -228,9 +228,9 @@
         "why": "Il a rencontré Donald Trump pour la première fois le 22 décembre. Le 26, l'armée israélienne a tué le chef militaire du Hezbollah près de Beyrouth, une première depuis son arrivée au pouvoir le 10 décembre."
       },
       {
-        "name": "Alexander Stubb",
-        "role": "Président de la Finlande",
-        "why": "Son pays, membre de l'Otan, a abattu le 23 décembre un missile de croisière russe au-dessus de son territoire ; il ne croit pas à un tir volontaire. Trois jours plus tard, un drone russe est tombé en Pologne."
+        "name": "Radomir Saicic",
+        "role": "Président élu de la Serbie, professeur de chimie soutenu par le mouvement étudiant",
+        "why": "Il a remporté l'élection présidentielle du 27 décembre avec 84,75 % des voix, après la chute du parti d'Aleksandar Vucic."
       }
     ],
     "terms": [
