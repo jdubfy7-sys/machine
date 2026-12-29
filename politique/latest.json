@@ -1,28 +1,28 @@
 {
-  "date": "2026-12-28",
-  "title": "28 déc. : les États-Unis frappent Cuba, qui rompt avec Washington ; la Serbie élit le candidat des étudiants ; Sheikh Hasina bloquée à la frontière",
-  "summary": "Les États-Unis ont frappé dans la nuit des installations militaires dans le port de La Havane ; Donald Trump parle d'une « frappe de précision » contre des drones et des missiles, Cuba d'un « faux prétexte », et La Havane a annoncé rompre ses relations diplomatiques avec Washington. De nombreux pays, dont la France, la Chine, la Russie, le Brésil et le Mexique, ont critiqué l'opération, et des élus américains des deux partis reprochent au président de ne pas avoir demandé l'accord du Congrès. En Serbie, Radomir Saičić, soutenu par le mouvement étudiant, a remporté la présidentielle avec près de 85 % des voix, mais avec une participation d'environ un tiers. En Espagne, le roi a commencé à recevoir les partis avant de désigner un candidat pour diriger le gouvernement. Au Bangladesh, l'ancienne Première ministre Sheikh Hasina s'est présentée à la frontière sans pouvoir entrer dans le pays.",
+  "date": "2026-12-29",
+  "title": "29 déc. : le Conseil de sécurité de l'ONU se réunit sur Cuba ; le roi d'Espagne propose Feijóo ; Trump répond à Macron",
+  "summary": "Au lendemain de la frappe américaine sur le port de La Havane, le Conseil de sécurité de l'ONU s'est réuni en urgence à la demande de Cuba, soutenu par la Russie et la Chine ; le secrétaire général António Guterres appelle à la retenue. Donald Trump parle d'une « phase 1 » et a répondu aux critiques d'Emmanuel Macron, tandis qu'au Congrès américain les démocrates préparent des votes pour interdire de nouvelles opérations. L'Amérique latine est divisée : l'Argentine et la Colombie approuvent, le Brésil et le Mexique condamnent. En Espagne, le roi a proposé Alberto Núñez Feijóo pour diriger le gouvernement ; les députés voteront en janvier. Au Bangladesh, des affrontements ont fait plusieurs morts après le retour manqué de Sheikh Hasina.",
   "pays": [
     {
       "code": "FRA",
       "items": [
         {
-          "headline": "Frappe américaine à Cuba : Emmanuel Macron parle d'une « violation du droit international » et appelle à la retenue",
-          "body": "Emmanuel Macron a réagi lundi sur le réseau X à la frappe américaine contre Cuba : selon lui, l'action a été menée en violation du droit international, et il dit espérer que les États-Unis feront preuve de retenue. Il a aussi appelé les autorités de La Havane à répondre aux aspirations des Cubains en matière de liberté. Le ministère des Affaires étrangères a exprimé sa « grave préoccupation » et dit que la priorité est la désescalade, c'est-à-dire faire baisser la tension.",
-          "why": "En France, la politique étrangère est d'abord l'affaire du président de la République. Tu vois aussi comment un pays peut critiquer un allié : Paris conteste la méthode de Washington sans pour autant soutenir le gouvernement cubain.",
-          "source": "Europe 1 - https://www.europe1.fr/politique/frappes-americaines-a-cuba-macron-deplore-une-action-menee-en-violation-du-droit-international-1264579 ; Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/principales-reactions-aux-frappes-americaines-sur-cuba-fc98fa8f0e81db2ae1b5a26e6f0ce87e"
+          "headline": "Cuba : Donald Trump répond à Emmanuel Macron et lui conseille de s'occuper de la France",
+          "body": "Lundi, après qu'Emmanuel Macron a qualifié la frappe américaine sur Cuba d'action menée « en violation du droit international », Donald Trump lui a répondu sur son réseau Truth Social. Il lui conseille de se concentrer sur une « Révolution française » qui serait selon lui en cours, le présente comme « bientôt l'ancien président » et estime que la France n'a rien à voir avec Cuba. Côté français, une source diplomatique citée par France Info indique que Paris est favorable à la réunion du Conseil de sécurité de l'ONU, qui s'est tenue mardi.",
+          "why": "Entre alliés, un désaccord peut aussi se régler en public, par messages interposés. Retiens que la France est l'un des cinq membres permanents du Conseil de sécurité : c'est là, plus que sur les réseaux sociaux, que sa position a un poids officiel.",
+          "source": "LCP - https://lcp.fr/actualites/frappes-sur-cuba-donald-trump-repond-sechement-a-emmanuel-macron-447430 ; Euronews - https://fr.euronews.com/2026/12/28/cuba-trump-attaque-macron-et-lui-conseille-de-se-concentrer-sur-la-france ; France Info - https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-le-conseil-de-securite-de-l-onu-se-reunit-mardi-apres-midi_8348150.html"
         },
         {
-          "headline": "Cuba s'invite dans la campagne présidentielle : plusieurs candidats demandent à Paris d'agir à l'ONU",
-          "body": "Plusieurs candidats à la présidentielle de 2027 ont réagi à la frappe américaine, dont Raphaël Glucksmann, Édouard Philippe, Jean-Luc Mélenchon et Marine Le Pen. Édouard Philippe a demandé que la France saisisse le Conseil de sécurité de l'ONU, l'organe chargé de la paix dans le monde, où la France a un siège permanent. Marine Le Pen a estimé que la France devait condamner les frappes, tout en ajoutant que cela n'excuse pas le régime cubain. Le Parti communiste a lui aussi demandé à Emmanuel Macron de saisir le Conseil de sécurité.",
-          "why": "À moins de quatre mois du vote, un événement international oblige chaque candidat à dire quelle diplomatie il mènerait. Ici, des camps opposés sur presque tout critiquent la même opération, mais avec des arguments différents.",
-          "source": "Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/principales-reactions-aux-frappes-americaines-sur-cuba-fc98fa8f0e81db2ae1b5a26e6f0ce87e ; Europe 1 - https://www.europe1.fr/international/en-direct-frappes-americaines-cuba-annonce-rompre-ses-relations-diplomatiques-avec-les-etats-unis-1264447"
+          "headline": "Cuba : La France insoumise, les Écologistes et le PCF demandent une réponse plus ferme à Emmanuel Macron",
+          "body": "Trois partis de gauche, La France insoumise (LFI), les Écologistes et le Parti communiste (PCF), demandent au président de condamner clairement les frappes américaines et de porter le dossier devant le Conseil de sécurité de l'ONU. Emmanuel Macron a déjà parlé lundi d'une action menée en violation du droit international, tout en appelant les autorités cubaines à répondre aux aspirations de leur population.",
+          "why": "L'opposition ne dirige pas la diplomatie, mais elle peut faire pression sur le président en lui demandant publiquement d'aller plus loin. À quelques mois de la présidentielle, chaque parti montre ainsi quelle politique étrangère il défendrait.",
+          "source": "Echos Plus - https://echosplus.com/2026/12/29/frappes-americaines-a-cuba-la-gauche-exige-une-reponse-ferme-de-macron/ ; France Info - https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-le-conseil-de-securite-de-l-onu-se-reunit-mardi-apres-midi_8348150.html"
         },
         {
-          "headline": "Gouvernement : Sébastien Lecornu sonderait ses ministres en vue d'un remaniement, « rien n'est arrêté » selon Matignon",
-          "body": "Selon le Journal du dimanche du 27 décembre, le Premier ministre Sébastien Lecornu appelle ses ministres un par un pour connaître leurs intentions, avec l'idée d'un gouvernement plus petit pour les derniers mois du mandat. Les ministres qui veulent rejoindre une campagne présidentielle pourraient partir. Matignon, les services du Premier ministre, répond que « rien n'est arrêté ». Par ailleurs, Sébastien Lecornu passera le réveillon du 31 décembre en Guyane, auprès des militaires qui luttent contre l'orpaillage illégal (la recherche d'or sans autorisation).",
-          "why": "Un remaniement, c'est un changement de ministres sans changer de Premier ministre. Il est décidé par le président sur proposition du Premier ministre, et il sert souvent à adapter l'équipe à une nouvelle période politique, ici la campagne.",
-          "source": "Entrevue (d'après le JDD) - https://entrevue.fr/politique/lecornu-sonderait-ses-ministres-avant-un-remaniement-matignon-affirme/ ; France 24 (AFP) - https://france24.com/fr/info-en-continu/20261227-lecornu-en-guyane-le-31-d%C3%A9cembre-aupr%C3%A8s-des-militaires-qui-luttent-contre-l-orpaillage-ill%C3%A9gal"
+          "headline": "Budgets 2027 : le Conseil constitutionnel doit rendre ses décisions, attendues mercredi",
+          "body": "Les deux budgets pour 2027, celui de l'État (loi de finances) et celui de la Sécurité sociale, ont été adoptés définitivement après le rejet des motions de censure le 18 décembre. Le Conseil constitutionnel a enregistré le 21 décembre des recours du Premier ministre, de députés et de sénateurs contre la loi de finances. Selon le site Entrevue, onze recours ont été déposés au total, sept sur le budget de l'État et quatre sur celui de la Sécurité sociale, et les décisions sont attendues mercredi 30 décembre.",
+          "why": "Le Conseil constitutionnel vérifie qu'une loi votée respecte la Constitution avant son entrée en vigueur ; il peut en annuler des articles. Pour que le budget s'applique dès le 1er janvier, sa décision doit tomber avant la fin de l'année.",
+          "source": "Entrevue - https://entrevue.fr/politique/budgets-2027-onze-recours-devant-le-conseil-constitutionnel-decisions ; Conseil constitutionnel - https://www.conseil-constitutionnel.fr/sites/default/files/2026-12/2026919dc_saisinedep-1.pdf ; LégiFiscal - https://www.legifiscal.fr/actualites-fiscales/4798-budget-2027-definitivement-adopte-dernieres-motions-rejetees-calendrier-complet-plf.html"
         }
       ]
     },
@@ -30,16 +30,16 @@
       "code": "CUB",
       "items": [
         {
-          "headline": "Les États-Unis frappent des installations militaires dans le port de La Havane",
-          "body": "Dans la nuit de dimanche à lundi, les États-Unis ont frappé une installation militaire et un chantier naval dans le port de La Havane. Donald Trump a parlé d'une « frappe de précision » destinée à détruire un programme cubain de drones et de missiles, et a prévenu qu'une riposte de Cuba entraînerait une attaque « beaucoup plus puissante ». Le président cubain Miguel Díaz-Canel a répondu que son pays n'a pas d'armes offensives, a dénoncé un « faux prétexte » et a fait état d'un blessé et d'un petit incendie. Il dit vouloir éviter l'escalade tout en se réservant le droit de se défendre.",
-          "why": "Les deux gouvernements donnent deux récits opposés du même événement : menace à éliminer pour Washington, agression injustifiée pour La Havane. En droit international, l'usage de la force contre un autre État n'est permis qu'en cas de légitime défense ou avec l'accord du Conseil de sécurité de l'ONU.",
-          "source": "Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/principales-reactions-aux-frappes-americaines-sur-cuba-fc98fa8f0e81db2ae1b5a26e6f0ce87e ; NBC News - https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710 ; Al Jazeera - https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba"
+          "headline": "Frappe américaine sur Cuba : le Conseil de sécurité de l'ONU s'est réuni en urgence",
+          "body": "Le Conseil de sécurité de l'ONU s'est réuni mardi à 16 heures, heure de Paris, pour examiner la frappe américaine de lundi sur le port de La Havane. La réunion a été demandée par Cuba, avec le soutien de la Russie et de la Chine. Le secrétaire général de l'ONU, António Guterres, a appelé à la retenue, au dialogue et au respect de la Charte des Nations unies ; il avait auparavant estimé que la frappe avait été menée en violation du droit international. Les États-Unis, membres permanents, peuvent bloquer toute décision avec leur droit de veto.",
+          "why": "Le Conseil de sécurité compte cinq membres permanents (États-Unis, Russie, Chine, France, Royaume-Uni) qui ont chacun un droit de veto. Quand l'un d'eux est directement en cause, le Conseil peut débattre, mais il lui est presque impossible de décider.",
+          "source": "NPR - https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack ; France Info - https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-le-conseil-de-securite-de-l-onu-se-reunit-mardi-apres-midi_8348150.html ; France Info - https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/a-quoi-peut-servir-la-reunion-du-conseil-de-securite-de-l-onu-apres-les-frappes-americaines-sur-cuba_8348303.html"
         },
         {
-          "headline": "Cuba annonce rompre ses relations diplomatiques avec les États-Unis",
-          "body": "Le ministre cubain des Affaires étrangères, Bruno Rodríguez, a annoncé lundi à La Havane que Cuba rompt ses relations diplomatiques avec les États-Unis. Le gouvernement cubain dément aussi tout contact avec Washington « avant, pendant et après » l'attaque, alors que la partie américaine affirme le contraire. L'ambassade des États-Unis a demandé à ses ressortissants sur l'île de se mettre à l'abri.",
-          "why": "Rompre les relations diplomatiques, c'est fermer les ambassades et cesser les échanges officiels directs entre deux États. C'est l'un des gestes les plus forts qu'un pays puisse faire sans recourir aux armes.",
-          "source": "France Info - https://www.franceinfo.fr/monde/cuba/les-etats-unis-ont-lance-une-frappe-de-precision-contre-cuba-annonce-donald-trump_8346746.html ; L'Avenir - https://www.lavenir.net/actu/monde/2026/12/28/cuba-annonce-rompre-ses-relations-diplomatiques-avec-les-etats-unis-apres-lattaque-americaine-du-cote-de-la-havane-MVRABDLOQVGMHGYLHVBWH5FCFQ/"
+          "headline": "Donald Trump parle d'une « phase 1 », Cuba dit qu'il n'attaquera pas mais se défendra",
+          "body": "Donald Trump a présenté la frappe comme un succès et a déclaré que la « phase 1 » n'était « pas la fin », en ajoutant que les États-Unis pourraient « aller jusqu'au bout » dans leur pression sur le gouvernement cubain. Un responsable américain a toutefois indiqué à la chaîne NBC qu'aucune nouvelle frappe n'était prévue pour l'instant. Le président cubain Miguel Díaz-Canel répète que son pays n'a ni acheté ni développé d'armes offensives, qu'il n'attaquera jamais les États-Unis mais qu'il ne renoncera pas à son droit de se défendre. La Havane refuse de discuter « sous la contrainte ou l'intimidation ».",
+          "why": "Les deux gouvernements continuent de donner deux versions opposées. Observe aussi l'écart possible entre les déclarations publiques d'un dirigeant et ce que disent ses services sur ce qui est réellement prévu.",
+          "source": "NBC News - https://nbcnews.com/world/latin-america/live-blog/live-updates-trump-cuba-attack-scrutiny-congress-world-havana-strikes-rcna616873 ; Fox News - https://foxnews.com/live-news/cuba-strikes-trump-war-us-florida-december-29 ; Yahoo News (The Independent) - https://au.news.yahoo.com/us-cuba-strikes-latest-trump-072256677.html"
         }
       ]
     },
@@ -47,21 +47,16 @@
       "code": "USA",
       "items": [
         {
-          "headline": "Frappe sur Cuba : des élus des deux partis reprochent à Donald Trump de ne pas avoir demandé l'accord du Congrès",
-          "body": "Au Congrès, le Parlement américain, la frappe divise. Côté démocrate, le sénateur Chuck Schumer et l'élue Pramila Jayapal contestent sa légalité, et d'autres demandent un vote pour limiter les pouvoirs de guerre du président. Côté républicain, les sénateurs Mike Lee et Bill Cassidy demandent des explications ou estiment qu'une attaque préventive doit être approuvée par le Congrès, tandis que l'élu Carlos Gimenez, né à Cuba, défend l'opération. Donald Trump affirme que son gouvernement a prévenu le Congrès juste avant la frappe. Les démocrates prendront le contrôle des deux chambres dans moins d'une semaine.",
-          "why": "Aux États-Unis, la Constitution donne au Congrès le pouvoir de déclarer la guerre, mais le président commande l'armée. Une loi de 1973 sur les pouvoirs de guerre permet aux parlementaires de voter pour faire cesser une opération : c'est ce bras de fer qui s'ouvre.",
-          "source": "Axios - https://www.axios.com/2026/12/28/trump-cuba-strikes-congress-reactions ; NBC News - https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709"
-        }
-      ]
-    },
-    {
-      "code": "SRB",
-      "items": [
+          "headline": "Congrès : les démocrates annoncent des résolutions pour interdire de nouvelles opérations contre Cuba",
+          "body": "Le chef des démocrates à la Chambre des représentants, Hakeem Jeffries, a annoncé que son camp présentera la semaine prochaine, quand le nouveau Congrès sera installé, une résolution sur les pouvoirs de guerre pour interdire les hostilités contre Cuba. Au Sénat, Chuck Schumer promet un texte du même type et veut faire entendre le ministre de la Défense Pete Hegseth et le chef de la diplomatie Marco Rubio. La plupart des élus républicains soutiennent Donald Trump, mais pas tous : l'élu Brian Fitzpatrick estime que la loi de 1973 sur les pouvoirs de guerre a été violée.",
+          "why": "Une résolution sur les pouvoirs de guerre est un vote par lequel le Congrès ordonne au président de cesser une opération militaire qu'il n'a pas autorisée. Le président peut y opposer son veto : il faut alors les deux tiers des élus pour passer outre.",
+          "source": "UPI - https://www.upi.com/Top_News/US/2026/12/29/hakeem-jeffries-congress-war-powers-cuba/3641798552885 ; CBS News - https://www.cbsnews.com/news/cuba-strikes-trump-havana-congress-reactions-war-powers/ ; The Hill - https://thehill.com/homenews/6304953-jeffries-advances-war-powers-resolution/amp/"
+        },
         {
-          "headline": "Serbie : Radomir Saičić, candidat soutenu par le mouvement étudiant, élu président avec près de 85 % des voix",
-          "body": "Radomir Saičić, professeur de chimie de 65 ans soutenu par la liste issue du mouvement étudiant, a remporté dimanche l'élection présidentielle. Selon la commission électorale, il obtient 84,75 % des voix sur près de 98 % des bureaux dépouillés, loin devant le socialiste Ivica Dačić (8,5 %). La participation est faible, autour de 33 %, car le parti de l'ancien président Aleksandar Vučić avait appelé à ne pas participer. Radomir Saičić n'a pas encore pris ses fonctions : en attendant, c'est le président du Parlement qui assure l'intérim.",
-          "why": "En Serbie, le président a peu de pouvoirs : c'est le gouvernement, dirigé par le Premier ministre, qui décide. Un score très élevé avec une faible participation se lit donc avec prudence : quand un grand parti boycotte, ses électeurs ne sont pas comptés.",
-          "source": "RTÉ - https://www.rte.ie/news/world/2026/1228/1604147-serbian-presidential-election/ ; Al Jazeera - https://www.aljazeera.com/news/2026/12/28/who-is-radomir-saicic-serbias-new-president ; Le Temps - https://www.letemps.ch/en/world/europe/in-serbia-radomir-saicic-wins-a-landslide-in-a-presidential-election-marked-by-low-turnout"
+          "headline": "Taïwan conteste des propos de Donald Trump qui présentent l'île comme une partie de la Chine",
+          "body": "Dimanche, dans un message annonçant qu'il laisserait une loi sur le contrôle des exportations entrer en vigueur sans la signer, Donald Trump a écrit que presque toutes les puces électroniques sont fabriquées « en Chine (Taïwan !) ». Lundi, le ministère taïwanais des Affaires étrangères a jugé ces propos erronés et répondu que « fabriqué à Taïwan veut dire fabriqué à Taïwan ». Pékin, qui considère l'île comme une partie de son territoire, a demandé à Washington de traiter la question avec prudence. Le département d'État américain assure que la politique des États-Unis envers Taïwan n'a pas changé.",
+          "why": "Taïwan se gouverne seule, mais la Chine la revendique et peu d'États la reconnaissent officiellement. Les États-Unis entretiennent une position volontairement floue : c'est pourquoi un simple mot du président est examiné de près à Taipei comme à Pékin.",
+          "source": "Al Jazeera - https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china ; The Washington Times (AP) - https://www.washingtontimes.com/news/2026/dec/29/taiwan-pushes-back-donald-trumps-repeated-suggestions-island-part/"
         }
       ]
     },
@@ -69,21 +64,21 @@
       "code": "ESP",
       "items": [
         {
-          "headline": "Espagne : le roi commence ses consultations, cinq partis refusent de s'y rendre",
-          "body": "Le roi Felipe VI a commencé lundi à recevoir les partis représentés au Parlement, après les élections du 29 novembre. Les entretiens se terminent mardi avec Santiago Abascal (Vox, droite radicale), Francina Armengol (PSOE, socialistes) puis Alberto Núñez Feijóo (PP, droite). Cinq partis indépendantistes ou régionalistes, dont ERC, Junts et EH Bildu, ont refusé de venir. Alberto Núñez Feijóo dit pouvoir compter sur 186 députés (133 PP, 52 Vox, 1 UPN), soit dix de plus que la majorité absolue, mais le PP et Vox n'ont pas encore d'accord de programme. Le PP espère un vote d'investiture la semaine du 11 janvier.",
-          "why": "En Espagne, le roi ne choisit pas librement le chef du gouvernement : il consulte les partis puis propose le candidat qui a le plus de chances d'obtenir la confiance des députés. C'est le vote d'investiture au Congrès qui décide.",
-          "source": "Euronews - https://es.euronews.com/2026/12/28/felipe-vi-inicia-la-ronda-de-consultas-para-la-investidura-de-feijoo"
+          "headline": "Espagne : le roi propose Alberto Núñez Feijóo comme candidat pour diriger le gouvernement",
+          "body": "Après deux jours de consultations, le roi Felipe VI a proposé mardi Alberto Núñez Feijóo, chef du Parti populaire (PP, droite), comme candidat à l'investiture. C'est la présidente du Congrès des députés, Cayetana Álvarez de Toledo, qui l'a annoncé. Santiago Abascal a confirmé au roi que les députés de Vox (droite radicale) voteront pour lui. Francina Armengol, pour les socialistes du PSOE, a indiqué qu'ils voteront contre et juge préoccupant qu'il se présente sans programme négocié avec Vox. Le débat est attendu vers la semaine du 11 janvier ; la date n'est pas encore fixée.",
+          "why": "Être proposé par le roi ne suffit pas : Alberto Núñez Feijóo ne deviendra chef du gouvernement qu'après le vote des députés. Il lui faut la majorité absolue (176 voix) au premier tour, ou plus de oui que de non lors d'un second vote 48 heures plus tard.",
+          "source": "La Región - https://www.laregion.es/espana/feijoo-candidato-investidura-votos-necesarios-mayoria_1_20261229-4546154.html ; Demócrata - https://democrata.es/politica/ampliacion-felipe-vi-propone-a-feijoo-como-candidato-a-la-investidura-tras-la-ronda-de-consultas ; Demócrata - https://democrata.es/politica/armengol-ve-alarmante-que-feijoo-acuda-a-la-investidura-sin-un-programa-pactado-con-vox"
         }
       ]
     },
     {
-      "code": "DEU",
+      "code": "SRB",
       "items": [
         {
-          "headline": "Allemagne : Berlin dit ne pas avoir vu de preuves suffisantes pour justifier la frappe américaine sur Cuba",
-          "body": "Le porte-parole du gouvernement allemand, Stefan Kornelius, a déclaré lundi que l'Allemagne n'a pas vu, à ce stade, d'éléments suffisants pour justifier la frappe américaine au regard du droit international. Berlin attend des explications de Washington.",
-          "why": "Tu vois ici le langage diplomatique entre alliés : l'Allemagne ne condamne pas directement les États-Unis, mais elle leur demande de prouver que leur action était légale.",
-          "source": "Al Jazeera - https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba"
+          "headline": "Serbie : les premiers résultats officiels confirment la victoire de Radomir Saičić, investiture attendue mi-janvier",
+          "body": "Les premiers résultats officiels publiés lundi confirment que Radomir Saičić, le candidat soutenu par le mouvement étudiant, a remporté l'élection présidentielle de dimanche dès le premier tour. Il ne prendra ses fonctions qu'après la proclamation des résultats définitifs, l'examen d'éventuels recours et sa prestation de serment devant le Parlement, attendue vers la mi-janvier. La participation, d'environ un tiers des électeurs, est décrite comme la plus faible jamais enregistrée, le parti de l'ancien président Aleksandar Vučić ayant boycotté le scrutin.",
+          "why": "Gagner une élection ne donne pas tout de suite le pouvoir : entre le vote et l'entrée en fonction, il y a la vérification des résultats puis le serment. C'est ce moment-là qui marque le vrai changement de dirigeant.",
+          "source": "The Washington Post - https://washingtonpost.com/world/2026/12/28/serbia-election-president-students-vucic/79be64c6-02a1-11f2-8f0a-79edf4db0f21_story.html ; Serbian Monitor - https://www.serbianmonitor.com/en/two-sides-of-radomir-saicics-victory-between-a-convincing-triumph-and-record-low-turnout/"
         }
       ]
     },
@@ -91,10 +86,10 @@
       "code": "UKR",
       "items": [
         {
-          "headline": "Ukraine : Kiev dit avoir frappé une usine de missiles en Russie avec ses propres missiles balistiques",
-          "body": "Volodymyr Zelensky a annoncé dimanche que l'Ukraine a frappé l'usine Elektrodetal, à Briansk en Russie, qui fabrique selon lui des pièces de missiles, en utilisant pour la première fois uniquement des missiles balistiques ukrainiens. Samedi, des attaques russes ont fait plusieurs morts dans le pays selon les autorités régionales, et privé de chauffage au moins 3 000 immeubles à Kiev selon le président ukrainien. Il s'attend à une attaque « massive » avant le Nouvel An. Deux autres courtes trêves sont prévues autour du Nouvel An et du Noël orthodoxe ; Moscou a refusé de prolonger la première.",
-          "why": "Fabriquer ses propres missiles permet à l'Ukraine de frapper en Russie sans dépendre de l'autorisation des pays qui lui fournissent des armes. Les trêves courtes, elles, montrent qu'un arrêt limité des combats ne vaut pas accord de paix.",
-          "source": "Yahoo Actualités (The Independent) - https://uk.news.yahoo.com/ukraine-russia-war-latest-zelensky-064717579.html"
+          "headline": "Ukraine : au moins sept morts en une journée, l'armée s'attend à une attaque massive de missiles",
+          "body": "Selon le Kyiv Post, les frappes russes des dernières 24 heures et de mardi matin ont tué au moins sept personnes et en ont blessé quatorze en Ukraine, dont trois morts dans la région de Kharkiv. L'armée de l'air ukrainienne dit avoir abattu ou neutralisé 130 des 169 drones lancés dans la nuit. L'état-major ukrainien a prévenu lundi que la Russie préparait, dans les 48 heures, une attaque d'environ 70 missiles contre des infrastructures. Une courte trêve est prévue autour du Nouvel An.",
+          "why": "Ces chiffres viennent des autorités ukrainiennes : dans une guerre, chaque camp publie ses propres bilans. Tu vois aussi qu'une trêve annoncée n'empêche pas les combats de s'intensifier juste avant.",
+          "source": "Kyiv Post - https://www.kyivpost.com/post/94155"
         }
       ]
     },
@@ -102,87 +97,10 @@
       "code": "RUS",
       "items": [
         {
-          "headline": "Russie : Sergueï Lavrov refuse un cessez-le-feu permanent en Ukraine ; Moscou qualifie la frappe sur Cuba d'« acte d'agression »",
-          "body": "Dans un entretien de fin d'année à l'agence russe TASS publié lundi, le ministre des Affaires étrangères Sergueï Lavrov a dit que la Russie n'acceptera pas un cessez-le-feu sans limite de durée en Ukraine, et qu'une paix aux conditions de Moscou serait « fatale » pour le pouvoir de Volodymyr Zelensky. Par ailleurs, Iouri Ouchakov, conseiller diplomatique de Vladimir Poutine, a qualifié la frappe américaine sur Cuba d'« acte d'agression » qui pourrait peser « dans une certaine mesure » sur les relations entre Moscou et Washington.",
-          "why": "Un cessez-le-feu arrête les combats sans régler le fond du conflit. La Russie dit vouloir d'abord un accord sur ses conditions, alors que l'Ukraine et ses alliés demandent d'abord l'arrêt des combats : c'est l'un des blocages des négociations.",
-          "source": "The Tribune (ANI) - https://www.tribuneindia.com/news/kyiv-peace-agreement/solid-peace-would-be-fatal-for-zelenskyy-lavrov-says-as-moscow-rejects-permanent-ceasefire ; Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/principales-reactions-aux-frappes-americaines-sur-cuba-fc98fa8f0e81db2ae1b5a26e6f0ce87e"
-        }
-      ]
-    },
-    {
-      "code": "ISR",
-      "items": [
-        {
-          "headline": "Israël : après les heurts de Tel-Aviv, le Premier ministre Gadi Eisenkot promet une « main ferme »",
-          "body": "Samedi soir à Tel-Aviv, des dizaines de milliers de partisans de l'ancien Premier ministre Benyamin Nétanyahou, qui les avait appelés à descendre dans la rue contre le nouveau gouvernement, ont bloqué pendant des heures la principale autoroute. La police dit avoir arrêté plus de 100 personnes et fait état de jets de pierres et d'une voiture de police incendiée ; les secours ont pris en charge plus de 70 blessés, dont 23 policiers. Le Premier ministre Gadi Eisenkot a promis de répondre avec une « main ferme » aux violences.",
-          "why": "Dans une démocratie, perdre le pouvoir ne retire pas le droit de manifester contre le nouveau gouvernement. La question posée ici est celle de la limite entre manifestation et violence, et de la réponse que l'État y apporte.",
-          "source": "PBS NewsHour (AP) - https://www.pbs.org/newshour/world/eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-middle-east-news"
-        }
-      ]
-    },
-    {
-      "code": "PSE",
-      "items": [
-        {
-          "headline": "Gaza : de nouvelles frappes israéliennes malgré le cessez-le-feu, 1 844 morts depuis octobre 2025 selon le ministère de la Santé",
-          "body": "L'armée israélienne a indiqué que ses frappes dans la bande de Gaza ont tué neuf Palestiniens, dont un enfant ; le ministre de la Défense Avigdor Liberman parle d'une trentaine de « terroristes » tués. Le ministère de la Santé de Gaza compte 1 844 morts depuis le cessez-le-feu d'octobre 2025, dont au moins 80 depuis l'arrivée de Gadi Eisenkot au pouvoir. Le personnel d'un hôpital du centre de Gaza rapporte qu'une fillette a été tuée par balle ; l'armée israélienne dit ne pas avoir connaissance de ce fait.",
-          "why": "Chaque camp publie ses propres chiffres et sa propre description des victimes. Retiens qui affirme quoi : c'est la seule façon de lire correctement les bilans d'un conflit.",
-          "source": "ABC News (Australie) - https://www.abc.net.au/news/2026-12-28/israel-launches-fresh-wave-of-strikes-on-lebanon/107539456 ; PBS NewsHour (AP) - https://www.pbs.org/newshour/world/eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-middle-east-news"
-        }
-      ]
-    },
-    {
-      "code": "LBN",
-      "items": [
-        {
-          "headline": "Liban : nouvelle vague de frappes israéliennes dans l'est, le président Joseph Aoun dénonce une « escalade dangereuse »",
-          "body": "Après avoir tué samedi le chef militaire du Hezbollah près de Beyrouth, Israël a mené de nouvelles frappes dans l'est du Liban, notamment sur deux immeubles à Nabi Chit, dans la plaine de la Bekaa, après un ordre d'évacuation. La défense civile libanaise fait état de deux secouristes blessés. Le président libanais Joseph Aoun a dénoncé une « escalade dangereuse » et une violation de la souveraineté du Liban. Côté israélien, le ministre de la Défense Avigdor Liberman a déclaré que l'époque où Israël attendait que l'ennemi frappe en premier est terminée.",
-          "why": "Le Hezbollah est à la fois un parti politique libanais et un groupe armé soutenu par l'Iran. L'État libanais, qui a interdit ses activités militaires, se retrouve à protester contre des frappes visant un groupe qu'il ne contrôle pas.",
-          "source": "ABC News (Australie) - https://www.abc.net.au/news/2026-12-28/israel-launches-fresh-wave-of-strikes-on-lebanon/107539456 ; France 24 - https://www.france24.com/en/middle-east/20261228-live-explosions-in-south-beirut-caused-by-factory-chemical-reaction-hezbollah-says"
-        }
-      ]
-    },
-    {
-      "code": "IRN",
-      "items": [
-        {
-          "headline": "Iran : Téhéran dit ne pas négocier le transfert de son uranium enrichi à l'étranger",
-          "body": "Le chef de l'Organisation iranienne de l'énergie atomique, Mohammad Eslami, a déclaré dimanche que l'Iran n'a réduit ni le rythme ni l'ampleur de ses activités nucléaires et ne négocie pas l'envoi à l'étranger de son stock d'uranium enrichi. Le ministre des Affaires étrangères Abbas Araghchi a assuré que l'Iran reste engagé dans le traité de non-prolifération. Lundi, le porte-parole de la diplomatie iranienne, Esmaeil Baghaei, a vu dans la frappe américaine sur Cuba une preuve d'une approche américaine « hors la loi ».",
-          "why": "L'uranium enrichi peut servir à produire de l'électricité ou, à un niveau très élevé, une bombe. Le traité de non-prolifération autorise le nucléaire civil mais interdit l'arme : tout le désaccord porte sur la confiance et le contrôle.",
-          "source": "Iran International - https://www.iranintl.com/en/202612279874 ; 1news.az - https://1news.az/en/news/20261227090018440-Abbas-Araghchi-Iran-is-committed-to-the-peaceful-use-of-nuclear-energy-and-compliance-with-the-NPT ; Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/principales-reactions-aux-frappes-americaines-sur-cuba-fc98fa8f0e81db2ae1b5a26e6f0ce87e"
-        }
-      ]
-    },
-    {
-      "code": "SDN",
-      "items": [
-        {
-          "headline": "Soudan : des milliers de civils fuient les combats près de l'Éthiopie, Khartoum rappelle son ambassadeur",
-          "body": "Des combats ont éclaté vendredi près de la ville frontalière de Gallabat, dans l'État de Gedaref. Selon l'armée soudanaise, des combattants des Forces de soutien rapide (FSR, le groupe paramilitaire qu'elle affronte depuis 2023) ont franchi la frontière depuis l'Éthiopie. Khartoum a qualifié l'Éthiopie d'« État agresseur », rappelé son ambassadeur à Addis-Abeba « pour consultation » et fermé le poste-frontière. L'Éthiopie rejette ces accusations et assure qu'elle empêchera toute attaque menée depuis son territoire. Des milliers de civils ont fui la zone.",
-          "why": "Rappeler son ambassadeur « pour consultation » est un signal de mécontentement fort, mais moins grave qu'une rupture des relations. Une guerre civile peut ainsi dégrader les rapports avec un pays voisin accusé d'aider l'un des camps.",
-          "source": "Boursorama (AFP) - https://boursorama.com/actualite-economique/actualites/soudan-des-milliers-de-personnes-fuient-les-combats-addis-abeba-a-nouveau-accuse-d-ingerence-59adeb4afacca126b9abcaefe32053a2 ; La Presse (AFP) - https://www.lapresse.ca/international/afrique/2026-12-27/soudan/des-milliers-de-personnes-fuient-les-combats-l-ethiopie-a-nouveau-accusee-d-ingerence.php"
-        }
-      ]
-    },
-    {
-      "code": "BGD",
-      "items": [
-        {
-          "headline": "Bangladesh : Sheikh Hasina se présente à la frontière indienne mais ne peut pas entrer dans le pays",
-          "body": "L'ancienne Première ministre Sheikh Hasina, 79 ans, en exil en Inde depuis 2024, est arrivée lundi au poste-frontière indien de Petrapole mais n'a pas pu passer côté bangladais, à Benapole. Elle affirme que le portail a été verrouillé et bloqué par des camions, et promet d'essayer « encore et encore ». Des jets de pierres ont été signalés côté bangladais. Elle a été condamnée à mort en son absence en novembre 2025 pour crimes contre l'humanité, une condamnation qu'elle rejette ; le procureur en chef Aminul Islam avait prévenu dimanche qu'elle serait arrêtée immédiatement. Le Premier ministre Tarique Rahman a réuni en urgence les partis.",
-          "why": "Une condamnation « par contumace » est prononcée en l'absence de l'accusé. Le retour d'une ancienne dirigeante condamnée pose une question à la fois judiciaire et politique : appliquer la décision de justice sans provoquer de violences entre partisans.",
-          "source": "Clash Report - https://clashreport.com/world/articles/sheikh-hasina-reaches-bangladesh-border-but-fails-to-cross-vows-new-bid-5zuv4u459hf ; Dawn (AFP) - https://www.dawn.com/news/2054130"
-        }
-      ]
-    },
-    {
-      "code": "MYS",
-      "items": [
-        {
-          "headline": "Malaisie : qui peut dissoudre le Parlement ? Le palais rappelle que c'est au Premier ministre de le demander",
-          "body": "Dimanche, le chef du parti Umno, Ahmad Zahid Hamidi, a affirmé que le roi avait décidé que les prochaines élections générales se tiendraient au plus tard en juin. Lundi, le Premier ministre Anwar Ibrahim a été reçu près de deux heures par le roi. Le palais a ensuite indiqué que le gouvernement reste en place tant que le Premier ministre n'a pas conseillé au roi de dissoudre le Parlement. Anthony Loke, dirigeant du parti DAP, membre de la coalition au pouvoir, a rappelé que seul le Premier ministre peut donner ce conseil.",
-          "why": "La Malaisie est une monarchie parlementaire : le roi signe la dissolution du Parlement, mais sur le conseil du Premier ministre. Cette règle protège le chef du gouvernement contre des alliés qui voudraient imposer la date des élections.",
-          "source": "Malay Mail - https://www.malaymail.com/news/malaysia/2026/12/28/only-pm-can-advise-king-on-dissolving-parliament-says-loke-after-zahids-ge16-remarks/248748"
+          "headline": "À l'ONU, la Russie accuse les États-Unis d'imposer leurs « diktats » à des États souverains",
+          "body": "C'est la mission russe auprès de l'ONU qui a annoncé lundi soir la réunion d'urgence du Conseil de sécurité sur Cuba. Pendant la séance de mardi, la Russie a accusé Washington d'imposer « ses diktats néo-coloniaux à des États souverains ». Moscou avait qualifié la veille la frappe américaine d'« acte d'agression ».",
+          "why": "La Russie, elle-même en guerre en Ukraine, défend ici la souveraineté d'un autre État face aux États-Unis. Dans les débats à l'ONU, les grands pays invoquent souvent le droit international quand il sert leur position.",
+          "source": "France Info - https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-le-conseil-de-securite-de-l-onu-se-reunit-mardi-apres-midi_8348150.html ; Entrevue - https://entrevue.fr/international/frappes-americaines-sur-cuba-le-conseil-de-securite-de-lonu-se-reunira/"
         }
       ]
     },
@@ -190,32 +108,109 @@
       "code": "CHN",
       "items": [
         {
-          "headline": "Chine : Pékin condamne la frappe sur Cuba et demande la fin du blocus",
-          "body": "La porte-parole du ministère chinois des Affaires étrangères, Mao Ning, a qualifié la frappe américaine de « grave violation du droit international » et de la souveraineté de Cuba. Pékin demande l'arrêt des opérations militaires et la fin du blocus imposé à l'île.",
-          "why": "La Chine s'appuie ici sur la Charte de l'ONU, le texte qui interdit en principe l'usage de la force entre États. Invoquer ce texte lui permet de critiquer Washington au nom de règles communes, et pas seulement de ses propres intérêts.",
-          "source": "Al Jazeera - https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba ; L'Avenir - https://www.lavenir.net/actu/monde/2026/12/28/lattaque-des-etats-unis-viole-le-droit-international-denonce-le-gouvernement-cubain-XOQENVJ4NVCBBJBWJ7F24Z2BRM/"
+          "headline": "Chine : Pékin soutient la réunion du Conseil de sécurité et met en garde contre une escalade",
+          "body": "La Chine a appuyé, avec la Russie, la demande de réunion d'urgence du Conseil de sécurité sur la frappe américaine à Cuba. Pékin a aussi averti Donald Trump d'éviter la « voie dangereuse » de l'escalade, c'est-à-dire d'une montée progressive de la violence.",
+          "why": "La Chine et la Russie, toutes deux membres permanentes du Conseil de sécurité, agissent ici ensemble face aux États-Unis. Ce type d'alignement est fréquent à l'ONU quand Washington est en cause.",
+          "source": "NPR - https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack ; Yahoo News (The Independent) - https://uk.news.yahoo.com/us-cuba-strikes-latest-trump-072256677.html"
         }
       ]
     },
     {
-      "code": "MEX",
+      "code": "IRN",
       "items": [
         {
-          "headline": "Mexique : Claudia Sheinbaum exige un « respect inconditionnel » de la souveraineté de Cuba",
-          "body": "La présidente mexicaine Claudia Sheinbaum a demandé lundi, sur le réseau X, un « respect inconditionnel » de la souveraineté de Cuba. La semaine précédente, elle s'était déjà opposée à toute intervention militaire américaine sur l'île et avait appelé au dialogue.",
-          "why": "La souveraineté, c'est le droit d'un État à décider seul de ce qui se passe sur son territoire. Le Mexique, voisin et grand partenaire des États-Unis, défend ce principe de longue date dans sa diplomatie.",
-          "source": "Al Jazeera - https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba ; CBS News - https://www.cbsnews.com/news/mexico-claudia-sheinbaum-warns-military-intervention-cuba-us-pressure/"
+          "headline": "Iran : pas de négociation avec Washington sans levée des sanctions et du blocus naval, dit Téhéran",
+          "body": "Le porte-parole du ministère iranien des Affaires étrangères a déclaré que l'Iran ne négociera pas avec les États-Unis tant que les sanctions ne seront pas levées et que le blocus naval ne sera pas terminé. Selon lui, Washington a proposé des discussions directes en écartant ces deux sujets. Mardi, Donald Trump a affirmé au contraire que l'Iran veut à tout prix conclure un accord et a rendu les démocrates responsables du retard. Le représentant russe à Vienne, Mikhaïl Oulianov, parle d'une impasse dans les discussions sur le nucléaire.",
+          "why": "Avant même de négocier, chaque camp pose ses conditions et donne sa propre lecture de la situation. Des sanctions sont des mesures économiques prises pour faire pression sur un État ; leur levée est souvent ce que l'autre partie réclame en premier.",
+          "source": "The Business Standard - https://www.tbsnews.net/worldbiz/middle-east/iran-says-no-talks-us-unless-sanctions-lifted-naval-blockade-ended-1645896 ; Business Today - https://businesstoday.in/world/story/iran-is-desperate-to-make-a-deal-trump-blames-democrats-for-delay-in-ending-war-576280-2026-12-29 ; Mehr News Agency - https://en.mehrnews.com/news/250402/Nuclear-talks-btw-Iran-US-have-reached-an-impasse-Ulyanov"
         }
       ]
     },
     {
-      "code": "BRA",
+      "code": "BGD",
       "items": [
         {
-          "headline": "Brésil : le gouvernement condamne la frappe américaine sur Cuba « dans les termes les plus fermes »",
-          "body": "Le ministère brésilien des Affaires étrangères a condamné lundi la frappe américaine « dans les termes les plus fermes » et demandé l'arrêt immédiat des hostilités. Le Brésil rejette aussi toute tentative d'ingérence, c'est-à-dire d'intervention d'un État dans les affaires d'un autre.",
-          "why": "Plusieurs grands pays d'Amérique latine réagissent ensemble contre une action militaire des États-Unis dans la région. Cela te montre que la proximité géographique pèse lourd dans les prises de position diplomatiques.",
-          "source": "Al Jazeera - https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba ; Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/principales-reactions-aux-frappes-americaines-sur-cuba-fc98fa8f0e81db2ae1b5a26e6f0ce87e"
+          "headline": "Bangladesh : des affrontements meurtriers après le retour manqué de Sheikh Hasina",
+          "body": "Lundi, l'ancienne Première ministre Sheikh Hasina n'a pas pu rentrer d'Inde par le poste-frontière de Benapole. Le même jour, des affrontements impliquant ses partisans ont fait au moins sept morts et plus de 60 blessés selon la police et des hôpitaux cités par Reuters ; l'agence Anadolu parle d'au moins onze morts et près de 150 blessés. Sheikh Hasina accuse le gouvernement d'un « massacre » ; les autorités affirment que des manifestants ont utilisé des armes contre la police. Elle dit vouloir réessayer, mais son fils, Sajeeb Wazed, juge une nouvelle tentative peu probable tant que le gouvernement n'aura pas changé.",
+          "why": "Les bilans diffèrent selon les sources : note toujours qui donne quel chiffre. Le parti de Sheikh Hasina, la Ligue Awami, a été écarté des élections de février : une partie du pays n'a donc plus de représentation dans les institutions.",
+          "source": "ThePrint (Reuters) - https://theprint.in/world/hasina-barred-from-entering-bangladesh-7-killed-in-clashes/3138227/ ; Anadolu - https://www.aa.com.tr/en/asia-pacific/bangladesh-violence-over-hasina-s-return-bid-leaves-11-dead-nearly-150-injured/4173960"
+        }
+      ]
+    },
+    {
+      "code": "SDN",
+      "items": [
+        {
+          "headline": "Soudan : la guerre gagne l'est du pays, environ 5 000 personnes ont fui Gallabat en une journée selon l'ONU",
+          "body": "Selon l'ONU, l'armée soudanaise et les Forces de soutien rapide (FSR, le groupe paramilitaire qu'elle combat depuis 2023) se sont affrontées près de Gallabat, à la frontière éthiopienne. Chaque camp revendique la victoire : l'armée dit avoir repoussé l'attaque, les FSR disent avoir pris la ville, et rien n'a pu être vérifié de façon indépendante. L'Organisation internationale pour les migrations estime qu'environ 5 000 personnes ont fui la ville dans la seule journée de vendredi. L'ONU s'inquiète aussi pour plus de 200 000 réfugiés et déplacés déjà installés dans la région.",
+          "why": "Quand deux camps annoncent chacun leur victoire, les organisations internationales précisent que l'information n'est pas vérifiée. Leurs chiffres sur les civils déplacés sont souvent le repère le plus fiable pour mesurer l'ampleur d'un conflit.",
+          "source": "ONU Info - https://news.un.org/fr/story/2026/12/1160071 ; H24info - https://h24info.ma/economie/international-economie/soudan-khartoum-qualifie-lethiopie-detat-agresseur-apres-des-combats-a-la-frontiere/"
+        }
+      ]
+    },
+    {
+      "code": "SEN",
+      "items": [
+        {
+          "headline": "Sénégal : l'Assemblée examine une résolution contre le décret du président sur le budget 2027",
+          "body": "Le 14 décembre, le président Bassirou Diomaye Faye a mis en vigueur par décret le budget 2027, que l'Assemblée nationale avait rejeté. Le parti Pastef, majoritaire à l'Assemblée, a déposé une proposition de résolution visant ce décret ; le bureau de l'Assemblée, présidé par Ousmane Sonko, l'a jugée recevable. Elle devait être étudiée en commission mardi 29 décembre, avant un débat en séance plénière mercredi 30. L'entrée en vigueur du budget était une condition pour que le Fonds monétaire international (FMI) examine un programme de 2,2 milliards de dollars.",
+          "why": "D'ordinaire, c'est le Parlement qui vote le budget. Ici, le président l'a appliqué par décret après un rejet, et les députés contestent : c'est un conflit entre le pouvoir exécutif et le pouvoir législatif, deux anciens alliés devenus rivaux.",
+          "source": "Senego - https://senego.com/assemblee-nationale-la-resolution-de-pastef-recevable-examen-prevu-le-30-decembre_2035735.html ; Ndarinfo - https://www.ndarinfo.com/Assemblee-nationale-la-resolution-de-Pastef-sur-le-decret-du-budget-2027-examinee-le-30-decembre_a47572.html"
+        }
+      ]
+    },
+    {
+      "code": "ARG",
+      "items": [
+        {
+          "headline": "Argentine : Javier Milei approuve la frappe américaine sur Cuba",
+          "body": "Le président argentin Javier Milei a partagé un message de son conseiller Santiago Caputo qui qualifie la chute du pouvoir cubain d'« impératif catégorique » pour la protection du continent américain, en y ajoutant un seul mot : « excellent ». L'Argentine fait partie, avec la Colombie, des gouvernements d'Amérique latine qui ont soutenu l'opération, alors que le Brésil et le Mexique l'ont condamnée.",
+          "why": "L'Amérique latine ne réagit pas d'un seul bloc : la position de chaque pays dépend beaucoup de l'orientation politique de son gouvernement et de sa relation avec Washington.",
+          "source": "La Nación - https://www.lanacion.com.ar/politica/milei-respaldo-el-ataque-de-estados-unidos-a-cuba-es-un-imperativo-categorico-nid28122026/ ; Perfil - https://www.perfil.com/internacional/lula-sheinbaum-y-carney-condenaron-el-ataque-contra-cuba-mientras-milei-y-colombia-respaldaron-a-trump-aQ1G01a3T9Yq"
+        }
+      ]
+    },
+    {
+      "code": "COL",
+      "items": [
+        {
+          "headline": "Colombie : le président Abelardo de la Espriella salue la frappe américaine",
+          "body": "Le président colombien Abelardo de la Espriella a applaudi le bombardement américain et a appelé les démocraties du monde à se joindre à la défense de la liberté du peuple cubain.",
+          "why": "Un même événement peut être décrit comme une agression par certains États et comme une défense de la liberté par d'autres. Ces mots traduisent des choix politiques, pas seulement des faits.",
+          "source": "CRHoy - https://crhoy.com/mundo/colombia-y-argentina-respaldan-acciones-de-ee-uu-contra-cuba/ ; Perfil - https://www.perfil.com/internacional/lula-sheinbaum-y-carney-condenaron-el-ataque-contra-cuba-mientras-milei-y-colombia-respaldaron-a-trump-aQ1G01a3T9Yq"
+        }
+      ]
+    },
+    {
+      "code": "CHL",
+      "items": [
+        {
+          "headline": "Chili : Santiago appelle au dialogue sans condamner ni soutenir la frappe",
+          "body": "Le Chili a exprimé sa préoccupation pour la situation à Cuba et a demandé de privilégier le dialogue et une solution diplomatique, dans le respect de la souveraineté. Il a aussi rappelé son rejet des violations des droits humains et des libertés politiques sur l'île.",
+          "why": "Entre condamner et approuver, un État peut choisir une position intermédiaire : appeler au dialogue tout en critiquant les deux parties. C'est une manière de ne se fâcher avec personne.",
+          "source": "Perfil - https://www.perfil.com/internacional/lula-sheinbaum-y-carney-condenaron-el-ataque-contra-cuba-mientras-milei-y-colombia-respaldaron-a-trump-aQ1G01a3T9Yq ; MDZ - https://www.mdzol.com/mundo/2026/12/28/de-mexico-a-argentina-quien-condeno-y-quien-apoyo-el-ataque-de-estados-unidos-a-cuba-2005114.html"
+        }
+      ]
+    },
+    {
+      "code": "CAN",
+      "items": [
+        {
+          "headline": "Canada : Mark Carney se dit « profondément préoccupé » et appelle à la retenue",
+          "body": "Le Premier ministre canadien Mark Carney s'est dit « profondément préoccupé » par les frappes américaines sur Cuba. Il appelle à la retenue, au dialogue et à la désescalade, et cite l'article 2 de la Charte des Nations unies, qui protège l'intégrité du territoire des États. Il n'a pas qualifié l'action américaine ; le chef du Nouveau Parti démocratique (opposition), Avi Lewis, lui demande de la condamner comme une violation du droit international.",
+          "why": "Le Canada est le voisin et le premier partenaire des États-Unis : ses mots sont pesés. Citer un article de la Charte de l'ONU permet de marquer un désaccord sans accuser directement son allié.",
+          "source": "CTV News - https://www.ctvnews.ca/canada/article/pm-carney-speaks-out-on-us-strikes-on-cuba/"
+        }
+      ]
+    },
+    {
+      "code": "AUS",
+      "items": [
+        {
+          "headline": "Australie : Anthony Albanese demande à Washington d'expliquer la base légale de la frappe",
+          "body": "Le Premier ministre australien Anthony Albanese a déclaré que l'Australie « ne soutient pas l'escalade militaire à Cuba » et que Washington doit expliquer sur quelle base juridique il a agi. Il a précisé que son pays, pourtant allié des États-Unis, n'avait pas été prévenu avant l'attaque, et qu'il a le droit de dire à ses amis quand il n'est pas d'accord avec eux.",
+          "why": "Être allié ne veut pas dire tout approuver. L'Australie reste liée militairement aux États-Unis, mais elle marque publiquement sa distance sur cette opération.",
+          "source": "ABC News (Australie) - https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794"
         }
       ]
     },
@@ -223,10 +218,10 @@
       "code": "NZL",
       "items": [
         {
-          "headline": "Nouvelle-Zélande : sept semaines après les élections, les discussions pour former un gouvernement devaient reprendre après Noël",
-          "body": "Depuis les élections du 7 novembre, la Nouvelle-Zélande n'a pas de nouveau gouvernement. Le Parti national du Premier ministre sortant Christopher Luxon et ses alliés ACT et New Zealand First totalisent 65 sièges sur 130, un de moins que la majorité : ils ont besoin du parti Opportunity (7 sièges). Christopher Luxon avait annoncé avant Noël qu'aucun accord n'était trouvé et que les discussions reprendraient le 27 décembre. En attendant, il reste en poste pour gérer les affaires courantes. Le Parlement doit siéger au plus tard le 14 janvier.",
-          "why": "Avec un mode de scrutin proportionnel, un seul parti a rarement la majorité : il faut négocier une coalition, ce qui peut prendre des semaines. Pendant ce temps, le gouvernement sortant ne prend pas de grande décision.",
-          "source": "US News (Reuters) - https://www.usnews.com/news/world/articles/2026-12-23/new-zealands-christopher-luxon-says-coalition-talks-will-resume-after-christmas ; RNZ - https://www.rnz.co.nz/news/politics/3337920/real-progress-but-no-coalition-deal-before-christmas"
+          "headline": "Nouvelle-Zélande : les négociations pour former un gouvernement ont repris entre équipes, pas encore entre chefs de parti",
+          "body": "Après la pause de Noël, les équipes des partis ont repris le travail sur un projet d'accord de gouvernement, mais les chefs de parti ne se sont pas encore retrouvés, selon la radio Newstalk ZB. Le Parti national du Premier ministre sortant Christopher Luxon et ses alliés ACT et New Zealand First ont 65 sièges sur 130, un de moins que la majorité, et ont besoin du parti Opportunity (7 sièges). Le Parlement doit siéger au plus tard le 14 janvier.",
+          "why": "Un accord de coalition se prépare d'abord entre conseillers, point par point, avant que les chefs ne tranchent les derniers désaccords. Tant qu'il n'est pas signé, le gouvernement sortant gère seulement les affaires courantes.",
+          "source": "Newstalk ZB - https://newstalkzb.co.nz/news/politics/coalition-negotiations-to-form-next-government-resume-between-staff ; RNZ - https://www.rnz.co.nz/news/politics/3337920/real-progress-but-no-coalition-deal-before-christmas"
         }
       ]
     }
