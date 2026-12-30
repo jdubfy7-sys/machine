@@ -1,6 +1,43 @@
 {
   "jours": [
     {
+      "date": "2026-12-30",
+      "points": [
+        {
+          "category": "géopolitique",
+          "text": "Au Conseil de sécurité de l'ONU, presque tous les pays condamnent les frappes américaines sur Cuba ; Trump parle de « discussions extrêmement bonnes » avec La Havane."
+        },
+        {
+          "category": "france",
+          "text": "La France refuse de soutenir les frappes américaines à l'ONU ; Macron dénonce une violation du droit international et Trump lui répond vivement."
+        },
+        {
+          "category": "marchés",
+          "text": "Le CAC 40 cède 0,06 % mardi à 8 396 points, fin de sept hausses de suite ; le taux américain à 10 ans remonte à 5,105 %."
+        },
+        {
+          "category": "économie",
+          "text": "L'action Kering perd plus de 3 % après des propos de son patron, Luca de Meo, sur les plus gros clients de Gucci."
+        },
+        {
+          "category": "économie",
+          "text": "Stellantis vend à Samsung SDI ses 49 % dans une usine américaine de batteries pour 812 millions de dollars."
+        },
+        {
+          "category": "france",
+          "text": "Un décret durcit au 1er janvier le recyclage des vêtements : 460 000 tonnes de déchets textiles à collecter par an à partir de 2031."
+        },
+        {
+          "category": "tech",
+          "text": "Google révèle qu'un pirate a copié à Noël du code de deux modèles Gemini 4 ; l'action Alphabet perd 1,6 %."
+        },
+        {
+          "category": "monde",
+          "text": "En Espagne, le roi Felipe VI charge le chef de la droite, Alberto Núñez Feijóo, de former un gouvernement."
+        }
+      ]
+    },
+    {
       "date": "2026-12-28",
       "points": [
         {
