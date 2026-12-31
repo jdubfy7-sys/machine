@@ -1,6 +1,43 @@
 {
   "jours": [
     {
+      "date": "2026-12-31",
+      "points": [
+        {
+          "category": "géopolitique",
+          "text": "Selon la presse américaine, Donald Trump étudie de nouvelles frappes contre l'Iran ; le baril de Brent bondit de 5,37 % à 88,85 dollars."
+        },
+        {
+          "category": "géopolitique",
+          "text": "Le président cubain refuse de « s'agenouiller devant l'empire » américain ; La Havane dément toute négociation avec Washington."
+        },
+        {
+          "category": "marchés",
+          "text": "Le S&P 500 perd 0,84 % mercredi à 7 331 points ; le CAC 40 finit 2026 en baisse, avec environ 2,4 % de gain sur l'année."
+        },
+        {
+          "category": "france",
+          "text": "Les budgets 2027 de l'État et de la Sécurité sociale sont publiés au Journal officiel ; objectif : 5 % de déficit public."
+        },
+        {
+          "category": "économie",
+          "text": "Donald Trump impose 15 % de droits de douane sur le cuivre raffiné dès le 1er janvier, puis 30 % en 2028."
+        },
+        {
+          "category": "économie",
+          "text": "Une loi américaine interdit aux constructeurs chinois de vendre ou fabriquer des voitures aux États-Unis jusqu'en 2042 au moins."
+        },
+        {
+          "category": "tech",
+          "text": "SpaceX a utilisé les modèles d'Anthropic pour entraîner son IA Grok ; Elon Musk parle d'un différend désormais résolu."
+        },
+        {
+          "category": "géopolitique",
+          "text": "Une trêve de 48 heures commence en Ukraine après une attaque russe de 55 missiles et 350 drones ; 350 prisonniers échangés par camp."
+        }
+      ]
+    },
+    {
       "date": "2026-12-30",
       "points": [
         {
