@@ -1,145 +1,141 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "today": {
-    "title": "31 déc. : menace de frappes sur l'Iran et pétrole en hausse, Cuba ne cède pas, budget 2027 publié, cuivre taxé, le CAC 40 finit 2026 à la traîne",
-    "summary": "Dernier jour de 2026. Selon la presse américaine, Donald Trump étudie de nouvelles frappes contre l'Iran : le pétrole a bondi de plus de 5 % jeudi matin. À Cuba, le président refuse de céder et La Havane dément toute négociation avec Washington. Wall Street a reculé mercredi pour la troisième fois de suite, car la Fed envisage de nouvelles hausses de taux en 2027 ; le CAC 40 termine l'année en baisse, avec un gain d'environ 2,4 % seulement sur douze mois. En France, les budgets de l'État et de la Sécurité sociale sont publiés : le pays aura un budget dès le 1er janvier. Les États-Unis taxent le cuivre et ferment leur marché aux voitures chinoises.",
+    "title": "1er janv. : derniers vœux de Macron, le CAC 40 finit 2026 à +2,80 %, l'Iran « prêt pour la guerre », sites de l'État coupés, ce qui change aujourd'hui",
+    "summary": "Bonne année ! Emmanuel Macron a présenté jeudi soir ses derniers vœux de président : il reconnaît ne pas avoir « tout réussi » et appelle à voter à la présidentielle du printemps. Les Bourses ont bouclé 2026 : le CAC 40 ne gagne que 2,80 % sur l'année, loin derrière ses voisins, et Wall Street a fini sur quatre baisses de suite. L'Iran se dit prêt pour la guerre si les États-Unis frappent de nouveau, et le pétrole termine l'année autour de 90 dollars. En France, une vague de cyberattaques a conduit l'État à couper le site des impôts et celui des papiers d'identité. Et comme chaque 1er janvier, plusieurs prix et règles changent.",
     "items": [
       {
-        "category": "géopolitique",
-        "headline": "Iran : Donald Trump envisagerait de nouvelles frappes, le pétrole bondit de plus de 5 %",
-        "body": "Selon le New York Times et le site Axios, Donald Trump a réuni mercredi 30 décembre ses plus proches conseillers dans sa résidence de Mar-a-Lago pour étudier une nouvelle série de frappes contre l'Iran. Il n'aurait pas encore pris de décision, et la Maison Blanche n'a pas commenté. Jeudi, le ministre iranien des Affaires étrangères, Abbas Araghchi, a répondu que les forces de son pays étaient « prêtes à riposter ». Le détroit d'Ormuz reste verrouillé par Téhéran et les États-Unis bloquent les ports iraniens depuis juillet. Jeudi matin, le baril de Brent a bondi de 5,37 % à 88,85 dollars.",
-        "why": "Une grande partie du pétrole mondial passe par le détroit d'Ormuz. Quand la tension monte dans cette région, le pétrole devient plus cher, ce qui nourrit l'inflation et pèse sur les Bourses.",
-        "source": "Boursorama (Media Services) - https://www.boursorama.com/actualite-economique/actualites/iran-trump-envisage-une-nouvelle-vague-de-frappes-selon-le-new-york-times-et-axios-les-cours-du-petrole-s-envolent-a4ca01aafd7e276d4cf1ba3a8b9994ee ; Boursorama (Zonebourse) - https://www.boursorama.com/bourse/actualites/le-cac-40-se-prend-les-pieds-dans-les-cotillons-5f249f8b55d627c4739b2fec68036e59"
-      },
-      {
-        "category": "géopolitique",
-        "headline": "Cuba : le président Diaz-Canel refuse de « s'agenouiller devant l'empire », La Havane dément toute négociation",
-        "body": "Mercredi 30 décembre, trois jours après les frappes américaines sur La Havane, le président cubain, Miguel Diaz-Canel, a déclaré à la radio d'État que son pays ne comptait pas « s'agenouiller devant l'empire » américain. Son vice-ministre des Affaires étrangères affirme qu'il n'existe « aucune négociation ni dialogue structuré » avec Washington, seulement des contacts habituels, alors que Donald Trump parle de très bonnes discussions. Selon CNN et CBS, la CIA a conclu que les drones cubains ne pouvaient pas atteindre les États-Unis. L'ambassade américaine conseille à ses ressortissants d'envisager de quitter l'île.",
-        "why": "Les deux pays ne racontent pas la même histoire : Washington dit négocier, La Havane dit que non. Et la raison donnée pour les frappes, la menace des drones, est mise en doute par les services de renseignement américains eux-mêmes.",
-        "source": "Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/cuba-ne-va-pas-s-agenouiller-devant-l-empire-americain-martele-son-president-19158be1a9418525337de6c16fcf4754"
+        "category": "france",
+        "headline": "Emmanuel Macron présente ses derniers vœux : « Nous n'avons pas tout réussi », et un appel à voter",
+        "body": "Jeudi 31 décembre à 20 heures, Emmanuel Macron a prononcé depuis l'Élysée ses dixièmes et derniers vœux de président, dans une allocution d'une dizaine de minutes. Il a défendu son bilan (emploi, réindustrialisation, inscription de l'IVG dans la Constitution) tout en reconnaissant : « Nous n'avons pas tout réussi. J'en prends ma part », notamment sur les retraites et les comptes publics. À une centaine de jours du premier tour de la présidentielle, il a demandé aux Français de ne pas céder à « l'esprit de défaite » et rappelé que « le vote est un acte de résistance ». Il n'a annoncé aucune mesure nouvelle et quittera l'Élysée en mai.",
+        "why": "C'est la fin de dix ans de présidence : 2027 est une année d'élection présidentielle, et Emmanuel Macron ne peut pas se représenter. Son bilan sera au cœur de la campagne.",
+        "source": "franceinfo - https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/emmanuel-macron-ses-derniers-v-ux-aux-francais_8352221.html ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/entre-bilan-et-defis-a-venir-macron-prononce-des-derniers-voeux-du-nouvel-an-ac286644d5238c4c07595fbdaceb3268"
       },
       {
         "category": "marchés",
-        "headline": "Bourses : Wall Street recule pour la troisième fois de suite, le CAC 40 finit 2026 en baisse et loin derrière ses voisins",
-        "body": "Mercredi 30 décembre, le S&P 500 a perdu 0,84 % à 7 331,44 points et le Dow Jones 0,98 % : les investisseurs doutent de la solidité de la hausse des valeurs d'intelligence artificielle. Le compte rendu de la Fed, publié le soir, montre qu'une large majorité de ses responsables juge de nouvelles hausses de taux nécessaires en 2027. À Paris, le CAC 40 avait fini mercredi à 8 405 points (+0,11 %). Jeudi, pour la dernière séance de l'année, écourtée, il perdait 0,67 % à 8 348 points peu avant 11 heures. À ce niveau, il gagne environ 2,4 % sur 2026, contre 8,55 % pour l'indice allemand DAX.",
-        "why": "Des taux qui montent rendent le crédit plus cher et les actions moins attirantes. Et Paris termine l'année très en retard sur ses voisins, freinée notamment par le luxe et l'automobile.",
-        "source": "Boursorama (Reuters) - https://www.boursorama.com/bourse/actualites/les-bourses-chutent-alors-que-l-incertitude-autour-de-l-ia-s-accentue-0a60ab786b5359f64d195fe21825a5f1 ; Boursorama (Zonebourse) - https://www.boursorama.com/bourse/actualites/les-bourses-europeennes-sans-feu-d-artifice-avant-le-nouvel-an-1d9887bc16a98213a4d42f9635d8fdbb ; Boursorama (Zonebourse) - https://www.boursorama.com/bourse/actualites/le-cac-40-se-prend-les-pieds-dans-les-cotillons-5f249f8b55d627c4739b2fec68036e59"
-      },
-      {
-        "category": "france",
-        "headline": "Budget 2027 : les lois sont publiées, la France a un budget au 1er janvier pour la première fois depuis la dissolution de 2024",
-        "body": "Les budgets de l'État et de la Sécurité sociale pour 2027 ont été publiés jeudi 31 décembre au Journal officiel. La veille, le Conseil constitutionnel en avait validé presque tout, y compris l'impôt plus lourd sur les indemnités de licenciement et de rupture conventionnelle. Il a en revanche censuré la « taxe lapin », une pénalité pour les patients qui manquent un rendez-vous médical. Le gouvernement de Sébastien Lecornu, qui a utilisé sept fois l'article 49.3, veut ramener le déficit public à 5 % du PIB en 2027, après 5,4 % attendus en 2026, grâce à un effort de 47 milliards d'euros.",
-        "why": "En 2024 et 2025, faute de vote à temps, la France avait commencé l'année sans budget. Celui-ci donne un cadre aux entreprises et aux ménages, à moins de quatre mois de la présidentielle.",
-        "source": "Boursorama (Media Services) - https://www.boursorama.com/actualite-economique/actualites/une-premiere-depuis-la-dissolution-de-2024-la-france-aura-bien-ses-budgets-des-le-1er-janvier-4743afb019f3bf0e5c7a19f9bd2fb486 ; LCP - https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-le-conseil-constitutionnel-valide-l-essentiel-des-deux ; franceinfo - https://www.franceinfo.fr/economie/budget/le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-etat-et-de-la-secu-pour-2027-mais-censure-la-taxe-sur-les-rendez-vous-medicaux-non-honores_8350412.html"
-      },
-      {
-        "category": "économie",
-        "headline": "Cuivre : Donald Trump impose 15 % de droits de douane dès le 1er janvier, les cours s'envolent",
-        "body": "Mercredi 30 décembre, Donald Trump a décidé de taxer à 15 % les importations de cuivre raffiné à partir du 1er janvier ; le taux doublera pour atteindre 30 % en 2028. Il veut pousser les États-Unis à produire davantage et à moins dépendre de l'étranger. À la Bourse des métaux de Londres, le cuivre a bondi de plus de 9 %, jusqu'à 13 088 dollars la tonne, avant de retomber vers 12 319 dollars. Les actions des groupes miniers Antofagasta et Glencore ont grimpé jeudi. Des analystes préviennent que la mesure renchérit un métal indispensable aux réseaux électriques et aux centres de données.",
-        "why": "Le cuivre est partout : câbles, voitures électriques, centres de données de l'IA. Taxer son importation protège les producteurs américains, mais augmente les coûts des industries qui l'utilisent.",
-        "source": "Boursorama (Media Services) - https://www.boursorama.com/actualite-economique/actualites/marche-du-cuivre-donald-trump-impose-15-de-droits-de-douane-des-le-1er-janvier-les-cours-flambent-16f1e3f1dd25dffb481fcb73201f2021 ; Boursorama (Zonebourse) - https://www.boursorama.com/bourse/actualites/le-cac-40-se-prend-les-pieds-dans-les-cotillons-5f249f8b55d627c4739b2fec68036e59"
-      },
-      {
-        "category": "économie",
-        "headline": "Automobile : une loi américaine écarte les constructeurs chinois des États-Unis pour au moins quinze ans",
-        "body": "Donald Trump a promulgué mercredi 30 décembre une loi qui interdit aux constructeurs chinois d'importer, de vendre ou de fabriquer des véhicules aux États-Unis, même à travers une société commune, jusqu'en 2042 au moins. Le texte vise aussi les marques dont une part importante du capital appartient à des investisseurs chinois : le seuil est fixé à 25 % jusqu'à fin 2029, puis à 20 %. L'allemand Mercedes-Benz, dont deux actionnaires chinois détiennent 19,67 %, y échappe de justesse. Les véhicules électriques chinois étaient déjà taxés à plus de 100 %.",
-        "why": "C'est du protectionnisme : un pays ferme son marché pour protéger ses industriels. L'Europe, elle, laisse entrer les voitures chinoises en les taxant ; les deux stratégies seront comparées.",
-        "source": "Boursorama (Zonebourse) - https://www.boursorama.com/bourse/actualites/trump-ferme-le-marche-americain-aux-voitures-chinoises-pour-quinze-ans-31fcc1bec71794f040e0f0d55d97cf84"
-      },
-      {
-        "category": "tech",
-        "headline": "IA : SpaceX a utilisé les modèles d'Anthropic pour entraîner Grok, Elon Musk parle d'un différend « résolu »",
-        "body": "Le New York Times a révélé mercredi 30 décembre que des ingénieurs de SpaceX, l'entreprise d'Elon Musk, avaient utilisé pendant plus d'un an les modèles d'IA d'Anthropic pour améliorer leur propre système, Grok. Anthropic s'en est plaint. Elon Musk répond qu'il a lui-même coupé quelques jours l'accès à ces outils chez SpaceX et Tesla, à cause d'un désaccord sur la propriété des données, et que tout est réglé. Les deux groupes sont à la fois concurrents et partenaires : SpaceX fournit à Anthropic de la puissance de calcul, pour un contrat pouvant atteindre 120,5 milliards de dollars. L'action SpaceX a perdu 2,3 % mercredi.",
-        "why": "Les géants de l'IA sont rivaux tout en dépendant les uns des autres. Et la question de savoir à qui appartiennent les données et le savoir-faire d'un modèle devient un vrai sujet de conflit entre entreprises.",
-        "source": "Boursorama (Reuters) - https://www.boursorama.com/bourse/actualites/musk-affirme-avoir-coupe-l-acces-a-anthropic-chez-spacex-et-tesla-en-raison-d-un-differend-sur-des-donnees-entachees-701ddcde530e116c2cb9414edbacb0c9 ; Boursorama (Reuters) - https://www.boursorama.com/bourse/actualites/les-bourses-chutent-alors-que-l-incertitude-autour-de-l-ia-s-accentue-0a60ab786b5359f64d195fe21825a5f1"
+        "headline": "Bourses : le CAC 40 termine 2026 à 8 377,92 points (+2,80 % sur l'année), Wall Street finit sur quatre baisses de suite",
+        "body": "Jeudi 31 décembre, lors d'une séance écourtée, le CAC 40 a perdu 0,32 % à 8 377,92 points. Sur l'année, il gagne 2,80 %, contre 8,55 % pour le DAX allemand et 11,16 % pour l'indice européen Stoxx 600. STMicroelectronics signe la plus forte hausse (+86 %), Stellantis la plus forte baisse (-69 %), et le luxe a beaucoup reculé (Kering, Hermès, LVMH). À New York, le S&P 500 a cédé 0,90 % à 7 265,61 points, sa quatrième baisse de suite ; il gagne 6,1 % sur 2026, le Nasdaq environ 5,3 % et le Dow Jones 3 %. Le taux des emprunts d'État américains à dix ans a monté d'environ un point sur l'année.",
+        "why": "Paris fait nettement moins bien que ses voisins, freinée par le luxe, l'automobile et l'incertitude politique. Aux États-Unis, la guerre en Iran, le pétrole cher et les hausses de taux de la Fed ont limité les gains.",
+        "source": "BFM Bourse - https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-freine-par-la-chute-du-luxe-et-l-incertitude-politique-le-cac-40-a-gagne-280-en-2026-une-performance-qui-fait-pale-figure-face-a-wall-street-et-aux-autres-places-europeennes-1176431.html ; Yahoo Finance - https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html"
       },
       {
         "category": "géopolitique",
-        "headline": "Ukraine : la trêve du Nouvel An est entrée en vigueur après de lourdes frappes russes, nouvel échange de prisonniers",
-        "body": "Une trêve de 48 heures, négociée par les États-Unis, a commencé mercredi 30 décembre à 21 h 01 GMT et doit durer jusqu'au 1er janvier au soir. Elle semblait globalement respectée jeudi, même si Moscou accuse Kiev de 420 violations. Juste avant, la Russie avait tiré 55 missiles et 350 drones selon Volodymyr Zelensky, provoquant des coupures de courant à Kiev et dans neuf régions. Mercredi puis jeudi, les deux pays ont échangé 350 prisonniers de chaque côté, dernière étape d'un accord portant sur 3 404 personnes. Un nouvel échange de 500 prisonniers par camp est évoqué vers le 7 janvier.",
-        "why": "Les échanges de prisonniers sont le seul résultat concret des négociations, qui restent bloquées. Les émissaires américains veulent organiser de nouveaux pourparlers à Abou Dhabi en janvier.",
-        "source": "Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/la-treve-de-nouvel-an-en-vigueur-entre-l-ukraine-et-la-russie-18552bb10dbdc3733ed6c892f05eacde ; Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/echange-de-prisonniers-entre-ukraine-et-la-russie-avant-la-treve-du-nouvel-an-def081057fd93e5bf69396745ffd8893"
+        "headline": "Iran : Téhéran se dit « prêt pour la guerre », Donald Trump refuse de dire s'il frappera, le pétrole repasse vers 90 dollars",
+        "body": "Jeudi 31 décembre, le ministre iranien des Affaires étrangères, Abbas Araghchi, a lancé : « Ne nous menacez pas. Nous sommes prêts pour la guerre », en ajoutant qu'il ne voyait aucun signe de sérieux de la part de Washington. Interrogé le soir même à Mar-a-Lago, Donald Trump a répondu qu'il ne parlait jamais de frappes à l'avance, tout en accusant l'Iran de « mal se comporter ». Le Qatar et Oman tentent une médiation. Le baril de Brent a bondi d'environ 6 % jeudi pour finir l'année autour de 90 dollars : il a gagné environ 48 % en 2026.",
+        "why": "Avant la guerre, un cinquième du pétrole et du gaz transportés par mer passait par le détroit d'Ormuz, que l'Iran bloque. Un pétrole plus cher fait monter les prix partout, ce qui pousse les banques centrales à relever leurs taux.",
+        "source": "Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/l-iran-se-dit-pret-pour-la-guerre-si-les-usa-reprennent-leurs-frappes-cd975a6d3ff61f67be70a1ef6c732a65 ; Newsbeep (BBC) - https://www.newsbeep.com/866029/ ; Yahoo Finance - https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html"
+      },
+      {
+        "category": "tech",
+        "headline": "Cyberattaques : le site des impôts débranché par précaution jusqu'au 4 janvier, celui des papiers d'identité suspendu",
+        "body": "Jeudi 31 décembre, la direction des finances publiques a coupé l'accès aux services en ligne d'impots.gouv.fr jusqu'au matin du 4 janvier, par précaution face à la multiplication des attaques informatiques. Le même jour, le ministère de l'Intérieur a suspendu le site France Titres (cartes d'identité, passeports, permis de conduire) : des données personnelles semblent avoir été compromises, même si le ministre affirme qu'aucune n'a été emportée. Le cadastre en ligne et le site de l'Assemblée nationale avaient déjà été visés fin décembre. Le Premier ministre, Sébastien Lecornu, parle d'une vague d'attaques « sans précédent ».",
+        "why": "Les services publics sont presque tous en ligne : une attaque peut bloquer des démarches pour des millions de personnes et exposer leurs données. La cybersécurité devient un sujet majeur pour l'État comme pour les entreprises.",
+        "source": "Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/le-site-impots-gouv-fr-debranche-preventivement-jusqu-au-4-janvier-5f36871eabf0159f1ecbd15608e5cec6 ; Boursorama (Media Services) - https://www.boursorama.com/actualite-economique/actualites/cartes-d-identite-passeports-permis-de-conduire-le-site-france-titres-suspendu-apres-une-cyberattaque-7fe98c66aeedbe197c8b31d258534a50"
+      },
+      {
+        "category": "économie",
+        "headline": "Ce qui change au 1er janvier : timbre à 1,67 euro, tabac plus cher, fin des chaudières à gaz dans le neuf",
+        "body": "Plusieurs règles et tarifs changent en France ce vendredi. Les tarifs du courrier augmentent de 6,73 % en moyenne : le timbre vert passe de 1,52 à 1,67 euro. Le paquet de cigarettes peut augmenter jusqu'à 1,40 euro. Le plafond de la Sécurité sociale, qui sert à calculer de nombreuses cotisations, monte à 48 900 euros par an. Les logements neufs ne peuvent plus être équipés d'une chaudière à gaz. Pour les locataires qui touchent une aide au logement, un loyer est considéré comme impayé dès 450 euros de dette. Le Smic, lui, ne bouge pas : il a déjà été relevé à 12,51 euros brut de l'heure le 1er décembre.",
+        "why": "Le 1er janvier est la date où beaucoup de décisions de l'État et des entreprises entrent en vigueur. Ces changements touchent directement le pouvoir d'achat, c'est-à-dire ce que l'on peut acheter avec son revenu.",
+        "source": "Selectra - https://selectra.info/finance/actualites/marche/1er-janvier-2027-ce-qui-change-argent-liste ; Yahoo Actualités (20 Minutes) - https://fr.news.yahoo.com/sport/chaudi%C3%A8res-loyers-soins-timbres-change-060236306.html"
+      },
+      {
+        "category": "géopolitique",
+        "headline": "Ukraine : une trêve du Nouvel An fragile, Volodymyr Zelensky compare son pays à une « lionne blessée »",
+        "body": "La trêve de 48 heures entre la Russie et l'Ukraine doit s'achever ce vendredi à 21 h 01 GMT. Chaque camp accuse l'autre de l'avoir violée des milliers de fois : 4 007 fois selon Moscou, 5 726 fois selon Kiev. Dans son message de Nouvel An, Volodymyr Zelensky a comparé l'Ukraine à une « lionne blessée » qui l'emportera, et critiqué, sans nommer Washington, ceux qui la privent de renseignement ou du réseau Starlink. Un échange de 500 prisonniers par camp est annoncé vers le 7 janvier, et une troisième trêve est prévue du 6 au 8 janvier. Jeudi, il a aussi officialisé le départ de Valeri Zaloujny, son rival potentiel, du poste d'ambassadeur à Londres.",
+        "why": "Les trêves sont courtes et mal respectées, mais elles s'enchaînent, avec des échanges de prisonniers. Et la vie politique ukrainienne se réveille : Valeri Zaloujny est vu comme un possible candidat à la présidence.",
+        "source": "Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/fragile-treve-de-nouvel-an-entre-l-ukraine-et-la-russie-18552bb10dbdc3733ed6c892f05eacde ; La Libre (AFP) - https://lalibre.be/international/europe/guerre-ukraine-russie/2027/01/01/dans-son-message-de-nouvel-an-zelensky-tacle-la-poule-russe-et-envoie-une-pique-a-ladministration-trump-LW24QL566BHY5B4OYOTSE43XDI ; Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/ukraine-zelensky-a-formellement-remercie-son-rival-zaloujny-en-tant-qu-ambassadeur-en-gb-aaa493c9c6d7039b56f33255bc53e109"
+      },
+      {
+        "category": "géopolitique",
+        "headline": "Cuba : les frappes américaines divisent l'Amérique latine, entre soutien de l'Argentine et condamnation du Brésil et du Mexique",
+        "body": "Trois jours après les frappes américaines du 28 décembre sur La Havane, l'Amérique latine est coupée en deux. Le président argentin, Javier Milei, a apporté son « plein soutien » à Donald Trump lors d'un dîner à Mar-a-Lago, en présence du président salvadorien ; le président colombien a lui aussi salué l'opération. À l'inverse, le Brésil de Lula et le Mexique de Claudia Sheinbaum l'ont condamnée et réclament, avec le Canada, le respect de la souveraineté de Cuba. Plusieurs pays dirigés par la droite, comme le Chili, le Pérou ou le Panama, restent prudents et appellent au dialogue.",
+        "why": "La région ne réagit pas selon un seul bloc : la proximité politique avec Donald Trump compte autant que la géographie. C'est une clé pour comprendre les alliances commerciales et diplomatiques de 2027.",
+        "source": "Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/les-frappes-americaines-a-cuba-exacerbent-les-divisions-en-amerique-latine-565c56f8a94fd95b18801f3eb7049be4"
+      },
+      {
+        "category": "monde",
+        "headline": "Taïwan : dans ses vœux, Xi Jinping appelle au dialogue, sur un ton plus conciliant que d'habitude",
+        "body": "Dans son discours télévisé du 31 décembre, le président chinois, Xi Jinping, a appelé les Taïwanais à favoriser un « développement pacifique » des relations entre l'île et la Chine. Selon l'agence Reuters, le ton est plus doux que les années précédentes, où il présentait la « réunification » comme inévitable. Ce changement intervient alors que Donald Trump a récemment décrit Taïwan comme une partie de la Chine, ce qui inquiète Taipei, et qu'une vente d'armes américaines de 14 milliards de dollars à l'île est bloquée. Pékin a pourtant multiplié les exercices militaires autour de Taïwan.",
+        "why": "Taïwan fabrique la plus grande partie des puces électroniques les plus avancées du monde. Ce qui s'y passe concerne donc toute l'économie mondiale, de l'automobile à l'intelligence artificielle.",
+        "source": "Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/taiwan-xi-jinping-appelle-au-dialogue-sur-fond-de-tensions-91708f95637f2d6504b462552be1977a"
       }
     ],
     "names": [
       {
-        "name": "Donald Trump",
-        "role": "Président des États-Unis",
-        "why": "Selon la presse américaine, il étudie de nouvelles frappes contre l'Iran. Mercredi 30 décembre, il a aussi taxé le cuivre importé et promulgué la loi qui écarte les voitures chinoises."
+        "name": "Emmanuel Macron",
+        "role": "Président de la République française",
+        "why": "Il a prononcé le 31 décembre ses dixièmes et derniers vœux : il ne peut pas se représenter et quittera l'Élysée en mai, après la présidentielle."
       },
       {
         "name": "Abbas Araghchi",
         "role": "Ministre des Affaires étrangères de l'Iran",
-        "why": "Il a prévenu jeudi 31 décembre que les forces iraniennes étaient « prêtes à riposter » à toute nouvelle attaque américaine."
+        "why": "Il a déclaré le 31 décembre que son pays était « prêt pour la guerre » si les États-Unis reprenaient leurs frappes."
       },
       {
-        "name": "Miguel Diaz-Canel",
-        "role": "Président de Cuba",
-        "why": "Trois jours après les frappes américaines, il affirme que son pays ne va pas « s'agenouiller devant l'empire » américain."
-      },
-      {
-        "name": "Sébastien Lecornu",
-        "role": "Premier ministre français",
-        "why": "Son gouvernement a fait adopter les budgets 2027 en utilisant sept fois l'article 49.3 ; il vise un déficit public de 5 % du PIB en 2027."
-      },
-      {
-        "name": "Elon Musk",
-        "role": "Patron de SpaceX et de Tesla",
-        "why": "Il reconnaît un différend avec Anthropic après la révélation que SpaceX a utilisé les modèles de cette société pour entraîner son IA, Grok."
+        "name": "Donald Trump",
+        "role": "Président des États-Unis",
+        "why": "Il refuse de dire s'il frappera l'Iran, qu'il accuse de « mal se comporter ». Il a reçu à Mar-a-Lago des dirigeants latino-américains qui soutiennent ses frappes sur Cuba."
       },
       {
         "name": "Volodymyr Zelensky",
         "role": "Président de l'Ukraine",
-        "why": "Il a dénoncé l'attaque russe de 55 missiles et 350 drones lancée quelques heures avant la trêve du Nouvel An."
+        "why": "Dans son message de Nouvel An, il a comparé l'Ukraine à une « lionne blessée » qui l'emportera, et critiqué à demi-mot l'administration américaine."
+      },
+      {
+        "name": "Javier Milei",
+        "role": "Président de l'Argentine",
+        "why": "Il a apporté son « plein soutien » à Donald Trump après les frappes américaines sur Cuba, à l'opposé du Brésil et du Mexique."
+      },
+      {
+        "name": "Xi Jinping",
+        "role": "Président de la Chine",
+        "why": "Dans ses vœux du 31 décembre, il a appelé au dialogue avec Taïwan, sur un ton jugé plus conciliant que les années précédentes."
       }
     ],
     "terms": [
       {
-        "term": "Prime géopolitique",
-        "definition": "Supplément de prix que les acheteurs acceptent de payer pour une matière première, comme le pétrole, quand un conflit risque de perturber sa production ou son transport. Si la tension retombe, cette prime disparaît et le prix baisse."
+        "term": "Cyberattaque",
+        "definition": "Attaque menée par Internet contre un système informatique, pour le bloquer, l'espionner ou voler des données. Elle peut viser une entreprise, un hôpital ou un service de l'État."
       },
       {
-        "term": "Promulgation",
-        "definition": "Acte par lequel le président de la République signe une loi votée par le Parlement. Elle est ensuite publiée au Journal officiel et peut s'appliquer."
+        "term": "Plafond de la Sécurité sociale",
+        "definition": "Montant de référence fixé chaque année par l'État. Il sert à calculer certaines cotisations sociales et certains droits, comme les indemnités en cas d'arrêt maladie. En 2027, il vaut 48 900 euros par an."
       },
       {
-        "term": "Article 49.3",
-        "definition": "Article de la Constitution qui permet au gouvernement de faire adopter un texte sans vote des députés. En échange, ceux-ci peuvent déposer une motion de censure : si elle est votée, le gouvernement tombe."
+        "term": "Performance annuelle d'un indice",
+        "definition": "Variation, en pourcentage, de la valeur d'un indice boursier entre le dernier jour d'une année et le dernier jour de l'année suivante. Le CAC 40 a ainsi gagné 2,80 % en 2026. Si l'on ajoute les dividendes versés par les entreprises, le gain est plus élevé."
       },
       {
-        "term": "Distillation (IA)",
-        "definition": "Technique qui consiste à entraîner un modèle d'intelligence artificielle à partir des réponses d'un autre modèle, souvent plus performant. Elle est courante, mais la plupart des entreprises d'IA l'interdisent dans leurs conditions d'utilisation."
-      },
-      {
-        "term": "Protectionnisme",
-        "definition": "Politique d'un pays qui limite l'entrée des produits étrangers, par des taxes (droits de douane) ou des interdictions, pour protéger ses propres entreprises. Le risque : des prix plus élevés et des représailles des autres pays."
+        "term": "Trêve",
+        "definition": "Arrêt des combats pour une durée limitée, décidé par les deux camps. Elle ne met pas fin à la guerre : c'est une pause, qui peut servir à échanger des prisonniers ou à préparer des négociations."
       }
     ]
   },
   "week": {
-    "title": "Semaine du 25 au 31 déc. : frappes américaines sur Cuba, menace sur l'Iran, budget 2027 publié, cuivre taxé, le CAC 40 finit l'année à la traîne",
-    "summary": "La dernière semaine de 2026 a été dominée par les frappes américaines du 28 décembre sur Cuba, condamnées presque partout à l'ONU, y compris par la France. En fin de semaine, la presse américaine a révélé que Donald Trump étudiait aussi de nouvelles frappes contre l'Iran, ce qui a fait remonter le pétrole. En France, le budget 2027 a été validé puis publié avant le 1er janvier, une première depuis 2024. Le CAC 40 termine l'année autour de 8 350 points, avec une hausse d'environ 2,4 % seulement, et la Fed prépare de nouvelles hausses de taux. Washington taxe le cuivre et ferme son marché aux voitures chinoises. En Ukraine, une trêve du Nouvel An a suivi de lourdes frappes russes.",
+    "title": "Semaine du 26 déc. au 1er janv. : frappes américaines sur Cuba, menace sur l'Iran, budget 2027 publié, derniers vœux de Macron, le CAC 40 finit 2026 à +2,80 %",
+    "summary": "La semaine du passage à 2027 a été dominée par les frappes américaines du 28 décembre sur Cuba, condamnées presque partout à l'ONU, y compris par la France, mais soutenues par une partie de l'Amérique latine. Donald Trump étudie aussi de nouvelles frappes contre l'Iran, qui se dit prêt pour la guerre : le pétrole finit l'année autour de 90 dollars. En France, le budget 2027 a été publié avant le 1er janvier, une première depuis 2024, et Emmanuel Macron a présenté ses derniers vœux. Le CAC 40 termine 2026 à 8 377,92 points, en hausse de 2,80 % seulement. Washington taxe le cuivre et ferme son marché aux voitures chinoises. En Ukraine, une trêve fragile a suivi de lourdes frappes russes.",
     "items": [
       {
         "category": "géopolitique",
-        "headline": "Cuba : les États-Unis bombardent le port de La Havane, condamnation presque unanime à l'ONU, Cuba refuse de céder",
-        "body": "Lundi 28 décembre avant l'aube, des avions américains ont frappé des installations militaires et un chantier naval dans le port de La Havane ; Cuba fait état d'un blessé. Donald Trump parle d'une « menace directe » liée à des drones d'attaque. Mardi 29, au Conseil de sécurité de l'ONU, presque tous les membres ont condamné l'attaque. Trump assure que son secrétaire d'État, Marco Rubio, mène de très bonnes discussions avec des responsables cubains ; La Havane répond qu'il n'y a aucune négociation. Mercredi 30, le président Miguel Diaz-Canel a déclaré que Cuba ne s'agenouillerait pas devant « l'empire » américain.",
-        "why": "C'est la première attaque militaire américaine contre Cuba depuis 1961. Elle isole Washington, et la justification donnée, la menace des drones, est contestée jusque dans les services de renseignement américains.",
-        "source": "Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/l-armee-americaine-a-attaque-des-cibles-militaires-a-cuba-88b5d473404e9f66c39775fae4c974d1 ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/les-etats-unis-en-pourparlers-avec-cuba-apres-les-frappes-affirme-trump-08c100695cb22ab58910649d75a62ded ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/cuba-ne-va-pas-s-agenouiller-devant-l-empire-americain-martele-son-president-19158be1a9418525337de6c16fcf4754"
+        "headline": "Cuba : les États-Unis bombardent La Havane, condamnation presque unanime à l'ONU, l'Amérique latine se divise",
+        "body": "Lundi 28 décembre avant l'aube, des avions américains ont frappé des installations militaires et un chantier naval dans le port de La Havane ; Cuba fait état d'un blessé. Donald Trump parle d'une « menace directe » liée à des drones. Mardi 29, au Conseil de sécurité de l'ONU, presque tous les membres ont condamné l'attaque ; la France, qui y voit une violation du droit international, et le Royaume-Uni ont refusé de la soutenir. Mercredi 30, le président Miguel Diaz-Canel a dit que Cuba ne s'agenouillerait pas. En Amérique latine, l'Argentine et la Colombie soutiennent Washington, le Brésil et le Mexique condamnent.",
+        "why": "C'est la première attaque militaire américaine contre Cuba depuis 1961. Elle éloigne Washington de ses alliés européens et coupe l'Amérique latine en deux camps.",
+        "source": "Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/l-armee-americaine-a-attaque-des-cibles-militaires-a-cuba-88b5d473404e9f66c39775fae4c974d1 ; Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/la-france-et-le-royaume-uni-rompent-rarement-avec-leur-allie-de-l-otan-les-etats-unis-sur-les-frappes-contre-cuba-a-l-onu-048928434154e5ff4b7217e7f9706e76 ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/cuba-ne-va-pas-s-agenouiller-devant-l-empire-americain-martele-son-president-19158be1a9418525337de6c16fcf4754 ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/les-frappes-americaines-a-cuba-exacerbent-les-divisions-en-amerique-latine-565c56f8a94fd95b18801f3eb7049be4"
       },
       {
         "category": "géopolitique",
-        "headline": "Iran : Donald Trump envisagerait de nouvelles frappes, Téhéran se dit prêt à riposter et le pétrole remonte",
-        "body": "Selon le New York Times et Axios, Donald Trump a réuni mercredi 30 décembre ses conseillers pour étudier une nouvelle série de frappes contre l'Iran, sans avoir encore décidé. Jeudi 31, le ministre iranien des Affaires étrangères, Abbas Araghchi, a déclaré que les forces de son pays étaient « prêtes à riposter ». Le détroit d'Ormuz reste verrouillé par Téhéran, des navires marchands y sont attaqués, et Washington bloque les ports iraniens depuis juillet. Le baril de Brent, tombé à 84,74 dollars mercredi, a bondi de plus de 5 % jeudi matin, à 88,85 dollars.",
+        "headline": "Iran : Donald Trump envisagerait de nouvelles frappes, Téhéran se dit « prêt pour la guerre », le pétrole finit l'année vers 90 dollars",
+        "body": "Selon le New York Times et Axios, Donald Trump a réuni mercredi 30 décembre ses conseillers pour étudier une nouvelle série de frappes contre l'Iran, sans avoir encore décidé. Jeudi 31, le ministre iranien des Affaires étrangères, Abbas Araghchi, a répondu : « Nous sommes prêts pour la guerre ». Le soir, Donald Trump a refusé de dire s'il frapperait, en accusant Téhéran de « mal se comporter ». Le détroit d'Ormuz reste verrouillé par l'Iran et Washington bloque les ports iraniens. Le Brent, tombé à 84,74 dollars mercredi, a bondi d'environ 6 % jeudi et termine 2026 autour de 90 dollars, en hausse d'environ 48 % sur l'année.",
         "why": "Le détroit d'Ormuz est un passage clé pour le pétrole mondial. Une reprise de la guerre ferait monter les prix de l'énergie, donc l'inflation, au moment où les banques centrales s'en inquiètent déjà.",
-        "source": "Boursorama (Media Services) - https://www.boursorama.com/actualite-economique/actualites/iran-trump-envisage-une-nouvelle-vague-de-frappes-selon-le-new-york-times-et-axios-les-cours-du-petrole-s-envolent-a4ca01aafd7e276d4cf1ba3a8b9994ee ; Boursorama (Zonebourse) - https://www.boursorama.com/bourse/actualites/le-cac-40-se-prend-les-pieds-dans-les-cotillons-5f249f8b55d627c4739b2fec68036e59 ; Boursorama (Zonebourse) - https://www.boursorama.com/bourse/actualites/les-bourses-europeennes-sans-feu-d-artifice-avant-le-nouvel-an-1d9887bc16a98213a4d42f9635d8fdbb"
+        "source": "Boursorama (Media Services) - https://www.boursorama.com/actualite-economique/actualites/iran-trump-envisage-une-nouvelle-vague-de-frappes-selon-le-new-york-times-et-axios-les-cours-du-petrole-s-envolent-a4ca01aafd7e276d4cf1ba3a8b9994ee ; Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/l-iran-se-dit-pret-pour-la-guerre-si-les-usa-reprennent-leurs-frappes-cd975a6d3ff61f67be70a1ef6c732a65 ; Newsbeep (BBC) - https://www.newsbeep.com/866029/ ; Yahoo Finance - https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html"
       },
       {
         "category": "france",
-        "headline": "Cuba : la France parle de « violation du droit international » et se démarque de Washington à l'ONU",
-        "body": "Dès le week-end des 26 et 27 décembre, la gauche demandait au gouvernement de réagir aux menaces américaines contre Cuba. Lundi 28, après les frappes, Paris a d'abord exprimé sa « grave préoccupation », puis Emmanuel Macron a dit « déplorer » une action menée « en violation du droit international ». Donald Trump lui a répondu que la France n'avait pas à se prononcer et qu'il ferait mieux de s'occuper des manifestations dans son pays. Mardi 29, au Conseil de sécurité, la France et le Royaume-Uni ont refusé de soutenir les frappes, un écart rare avec leur allié américain.",
-        "why": "La politique étrangère entre dans la campagne présidentielle, et la relation entre l'Europe et les États-Unis se tend un peu plus, après les désaccords sur l'Ukraine, l'Iran et le Groenland.",
-        "source": "Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/menace-americaine-contre-cuba-la-gauche-appelle-la-france-a-reagir-89f3dbc9037ab31cd0a928328204f2e2 ; Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/la-france-et-le-royaume-uni-rompent-rarement-avec-leur-allie-de-l-otan-les-etats-unis-sur-les-frappes-contre-cuba-a-l-onu-048928434154e5ff4b7217e7f9706e76"
+        "headline": "Emmanuel Macron présente ses derniers vœux et appelle à voter, à une centaine de jours de la présidentielle",
+        "body": "Jeudi 31 décembre à 20 heures, Emmanuel Macron a prononcé depuis l'Élysée ses dixièmes et derniers vœux de président, dans une allocution d'une dizaine de minutes. Il a défendu son bilan (emploi, réindustrialisation, inscription de l'IVG dans la Constitution) tout en reconnaissant : « Nous n'avons pas tout réussi. J'en prends ma part », notamment sur les retraites et les comptes publics. À une centaine de jours du premier tour de la présidentielle, il a demandé aux Français de ne pas céder à « l'esprit de défaite » et rappelé que « le vote est un acte de résistance ». Il n'a annoncé aucune mesure nouvelle et quittera l'Élysée en mai.",
+        "why": "La campagne présidentielle s'ouvre vraiment : Emmanuel Macron ne peut pas se représenter, et son bilan de dix ans sera jugé par les candidats comme par les électeurs.",
+        "source": "franceinfo - https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/emmanuel-macron-ses-derniers-v-ux-aux-francais_8352221.html ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/entre-bilan-et-defis-a-venir-macron-prononce-des-derniers-voeux-du-nouvel-an-ac286644d5238c4c07595fbdaceb3268"
       },
       {
         "category": "france",
@@ -150,10 +146,10 @@
       },
       {
         "category": "marchés",
-        "headline": "Bourses : le CAC 40 finit 2026 autour de 8 350 points, loin derrière ses voisins ; la Fed prépare de nouvelles hausses de taux",
-        "body": "Le CAC 40 a atteint 8 401,16 points lundi 28 décembre, sa septième hausse de suite, puis 8 396,09 mardi et 8 405 mercredi. Jeudi 31, pour la dernière séance de l'année, il perdait 0,67 % à 8 348 points en fin de matinée : son gain sur 2026 est d'environ 2,4 %, contre 8,55 % pour le DAX allemand. À Wall Street, le S&P 500 a baissé trois jours de suite, jusqu'à 7 331,44 points mercredi, à cause des doutes sur les valeurs de l'IA. Le compte rendu de la Fed, publié mercredi, montre qu'une large majorité de ses responsables veut encore relever les taux en 2027.",
+        "headline": "Bourses : le CAC 40 finit 2026 à 8 377,92 points (+2,80 %), loin derrière ses voisins ; Wall Street baisse quatre jours de suite",
+        "body": "Le CAC 40 a fini l'année jeudi 31 décembre à 8 377,92 points (-0,32 % sur la séance), freiné en 2026 par le luxe, l'automobile et l'incertitude politique. Il gagne 2,80 % sur 2026, contre 8,55 % pour le DAX allemand et 11,16 % pour le Stoxx 600 européen. À Wall Street, le S&P 500 a baissé quatre jours de suite, jusqu'à 7 265,61 points jeudi ; il gagne 6,1 % sur l'année. Le compte rendu de la Fed, publié mercredi, montre qu'une large majorité de ses responsables veut encore relever les taux en 2027.",
         "why": "Paris a été freinée cette année par le luxe, l'automobile et l'incertitude politique. Pour 2027, tout dépendra des taux d'intérêt, du pétrole et de la rentabilité réelle de l'intelligence artificielle.",
-        "source": "BFM Bourse - https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-a-court-d-elan-le-cac-40-termine-en-tres-legere-baisse-et-met-fin-a-une-serie-de-sept-hausses-consecutives-1176356.html ; Boursorama (Zonebourse) - https://www.boursorama.com/bourse/actualites/les-bourses-europeennes-sans-feu-d-artifice-avant-le-nouvel-an-1d9887bc16a98213a4d42f9635d8fdbb ; Boursorama (Zonebourse) - https://www.boursorama.com/bourse/actualites/le-cac-40-se-prend-les-pieds-dans-les-cotillons-5f249f8b55d627c4739b2fec68036e59 ; Boursorama (Reuters) - https://www.boursorama.com/bourse/actualites/les-bourses-chutent-alors-que-l-incertitude-autour-de-l-ia-s-accentue-0a60ab786b5359f64d195fe21825a5f1"
+        "source": "Boursorama (Reuters) - https://www.boursorama.com/bourse/actualites/les-bourses-chutent-alors-que-l-incertitude-autour-de-l-ia-s-accentue-0a60ab786b5359f64d195fe21825a5f1 ; BFM Bourse - https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-freine-par-la-chute-du-luxe-et-l-incertitude-politique-le-cac-40-a-gagne-280-en-2026-une-performance-qui-fait-pale-figure-face-a-wall-street-et-aux-autres-places-europeennes-1176431.html ; Yahoo Finance - https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html"
       },
       {
         "category": "économie",
@@ -171,17 +167,17 @@
       },
       {
         "category": "tech",
-        "headline": "IA : loi américaine sur les puces le 2 janvier, intrusions chez Mistral et Google, querelle entre SpaceX et Anthropic",
-        "body": "Dimanche 27 décembre, Donald Trump a annoncé qu'il ne signerait pas la loi qui limite davantage les ventes de puces d'IA à la Chine ; elle entrera quand même en vigueur le 2 janvier. Le même jour, la société française Mistral a reconnu une intrusion informatique survenue en novembre. Mardi 29, Google a révélé qu'un pirate avait copié à Noël du code de deux de ses modèles Gemini 4. Mercredi 30, le New York Times a révélé que SpaceX avait utilisé les modèles d'Anthropic pour entraîner son IA, Grok ; Elon Musk évoque un différend désormais réglé. Ces doutes ont pesé sur les valeurs technologiques à Wall Street.",
-        "why": "Les puces et les modèles d'IA sont devenus des biens stratégiques : les États en contrôlent la vente, les pirates cherchent à les voler, et les entreprises se disputent leur propriété.",
-        "source": "Boursorama (AFP) - https://www.boursorama.com/bourse/actualites/donald-trump-juge-la-loi-de-restriction-des-exportations-de-puces-extremement-dangereuse-08915895d688174c3ed07f03081d4079 ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme-d87a16b34522f3825b7afd6c3e2ce07c ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/ia-google-victime-du-vol-de-code-de-deux-modeles-gemini-b37fd877e7c28ec850f5d6b141927c25 ; Boursorama (Reuters) - https://www.boursorama.com/bourse/actualites/musk-affirme-avoir-coupe-l-acces-a-anthropic-chez-spacex-et-tesla-en-raison-d-un-differend-sur-des-donnees-entachees-701ddcde530e116c2cb9414edbacb0c9"
+        "headline": "Tech : loi américaine sur les puces, vol de code chez Google, querelle SpaceX-Anthropic, sites de l'État français coupés",
+        "body": "Dimanche 27 décembre, Donald Trump a annoncé qu'il ne signerait pas la loi qui limite davantage les ventes de puces d'IA à la Chine ; elle entrera quand même en vigueur le 2 janvier. Mardi 29, Google a révélé qu'un pirate avait copié du code de deux modèles Gemini 4. Mercredi 30, on a appris que SpaceX avait utilisé les modèles d'Anthropic pour entraîner son IA, Grok. Jeudi 31, face à une vague de cyberattaques, l'État français a coupé le site des impôts jusqu'au 4 janvier et suspendu celui des papiers d'identité.",
+        "why": "Les puces et les modèles d'IA sont devenus des biens stratégiques, que les États contrôlent et que les pirates cherchent à voler. Et les attaques informatiques touchent désormais les services publics de tous les jours.",
+        "source": "Boursorama (AFP) - https://www.boursorama.com/bourse/actualites/donald-trump-juge-la-loi-de-restriction-des-exportations-de-puces-extremement-dangereuse-08915895d688174c3ed07f03081d4079 ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/ia-google-victime-du-vol-de-code-de-deux-modeles-gemini-b37fd877e7c28ec850f5d6b141927c25 ; Boursorama (Reuters) - https://www.boursorama.com/bourse/actualites/musk-affirme-avoir-coupe-l-acces-a-anthropic-chez-spacex-et-tesla-en-raison-d-un-differend-sur-des-donnees-entachees-701ddcde530e116c2cb9414edbacb0c9 ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/le-site-impots-gouv-fr-debranche-preventivement-jusqu-au-4-janvier-5f36871eabf0159f1ecbd15608e5cec6"
       },
       {
         "category": "géopolitique",
-        "headline": "Ukraine : frappes russes entre deux trêves, 3 404 prisonniers échangés au total, nouvelle trêve pour le Nouvel An",
-        "body": "Moins d'une heure après la fin de la trêve de Noël, dans la nuit du 25 au 26 décembre, des missiles russes ont frappé Kiev. Lundi 28, Vladimir Poutine a reconnu qu'un missile russe était entré en Finlande le 23 par erreur et s'en est excusé. Mercredi 30, la Russie a encore tiré 55 missiles et 350 drones, selon Volodymyr Zelensky, avant une nouvelle trêve de 48 heures, entrée en vigueur le soir même et globalement respectée jeudi. Mercredi et jeudi, 350 prisonniers de chaque camp ont été échangés chaque jour, fin d'un accord portant sur 3 404 personnes.",
-        "why": "Les combats continuent, mais les échanges de prisonniers et les trêves, obtenus avec l'aide américaine, montrent que les deux pays se parlent. De nouveaux pourparlers sont envisagés à Abou Dhabi en janvier.",
-        "source": "franceinfo - https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html ; RTS - https://www.rts.ch/info/monde/2026/article/finlande-la-russie-s-excuse-apres-l-intrusion-d-un-missile-29461063.html ; Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/echange-de-prisonniers-entre-ukraine-et-la-russie-avant-la-treve-du-nouvel-an-def081057fd93e5bf69396745ffd8893 ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/la-treve-de-nouvel-an-en-vigueur-entre-l-ukraine-et-la-russie-18552bb10dbdc3733ed6c892f05eacde"
+        "headline": "Ukraine : frappes russes entre deux trêves, 3 404 prisonniers échangés au total, une trêve du Nouvel An fragile",
+        "body": "Moins d'une heure après la fin de la trêve de Noël, dans la nuit du 25 au 26 décembre, des missiles russes ont frappé Kiev. Lundi 28, Vladimir Poutine a reconnu qu'un missile russe était entré en Finlande le 23 par erreur. Mercredi 30, la Russie a encore tiré 55 missiles et 350 drones, selon Volodymyr Zelensky, avant une trêve de 48 heures qui s'achève le 1er janvier au soir ; chaque camp accuse l'autre de milliers de violations. Mercredi et jeudi, 350 prisonniers de chaque camp ont été échangés chaque jour, fin d'un accord portant sur 3 404 personnes. Une troisième trêve est prévue du 6 au 8 janvier.",
+        "why": "Les combats continuent, mais les trêves et les échanges de prisonniers, obtenus avec l'aide américaine, montrent que les deux pays se parlent. Un nouvel échange de 500 prisonniers par camp est annoncé vers le 7 janvier.",
+        "source": "franceinfo - https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html ; RTS - https://www.rts.ch/info/monde/2026/article/finlande-la-russie-s-excuse-apres-l-intrusion-d-un-missile-29461063.html ; Boursorama (Reuters) - https://www.boursorama.com/actualite-economique/actualites/echange-de-prisonniers-entre-ukraine-et-la-russie-avant-la-treve-du-nouvel-an-def081057fd93e5bf69396745ffd8893 ; Boursorama (AFP) - https://www.boursorama.com/actualite-economique/actualites/fragile-treve-de-nouvel-an-entre-l-ukraine-et-la-russie-18552bb10dbdc3733ed6c892f05eacde"
       },
       {
         "category": "monde",
@@ -200,7 +196,7 @@
       {
         "name": "Emmanuel Macron",
         "role": "Président de la République française",
-        "why": "Il a jugé les frappes sur Cuba contraires au droit international, ce qui lui a valu une réplique de Donald Trump. Il a signé les budgets 2027, publiés le 31 décembre."
+        "why": "Il a jugé les frappes sur Cuba contraires au droit international, signé les budgets 2027, puis présenté le 31 décembre ses derniers vœux de président."
       },
       {
         "name": "Miguel Diaz-Canel",
@@ -208,9 +204,9 @@
         "why": "Il juge l'attaque américaine injustifiée et affirme que son pays ne s'agenouillera pas devant « l'empire » américain."
       },
       {
-        "name": "Marco Rubio",
-        "role": "Secrétaire d'État des États-Unis (l'équivalent du ministre des Affaires étrangères)",
-        "why": "D'origine cubaine, il mène selon Donald Trump des discussions avec des responsables de La Havane, ce que Cuba conteste."
+        "name": "Abbas Araghchi",
+        "role": "Ministre des Affaires étrangères de l'Iran",
+        "why": "Il a déclaré le 31 décembre que l'Iran était « prêt pour la guerre » si les États-Unis reprenaient leurs frappes."
       },
       {
         "name": "Sébastien Lecornu",
@@ -225,7 +221,7 @@
       {
         "name": "Volodymyr Zelensky",
         "role": "Président de l'Ukraine",
-        "why": "Il a dénoncé les frappes russes lancées juste avant la trêve du Nouvel An, qui privent selon lui la diplomatie de son sens."
+        "why": "Il a dénoncé les frappes russes lancées juste avant la trêve du Nouvel An. Dans ses vœux, il compare l'Ukraine à une « lionne blessée » qui l'emportera."
       },
       {
         "name": "Elon Musk",
@@ -251,12 +247,12 @@
         "definition": "Situation où l'État, la Sécurité sociale et les collectivités dépensent plus qu'ils ne gagnent sur une année. On l'exprime en pourcentage du PIB, la richesse produite par le pays ; il s'ajoute chaque année à la dette."
       },
       {
-        "term": "Déficit commercial",
-        "definition": "Situation d'un pays qui achète à l'étranger plus de marchandises qu'il n'en vend. La différence entre les importations et les exportations s'appelle le solde commercial ; quand il est négatif, on parle de déficit."
-      },
-      {
         "term": "Contrôle des exportations",
         "definition": "Règles par lesquelles un État interdit ou soumet à autorisation la vente à l'étranger de produits jugés sensibles, par exemple des armes ou des puces électroniques très avancées."
+      },
+      {
+        "term": "Cyberattaque",
+        "definition": "Attaque menée par Internet contre un système informatique, pour le bloquer, l'espionner ou voler des données. Elle peut viser une entreprise, un hôpital ou un service de l'État."
       }
     ]
   }

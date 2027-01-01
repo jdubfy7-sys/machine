@@ -1,6 +1,43 @@
 {
   "jours": [
     {
+      "date": "2027-01-01",
+      "points": [
+        {
+          "category": "france",
+          "text": "Emmanuel Macron présente ses derniers vœux : il reconnaît ne pas avoir « tout réussi » et appelle les Français à voter."
+        },
+        {
+          "category": "marchés",
+          "text": "Le CAC 40 finit 2026 à 8 377,92 points, en hausse de 2,80 % sur l'année ; le S&P 500 termine à 7 265,61 points (+6,1 % sur l'année)."
+        },
+        {
+          "category": "géopolitique",
+          "text": "L'Iran se dit « prêt pour la guerre » si les États-Unis frappent de nouveau ; le Brent finit 2026 autour de 90 dollars, en hausse d'environ 48 %."
+        },
+        {
+          "category": "tech",
+          "text": "Face à une vague de cyberattaques, l'État coupe le site des impôts jusqu'au 4 janvier et suspend celui des papiers d'identité."
+        },
+        {
+          "category": "économie",
+          "text": "Au 1er janvier, le timbre vert passe à 1,67 euro, le plafond de la Sécurité sociale à 48 900 euros et le gaz est interdit dans les logements neufs."
+        },
+        {
+          "category": "géopolitique",
+          "text": "La trêve du Nouvel An en Ukraine s'achève le 1er janvier au soir ; Moscou et Kiev s'accusent de milliers de violations."
+        },
+        {
+          "category": "géopolitique",
+          "text": "Les frappes américaines sur Cuba divisent l'Amérique latine : l'Argentine soutient Washington, le Brésil et le Mexique condamnent."
+        },
+        {
+          "category": "monde",
+          "text": "Dans ses vœux, le président chinois Xi Jinping appelle au dialogue avec Taïwan, sur un ton plus conciliant que d'habitude."
+        }
+      ]
+    },
+    {
       "date": "2026-12-31",
       "points": [
         {
